@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-01T00:32:44.686537",
+  "updated": "2026-12-01T16:45:08.655771",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
-      "temp": 6,
-      "windspeed": 21.6,
-      "weathercode": 3,
-      "description": "Bewolkt",
+      "temp": 5,
+      "windspeed": 23.0,
+      "weathercode": 53,
+      "description": "Motregen",
       "max": 6,
       "min": 4
     },
@@ -16,17 +16,17 @@
       "id": "oost-vlaanderen",
       "name": "Gent",
       "temp": 5,
-      "windspeed": 20.9,
-      "weathercode": 3,
-      "description": "Bewolkt",
+      "windspeed": 22.3,
+      "weathercode": 51,
+      "description": "Lichte motregen",
       "max": 6,
       "min": 4
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
-      "temp": 5,
-      "windspeed": 17.6,
+      "temp": 6,
+      "windspeed": 18.7,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 8,
@@ -35,28 +35,28 @@
     "limburg": {
       "id": "limburg",
       "name": "Hasselt",
-      "temp": 2,
-      "windspeed": 9.7,
-      "weathercode": 3,
-      "description": "Bewolkt",
+      "temp": 5,
+      "windspeed": 12.6,
+      "weathercode": 1,
+      "description": "Overwegend helder",
       "max": 7,
       "min": 2
     },
     "vlaams-brabant": {
       "id": "vlaams-brabant",
       "name": "Leuven",
-      "temp": 4,
-      "windspeed": 14.8,
+      "temp": 5,
+      "windspeed": 15.8,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 7,
-      "min": 3
+      "min": 4
     },
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
-      "temp": 4,
-      "windspeed": 16.9,
+      "temp": 6,
+      "windspeed": 19.4,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 7,
@@ -66,7 +66,7 @@
       "id": "lokerse-streek",
       "name": "Lokeren",
       "temp": 5,
-      "windspeed": 19.4,
+      "windspeed": 21.2,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 6,
@@ -75,12 +75,12 @@
     "vlaanderen": {
       "id": "vlaanderen",
       "name": "Vlaanderen",
-      "temp": 4,
-      "windspeed": 16.9,
+      "temp": 5,
+      "windspeed": 18.5,
       "weathercode": 0,
       "description": "Bewolkt",
       "max": 7,
-      "min": 3
+      "min": 4
     }
   }
 }
