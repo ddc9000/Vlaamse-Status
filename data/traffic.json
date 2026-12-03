@@ -1,32 +1,152 @@
 {
-  "updated": "2026-12-02T14:12:12.986847",
+  "updated": "2026-12-03T16:42:53.178527",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 17,
+  "warnings": 40,
   "items": [
     {
-      "id": "EVT22587675",
+      "id": "EVT22590062",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.24038,
-      "lon": 4.42641,
+      "lat": 51.19546,
+      "lon": 3.19638,
       "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
+      "province": "west-vlaanderen",
+      "place": "Brugge"
     },
     {
-      "id": "EVT22587611",
+      "id": "EVT22590059",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 50.8989,
-      "lon": 4.32241,
+      "lat": 51.13007,
+      "lon": 4.37605,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Boom"
+    },
+    {
+      "id": "EVT22589842",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.90125,
+      "lon": 4.32515,
       "until": "",
       "province": "brussel",
       "place": "Sint-Jans-Molenbeek"
     },
     {
-      "id": "EVT22587632",
+      "id": "EVT22589972",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.17721,
+      "lon": 4.41709,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22590151",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.98789,
+      "lon": 5.51512,
+      "until": "",
+      "province": "limburg",
+      "place": "Genk"
+    },
+    {
+      "id": "EVT22590292",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.12813,
+      "lon": 4.94351,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Geel"
+    },
+    {
+      "id": "EVT22590110",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.00038,
+      "lon": 3.76548,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Destelbergen"
+    },
+    {
+      "id": "EVT22590159",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.00672,
+      "lon": 3.7513,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22590111",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.20983,
+      "lon": 4.34005,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22590001",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.81044,
+      "lon": 4.29905,
+      "until": "",
+      "province": "brussel",
+      "place": "Anderlecht"
+    },
+    {
+      "id": "EVT22589921",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.8862,
+      "lon": 4.45861,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22590245",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.05527,
+      "lon": 4.45019,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22590310",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.15256,
+      "lon": 4.97479,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Geel"
+    },
+    {
+      "id": "EVT22590186",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.0226,
+      "lon": 3.68489,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22589836",
       "label": "Verstoord verkeer",
       "severity": "warning",
       "lat": 51.2598,
@@ -36,374 +156,254 @@
       "place": "Antwerpen"
     },
     {
-      "id": "EVT22587673",
+      "id": "EVT22590193",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 50.82893,
-      "lon": 4.48067,
+      "lat": 50.89177,
+      "lon": 4.4541,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22590252",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.80819,
+      "lon": 3.25187,
+      "until": "",
+      "province": "west-vlaanderen",
+      "place": "Kortrijk"
+    },
+    {
+      "id": "EVT22589814",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.84913,
+      "lon": 4.47912,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22589786",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.72509,
+      "lon": 4.25643,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Halle"
+    },
+    {
+      "id": "EVT22590103",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.94553,
+      "lon": 5.28744,
+      "until": "",
+      "province": "limburg",
+      "place": "Hasselt"
+    },
+    {
+      "id": "EVT22590092",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.18515,
+      "lon": 3.83307,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Zelzate"
+    },
+    {
+      "id": "EVT22590304",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.02916,
+      "lon": 3.74453,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22590313",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.0187,
+      "lon": 3.69363,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22590019",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88369,
+      "lon": 4.46087,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22590191",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.17951,
+      "lon": 4.38966,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22590125",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.76833,
+      "lon": 3.18296,
+      "until": "",
+      "province": "west-vlaanderen",
+      "place": "Kortrijk"
+    },
+    {
+      "id": "EVT22590229",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.00553,
+      "lon": 3.72293,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22589877",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.30033,
+      "lon": 5.1411,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mol"
+    },
+    {
+      "id": "EVT22590070",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.13727,
+      "lon": 4.37782,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Boom"
+    },
+    {
+      "id": "EVT22590049",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.17437,
+      "lon": 4.41508,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22590305",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.00896,
+      "lon": 3.73324,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22590030",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.0425,
+      "lon": 4.43108,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22590311",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.76865,
+      "lon": 4.44382,
       "until": "",
       "province": "vlaams-brabant",
       "place": "Tervuren"
     },
     {
-      "id": "EVT22587594",
+      "id": "EVT22590297",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.2139,
-      "lon": 4.35333,
+      "lat": 50.76475,
+      "lon": 3.16857,
       "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
+      "province": "west-vlaanderen",
+      "place": "Kortrijk"
     },
     {
-      "id": "EVT22587559",
+      "id": "EVT22590315",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.22773,
-      "lon": 4.349,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22586545",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21371,
-      "lon": 4.355,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22587587",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.26714,
-      "lon": 4.44628,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Brasschaat"
-    },
-    {
-      "id": "EVT22587364",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.88727,
-      "lon": 4.45824,
+      "lat": 50.87505,
+      "lon": 4.27313,
       "until": "",
       "province": "vlaams-brabant",
-      "place": "Zaventem"
+      "place": "Dilbeek"
     },
     {
-      "id": "EVT22587661",
+      "id": "EVT22590272",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.13803,
-      "lon": 4.37803,
+      "lat": 51.03974,
+      "lon": 4.32952,
       "until": "",
       "province": "antwerpen",
-      "place": "Boom"
+      "place": "Willebroek"
     },
     {
-      "id": "EVT22587659",
+      "id": "EVT22590120",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.19624,
-      "lon": 4.43436,
+      "lat": 51.20061,
+      "lon": 3.80307,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Zelzate"
+    },
+    {
+      "id": "EVT22590285",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.91408,
+      "lon": 4.38405,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Vilvoorde"
+    },
+    {
+      "id": "EVT22589831",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.19112,
+      "lon": 4.42321,
       "until": "",
       "province": "antwerpen",
       "place": "Mortsel"
     },
     {
-      "id": "EVT22587651",
+      "id": "EVT22590048",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.19891,
-      "lon": 4.38076,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22587674",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21115,
-      "lon": 4.47055,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22587650",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.18396,
-      "lon": 4.4169,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22587333",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.13247,
-      "lon": 4.3767,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22587666",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.29614,
-      "lon": 5.12183,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mol"
-    },
-    {
-      "id": "EVT22587670",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.88429,
-      "lon": 4.45954,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Zaventem"
-    },
-    {
-      "id": "EVT22290599",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 50.86103,
-      "lon": 4.61219,
-      "until": "2026-12-18",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
-      "id": "EVT22429488",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.14941,
-      "lon": 2.75714,
-      "until": "2030-06-30",
-      "province": "west-vlaanderen",
-      "place": "Veurne"
-    },
-    {
-      "id": "EVT22582104",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.29502,
-      "lon": 5.10395,
-      "until": "2026-12-19",
-      "province": "antwerpen",
-      "place": "Mol"
-    },
-    {
-      "id": "EVT22290652",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.20198,
-      "lon": 3.23531,
-      "until": "2027-06-18",
-      "province": "west-vlaanderen",
-      "place": "Brugge"
-    },
-    {
-      "id": "EVT22390915",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 50.89268,
-      "lon": 3.4723,
-      "until": "2029-11-30",
-      "province": "west-vlaanderen",
-      "place": "Waregem"
-    },
-    {
-      "id": "EVT22572394",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.04691,
-      "lon": 4.45394,
-      "until": "2026-12-31",
-      "province": "antwerpen",
-      "place": "Mechelen"
-    },
-    {
-      "id": "EVT22482312",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.13066,
-      "lon": 3.7342,
-      "until": "2027-09-01",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22477040",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.34346,
-      "lon": 4.29006,
-      "until": "2026-12-04",
-      "province": "oost-vlaanderen",
-      "place": "Beveren"
-    },
-    {
-      "id": "EVT22561844",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 50.81683,
-      "lon": 3.09585,
-      "until": "2026-12-18",
-      "province": "west-vlaanderen",
-      "place": "Roeselare"
-    },
-    {
-      "id": "EVT22290653",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.24618,
-      "lon": 4.42564,
-      "until": "2030-12-31",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22582226",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.03394,
-      "lon": 3.7396,
-      "until": "2026-12-03",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22585743",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.29557,
-      "lon": 5.08976,
-      "until": "2026-12-19",
-      "province": "antwerpen",
-      "place": "Mol"
-    },
-    {
-      "id": "EVT22452188",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.16649,
-      "lon": 4.61298,
-      "until": "2027-01-04",
-      "province": "antwerpen",
-      "place": "Lier"
-    },
-    {
-      "id": "EVT22587439",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.69952,
-      "lon": 5.16463,
+      "lat": 51.07316,
+      "lon": 5.38077,
       "until": "",
       "province": "limburg",
-      "place": "Sint-Truiden"
-    },
-    {
-      "id": "EVT22501406",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.86361,
-      "lon": 4.45149,
-      "until": "2026-12-18",
-      "province": "vlaams-brabant",
-      "place": "Zaventem"
-    },
-    {
-      "id": "EVT22563610",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.26209,
-      "lon": 4.41843,
-      "until": "2026-12-18",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22347947",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.85653,
-      "lon": 4.64431,
-      "until": "2026-12-31",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
-      "id": "EVT22302896",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.88919,
-      "lon": 4.4561,
-      "until": "2027-06-11",
-      "province": "vlaams-brabant",
-      "place": "Zaventem"
-    },
-    {
-      "id": "EVT22583399",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.03266,
-      "lon": 4.10782,
-      "until": "2026-12-18",
-      "province": "oost-vlaanderen",
-      "place": "Dendermonde"
-    },
-    {
-      "id": "EVT22560627",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.97421,
-      "lon": 3.10499,
-      "until": "2026-12-18",
-      "province": "west-vlaanderen",
-      "place": "Roeselare"
-    },
-    {
-      "id": "EVT22341374",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.2247,
-      "lon": 3.40542,
-      "until": "2027-07-30",
-      "province": "oost-vlaanderen",
-      "place": "Eeklo"
-    },
-    {
-      "id": "EVT22583396",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.03347,
-      "lon": 4.09643,
-      "until": "2026-12-18",
-      "province": "oost-vlaanderen",
-      "place": "Dendermonde"
-    },
-    {
-      "id": "EVT22534690",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.11118,
-      "lon": 3.7269,
-      "until": "2027-01-04",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
+      "place": "Peer"
     }
   ]
 }
