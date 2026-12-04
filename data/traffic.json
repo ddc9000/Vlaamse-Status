@@ -1,69 +1,179 @@
 {
-  "updated": "2026-12-04T09:02:49.998724",
+  "updated": "2026-12-04T18:10:52.711483",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 6,
+  "warnings": 17,
   "items": [
     {
-      "id": "EVT22591085",
+      "id": "EVT22592145",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.13803,
-      "lon": 4.37803,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22591086",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.10118,
-      "lon": 3.75752,
+      "lat": 51.00303,
+      "lon": 3.75386,
       "until": "",
       "province": "oost-vlaanderen",
       "place": "Gent"
     },
     {
-      "id": "EVT22590752",
+      "id": "EVT22591544",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.13312,
-      "lon": 4.37688,
+      "lat": 50.83484,
+      "lon": 4.48374,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Tervuren"
+    },
+    {
+      "id": "EVT22592154",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.16,
+      "lon": 4.8057,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Herentals"
+    },
+    {
+      "id": "EVT22592252",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.04044,
+      "lon": 3.73547,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22591273",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88082,
+      "lon": 4.46102,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22592250",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.87596,
+      "lon": 4.27452,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22592310",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.81213,
+      "lon": 4.47217,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Tervuren"
+    },
+    {
+      "id": "EVT22591634",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.84471,
+      "lon": 4.28123,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22592211",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88166,
+      "lon": 4.28396,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22592274",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.13885,
+      "lon": 4.37843,
       "until": "",
       "province": "antwerpen",
       "place": "Boom"
     },
     {
-      "id": "EVT22591072",
+      "id": "EVT22592290",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.21376,
-      "lon": 4.35181,
+      "lat": 51.13468,
+      "lon": 3.27591,
       "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
+      "province": "west-vlaanderen",
+      "place": "Brugge"
     },
     {
-      "id": "EVT22591084",
+      "id": "EVT22591566",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.20784,
-      "lon": 4.36925,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22591019",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.91385,
-      "lon": 4.38577,
+      "lat": 50.72026,
+      "lon": 4.24501,
       "until": "",
       "province": "vlaams-brabant",
-      "place": "Vilvoorde"
+      "place": "Halle"
+    },
+    {
+      "id": "EVT22592307",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.21141,
+      "lon": 4.46309,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22592036",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.20983,
+      "lon": 4.34005,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22592298",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.20252,
+      "lon": 4.43825,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22591870",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.8155,
+      "lon": 4.28836,
+      "until": "",
+      "province": "brussel",
+      "place": "Anderlecht"
+    },
+    {
+      "id": "EVT22591774",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.19985,
+      "lon": 4.31791,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Beveren"
     },
     {
       "id": "EVT22290599",
@@ -136,16 +246,6 @@
       "place": "Gent"
     },
     {
-      "id": "EVT22477040",
-      "label": "Weg afgesloten",
-      "severity": "info",
-      "lat": 51.34346,
-      "lon": 4.29006,
-      "until": "2026-12-04",
-      "province": "oost-vlaanderen",
-      "place": "Beveren"
-    },
-    {
       "id": "EVT22561844",
       "label": "Weg afgesloten",
       "severity": "info",
@@ -154,6 +254,16 @@
       "until": "2026-12-18",
       "province": "west-vlaanderen",
       "place": "Roeselare"
+    },
+    {
+      "id": "EVT22591965",
+      "label": "Weg afgesloten",
+      "severity": "info",
+      "lat": 51.34346,
+      "lon": 4.29006,
+      "until": "2027-01-18",
+      "province": "oost-vlaanderen",
+      "place": "Beveren"
     },
     {
       "id": "EVT22290653",
@@ -196,24 +306,14 @@
       "place": "Destelbergen"
     },
     {
-      "id": "EVT22590777",
+      "id": "EVT22592137",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 50.82017,
-      "lon": 4.84114,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tienen"
-    },
-    {
-      "id": "EVT22590758",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.918,
-      "lon": 4.03365,
+      "lat": 51.23627,
+      "lon": 4.2985,
       "until": "",
       "province": "oost-vlaanderen",
-      "place": "Aalst"
+      "place": "Beveren"
     },
     {
       "id": "EVT22590787",
@@ -304,106 +404,6 @@
       "until": "2026-12-18",
       "province": "oost-vlaanderen",
       "place": "Dendermonde"
-    },
-    {
-      "id": "EVT22563609",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.26447,
-      "lon": 4.40924,
-      "until": "2026-12-18",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22451360",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.93133,
-      "lon": 5.39399,
-      "until": "2026-12-18",
-      "province": "limburg",
-      "place": "Hasselt"
-    },
-    {
-      "id": "EVT22534689",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.12004,
-      "lon": 3.72913,
-      "until": "2026-12-15",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22560628",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 50.97537,
-      "lon": 3.10593,
-      "until": "2026-12-18",
-      "province": "west-vlaanderen",
-      "place": "Roeselare"
-    },
-    {
-      "id": "EVT22534690",
-      "label": "Werken langs de weg",
-      "severity": "info",
-      "lat": 51.11118,
-      "lon": 3.7269,
-      "until": "2026-12-15",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22590899",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.92029,
-      "lon": 2.62264,
-      "until": "2026-12-04",
-      "province": "west-vlaanderen",
-      "place": "Veurne"
-    },
-    {
-      "id": "EVT22590901",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.89042,
-      "lon": 4.65058,
-      "until": "2026-12-04",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
-      "id": "EVT22431605",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 51.06101,
-      "lon": 5.3833,
-      "until": "2027-12-31",
-      "province": "limburg",
-      "place": "Peer"
-    },
-    {
-      "id": "EVT22556034",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.1392,
-      "lon": 5.5903,
-      "until": "2027-03-30",
-      "province": "limburg",
-      "place": "Bree"
-    },
-    {
-      "id": "EVT22584995",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.87515,
-      "lon": 3.435,
-      "until": "2026-12-19",
-      "province": "west-vlaanderen",
-      "place": "Waregem"
     }
   ]
 }
