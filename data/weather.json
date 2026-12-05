@@ -1,86 +1,86 @@
 {
-  "updated": "2026-12-05T01:06:29.500176",
+  "updated": "2026-12-05T09:17:10.361887",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
-      "temp": 6,
-      "windspeed": 4.7,
+      "temp": 7,
+      "windspeed": 6.8,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 7,
-      "min": 5
+      "max": 8,
+      "min": 6
     },
     "oost-vlaanderen": {
       "id": "oost-vlaanderen",
       "name": "Gent",
-      "temp": 5,
-      "windspeed": 5.0,
-      "weathercode": 0,
-      "description": "Helder",
-      "max": 7,
-      "min": 4
+      "temp": 7,
+      "windspeed": 6.5,
+      "weathercode": 3,
+      "description": "Bewolkt",
+      "max": 8,
+      "min": 5
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
-      "temp": 5,
-      "windspeed": 6.5,
-      "weathercode": 2,
-      "description": "Gedeeltelijk bewolkt",
-      "max": 7,
+      "temp": 6,
+      "windspeed": 4.7,
+      "weathercode": 3,
+      "description": "Bewolkt",
+      "max": 8,
       "min": 4
     },
     "limburg": {
       "id": "limburg",
       "name": "Hasselt",
-      "temp": 4,
-      "windspeed": 2.9,
-      "weathercode": 0,
-      "description": "Helder",
+      "temp": 6,
+      "windspeed": 4.3,
+      "weathercode": 3,
+      "description": "Bewolkt",
       "max": 7,
-      "min": 2
+      "min": 3
     },
     "vlaams-brabant": {
       "id": "vlaams-brabant",
       "name": "Leuven",
       "temp": 4,
-      "windspeed": 5.0,
-      "weathercode": 2,
-      "description": "Gedeeltelijk bewolkt",
-      "max": 5,
-      "min": 2
+      "windspeed": 1.1,
+      "weathercode": 3,
+      "description": "Bewolkt",
+      "max": 7,
+      "min": 3
     },
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
-      "temp": 5,
-      "windspeed": 6.1,
+      "temp": 6,
+      "windspeed": 3.2,
       "weathercode": 0,
       "description": "Helder",
-      "max": 6,
-      "min": 4
+      "max": 8,
+      "min": 5
     },
     "lokerse-streek": {
       "id": "lokerse-streek",
       "name": "Lokeren",
-      "temp": 3,
-      "windspeed": 5.0,
-      "weathercode": 0,
-      "description": "Helder",
-      "max": 7,
+      "temp": 6,
+      "windspeed": 4.7,
+      "weathercode": 3,
+      "description": "Bewolkt",
+      "max": 8,
       "min": 3
     },
     "vlaanderen": {
       "id": "vlaanderen",
       "name": "Vlaanderen",
-      "temp": 5,
-      "windspeed": 4.8,
+      "temp": 6,
+      "windspeed": 4.7,
       "weathercode": 0,
-      "description": "Helder",
-      "max": 7,
-      "min": 3
+      "description": "Bewolkt",
+      "max": 8,
+      "min": 4
     }
   }
 }
