@@ -1,36 +1,36 @@
 {
-  "updated": "2026-12-06T00:19:14.170425",
+  "updated": "2026-12-06T07:53:15.359590",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
-      "temp": 6,
-      "windspeed": 7.2,
+      "temp": 5,
+      "windspeed": 5.0,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 7,
+      "max": 6,
       "min": 5
     },
     "oost-vlaanderen": {
       "id": "oost-vlaanderen",
       "name": "Gent",
       "temp": 5,
-      "windspeed": 8.3,
+      "windspeed": 6.5,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 7,
+      "max": 6,
       "min": 5
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
-      "temp": 6,
-      "windspeed": 6.5,
+      "temp": 5,
+      "windspeed": 4.0,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 6,
-      "min": 6
+      "min": 5
     },
     "limburg": {
       "id": "limburg",
@@ -40,13 +40,13 @@
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 5,
-      "min": 4
+      "min": 3
     },
     "vlaams-brabant": {
       "id": "vlaams-brabant",
       "name": "Leuven",
-      "temp": 5,
-      "windspeed": 6.5,
+      "temp": 4,
+      "windspeed": 7.6,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 5,
@@ -55,18 +55,18 @@
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
-      "temp": 5,
-      "windspeed": 6.5,
+      "temp": 4,
+      "windspeed": 10.4,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 6,
+      "max": 5,
       "min": 4
     },
     "lokerse-streek": {
       "id": "lokerse-streek",
       "name": "Lokeren",
       "temp": 5,
-      "windspeed": 6.8,
+      "windspeed": 4.7,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 6,
@@ -76,11 +76,11 @@
       "id": "vlaanderen",
       "name": "Vlaanderen",
       "temp": 5,
-      "windspeed": 7.0,
+      "windspeed": 5.9,
       "weathercode": 0,
       "description": "Bewolkt",
       "max": 6,
-      "min": 5
+      "min": 4
     }
   }
 }
