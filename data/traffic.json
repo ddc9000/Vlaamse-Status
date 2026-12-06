@@ -1,79 +1,19 @@
 {
-  "updated": "2026-12-06T16:39:05.999053",
+  "updated": "2026-12-06T22:59:37.492707",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 7,
+  "warnings": 1,
   "items": [
     {
-      "id": "EVT22592812",
+      "id": "EVT22592876",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 50.8783,
-      "lon": 4.27842,
+      "lat": 50.76495,
+      "lon": 4.5061,
       "until": "",
       "province": "vlaams-brabant",
-      "place": "Dilbeek"
-    },
-    {
-      "id": "EVT22592814",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.79561,
-      "lon": 4.47696,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
-    },
-    {
-      "id": "EVT22592813",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.88369,
-      "lon": 4.46087,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Zaventem"
-    },
-    {
-      "id": "EVT22592803",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.98979,
-      "lon": 3.70617,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22592810",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.02781,
-      "lon": 3.73754,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22592815",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.13514,
-      "lon": 4.37725,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22592816",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.87609,
-      "lon": 4.27474,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Dilbeek"
+      "place": "Overijse"
     },
     {
       "id": "EVT22290599",
@@ -196,6 +136,36 @@
       "place": "Lier"
     },
     {
+      "id": "EVT22592872",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 51.216,
+      "lon": 4.4483,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22592867",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.89869,
+      "lon": 4.10048,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Aalst"
+    },
+    {
+      "id": "EVT22592864",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 51.02004,
+      "lon": 5.20797,
+      "until": "",
+      "province": "limburg",
+      "place": "Beringen"
+    },
+    {
       "id": "EVT22592335",
       "label": "Wegenwerken",
       "severity": "info",
@@ -216,14 +186,24 @@
       "place": "Beveren"
     },
     {
-      "id": "EVT22592360",
+      "id": "EVT22592871",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 51.33407,
-      "lon": 4.34791,
-      "until": "2026-12-07",
+      "lat": 51.05014,
+      "lon": 4.45253,
+      "until": "",
       "province": "antwerpen",
-      "place": "Antwerpen"
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22592875",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.76163,
+      "lon": 4.50981,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Overijse"
     },
     {
       "id": "EVT22501406",
@@ -404,6 +384,26 @@
       "until": "2028-08-31",
       "province": "limburg",
       "place": "Maasmechelen"
+    },
+    {
+      "id": "EVT22530714",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.88909,
+      "lon": 4.45267,
+      "until": "2027-01-31",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22572985",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.80223,
+      "lon": 3.08373,
+      "until": "2026-12-31",
+      "province": "west-vlaanderen",
+      "place": "Roeselare"
     }
   ]
 }
