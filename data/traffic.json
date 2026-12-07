@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-06T22:59:37.492707",
+  "updated": "2026-12-07T03:59:16.323596",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
   "warnings": 1,
   "items": [
     {
-      "id": "EVT22592876",
+      "id": "EVT22592896",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 50.76495,
-      "lon": 4.5061,
+      "lat": 51.08842,
+      "lon": 3.4479,
       "until": "",
-      "province": "vlaams-brabant",
-      "place": "Overijse"
+      "province": "oost-vlaanderen",
+      "place": "Deinze"
     },
     {
       "id": "EVT22290599",
@@ -136,46 +136,6 @@
       "place": "Lier"
     },
     {
-      "id": "EVT22592872",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 51.216,
-      "lon": 4.4483,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22592867",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.89869,
-      "lon": 4.10048,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Aalst"
-    },
-    {
-      "id": "EVT22592864",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 51.02004,
-      "lon": 5.20797,
-      "until": "",
-      "province": "limburg",
-      "place": "Beringen"
-    },
-    {
-      "id": "EVT22592335",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.98688,
-      "lon": 3.69756,
-      "until": "2026-12-07",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
       "id": "EVT22592137",
       "label": "Wegenwerken",
       "severity": "info",
@@ -186,24 +146,14 @@
       "place": "Beveren"
     },
     {
-      "id": "EVT22592871",
+      "id": "EVT22592864",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 51.05014,
-      "lon": 4.45253,
+      "lat": 51.04155,
+      "lon": 5.18588,
       "until": "",
-      "province": "antwerpen",
-      "place": "Mechelen"
-    },
-    {
-      "id": "EVT22592875",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.76163,
-      "lon": 4.50981,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Overijse"
+      "province": "limburg",
+      "place": "Beringen"
     },
     {
       "id": "EVT22501406",
@@ -404,6 +354,56 @@
       "until": "2026-12-31",
       "province": "west-vlaanderen",
       "place": "Roeselare"
+    },
+    {
+      "id": "EVT22549926",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.84447,
+      "lon": 4.28125,
+      "until": "2027-03-05",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22549919",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.84609,
+      "lon": 4.27927,
+      "until": "2027-03-05",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22545523",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.09947,
+      "lon": 3.7124,
+      "until": "2027-01-04",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22464576",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.28979,
+      "lon": 4.37638,
+      "until": "2027-02-07",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22485646",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.89715,
+      "lon": 4.43166,
+      "until": "2027-01-04",
+      "province": "vlaams-brabant",
+      "place": "Vilvoorde"
     }
   ]
 }
