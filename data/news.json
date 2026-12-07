@@ -1,204 +1,262 @@
 {
-  "updated": "2026-12-07T03:59:15.008893",
+  "updated": "2026-12-07T14:35:20.572319",
   "items": [
     {
-      "title": "Vlaamse regering investeert in cyberveiligheid en modernisering digitale infrastructuur",
-      "link": "https://www.hln.be/binnenland/vlaamse-regering-investeert-in-cyberveiligheid-en-modernisering-digitale-infrastructuur~a3ed9b11/",
-      "description": "De Vlaamse regering investeert volgend jaar opnieuw 10 miljoen euro extra in de digitalisering van de Vlaamse overheid. Met het investeringsprogramma Vlaanderen Radicaal Digitaal wil minister-president Matthias Diependae",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "7 dec 04:15",
-      "published": "2026-12-07T03:15:00+00:00"
-    },
-    {
-      "title": "“FBI onderzoekt Alice Huang wegens mogelijke overtredingen van wetgeving rond buitenlandse agenten”",
-      "link": "https://www.hln.be/buitenland/fbi-onderzoekt-alice-huang-wegens-mogelijke-overtredingen-van-wetgeving-rond-buitenlandse-agenten~a4c8748e/",
-      "description": "Chipconcern Nvidia heeft de afgetreden Jensen Huang teruggehaald als CEO na zijn veelbesproken affaires. De komende dagen moet Huang zich tegenover het Amerikaanse Congres verantwoorden over zijn handel en wandel. Volg d",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "7 dec 03:55",
-      "published": "2026-12-07T02:55:00+00:00"
-    },
-    {
-      "title": "FC Varsenare verslaat Club Roeselare",
-      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/midwest/roeselare/fc-varsenare-verslaat-club-roeselare/165639580.html",
-      "description": "Zondag won FC Varsenare haar uitwedstrijd tegen Club Roeselare. De wedstrijd eindigde op 1-3.",
-      "source": "Nieuwsblad West-Vlaanderen",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Roeselare"
-      ],
-      "pubDate": "7 dec 03:28",
-      "published": "2026-12-07T02:28:40+00:00"
-    },
-    {
-      "title": "Handelaars Sleepstraat gaan confrontatie aan met stadsbestuur: “Verandert er niets, stemmen Turken volgende keer anders”",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/gent/handelaars-sleepstraat-gaan-confrontatie-aan-met-stadsbestuur-verandert-er-niets-stemmen-turken-volgende-keer-anders/165615389.html",
-      "description": "Ooit het kloppend hart van de Turkse cultuur in Gent, ondertussen al jaren een straat met weinig schwung en veel leegstand. Verschillende handelaars van de Sleepstraat zijn gefrustreerd door de opeenstapeling van problem",
-      "source": "Nieuwsblad Oost-Vlaanderen",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Gent"
-      ],
-      "pubDate": "7 dec 03:01",
-      "published": "2026-12-07T02:01:00+00:00"
-    },
-    {
-      "title": "KIJK. Sint en Piet ontvangen in de knusse chalet van Kasseitje: “We gaan de drempel toch verlagen”",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/lochristi/kijk.-sint-en-piet-ontvangen-in-de-knusse-chalet-van-kasseitje-we-gaan-de-drempel-toch-verlagen/165612699.html",
-      "description": "Weinig wijken als Kasseitje in Lochristi waar de laatste jaren zoveel jonge gezinnen zijn neergestreken. Sint en Piet hadden zaterdag dan ook hun handen vol met de lange lijst kindjes die langskwam in het gezellige clubl",
-      "source": "Nieuwsblad Oost-Vlaanderen",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lochristi"
-      ],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
-    },
-    {
-      "title": "Defect aan verwarmingsketel doet CO-alarm afgaan",
-      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/alveringem/defect-aan-verwarmingsketel-doet-co-alarm-afgaan/165638584.html",
-      "description": "Brandweer Westhoek post Lo-Reninge moest zondagavond rond 21.45 uur uitrukken naar een woning in het centrum van Alveringem om er een CO-meting uit te voeren.",
-      "source": "Nieuwsblad West-Vlaanderen",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
-    },
-    {
-      "title": "Schouwbrand snel onder controle",
-      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/ieper/schouwbrand-snel-onder-controle/165636201.html",
-      "description": "Brandweer Westhoek post Ieper moest zondagavond rond 18.45 uur uitrukken voor een schouwbrand in de Melkerijstraat in Dikkebus.",
-      "source": "Nieuwsblad West-Vlaanderen",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Ieper"
-      ],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
-    },
-    {
-      "title": "Methodeonderwijs boomt in de provincie Antwerpen: drie nieuwe freinetscholen op komst",
-      "link": "https://www.nieuwsblad.be/regio/antwerpen/kempen/turnhout/methodeonderwijs-boomt-in-de-provincie-antwerpen-drie-nieuwe-freinetscholen-op-komst/165638740.html",
-      "description": "De Kempen krijgen er op 1 september 2027 drie nieuwe secundaire scholen bij. Vzw Keerpunt, dat al enkele freinetscholen voor middelbaar onderwijs heeft geopend in Brussel en Vlaanderen, gaat nu aan de slag in Turnhout, M",
+      "title": "Thomas More Hogeschool schrapt en bundelt opleidingen: “Studenten kunnen hun opleiding nog afmaken”",
+      "link": "https://www.nieuwsblad.be/regio/antwerpen/kempen/geel/thomas-more-hogeschool-schrapt-en-bundelt-opleidingen-studenten-kunnen-hun-opleiding-nog-afmaken/165669645.html",
+      "description": "Vorige week raakte bekend dat Vlaamse hogescholen vanaf volgend academiejaar verschillende opleidingen schrappen of bundelen. Vlaams minister van Onderwijs Zuhal Demir (N-VA) schaarde zich achter die oefening. In de prov",
       "source": "Nieuwsblad Antwerpen",
       "province": "antwerpen",
       "provinces": [
-        "antwerpen",
+        "antwerpen"
+      ],
+      "places": [],
+      "pubDate": "7 dec 15:34",
+      "published": "2026-12-07T14:34:14+00:00"
+    },
+    {
+      "title": "Laatste tractorsprint naar de EU-eindmeet: boeren kondigen grote betoging aan in december",
+      "link": "https://www.hln.be/binnenland/laatste-tractorsprint-naar-de-eu-eindmeet-boeren-kondigen-grote-betoging-aan-in-december~ae90b269/",
+      "description": "Landbouwers uit heel Europa komen donderdag 17 december in Brussel samen voor een grote betoging tegen de geplande besparingen op het Europese landbouwbudget. Boerenbond laat maandag in een persbericht weten dat het die ",
+      "source": "HLN",
+      "province": "brussel",
+      "provinces": [
         "brussel"
       ],
       "places": [
-        "Antwerpen",
-        "Turnhout",
         "Brussel"
       ],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
+      "pubDate": "7 dec 15:33",
+      "published": "2026-12-07T14:33:31+00:00"
     },
     {
-      "title": "Methodescholen kunnen onderwijs verrijken",
-      "link": "https://www.gva.be/regio/antwerpen/methodescholen-kunnen-onderwijs-verrijken/165626719.html",
-      "description": "Volgend schooljaar openen in de Kempen drie nieuwe freinetscholen voor middelbaar onderwijs. Een illustratie van het grote succes van de methodescholen in Vlaanderen. Of dat een goede zaak is voor de kwaliteit van onderw",
-      "source": "GVA",
-      "province": "antwerpen",
+      "title": "Brandweer blust schoolbus in Laken nadat motor vuur vat",
+      "link": "https://www.bruzz.be/actua/veiligheid/brandweer-blust-schoolbus-laken-nadat-motor-vuur-vat-2026-12-07",
+      "description": "In de Lakense Chrysantenstraat heeft maandagnamiddag een schoolbus vuur gevat. De brandweer kon het voertuig snel blussen. Er vielen geen gewonden.",
+      "source": "BRUZZ",
+      "province": "brussel",
       "provinces": [
-        "antwerpen"
+        "brussel"
       ],
       "places": [],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
+      "pubDate": "7 dec 15:33",
+      "published": "2026-12-07T14:33:18+00:00"
     },
     {
-      "title": "Wat als je partner een seriemoordenaar blijkt? “Niet alleen je heden, ook je verleden verandert plots”",
-      "link": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/wat-als-je-partner-een-seriemoordenaar-blijkt-niet-alleen-je-heden-ook-je-verleden-verandert-plots/165567431.html",
-      "description": "Wat als op een doodgewone dag de deurbel gaat, je opendoet en de politie je de meest ondenkbare boodschap meedeelt: de persoon met wie je jarenlang lief en leed deelde, blijkt een seriemoordenaar. “Het zal tijd vragen om",
+      "title": "Museum Hof van Busleyden steunt De Warmste Week met Bourgondisch Wafelen: “Wafels brengen mensen al eeuwenlang samen”",
+      "link": "https://www.nieuwsblad.be/regio/antwerpen/rivierenland/mechelen/museum-hof-van-busleyden-steunt-de-warmste-week-met-bourgondisch-wafelen-wafels-brengen-mensen-al-eeuwenlang-samen/165669438.html",
+      "description": "Het Museum Hof van Busleyden in Mechelen bakt op zondag 13 december wafels voor het goede doel. Tijdens Bourgondisch Wafelen kunnen bezoekers genieten van een lekkere wafel met bourgondische twist en tegelijkertijd De Wa",
       "source": "Nieuwsblad Antwerpen",
       "province": "antwerpen",
       "provinces": [
         "antwerpen"
       ],
-      "places": [],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
+      "places": [
+        "Mechelen"
+      ],
+      "pubDate": "7 dec 15:32",
+      "published": "2026-12-07T14:32:01+00:00"
     },
     {
-      "title": "Almaar meer ouders kiezen voor een methodeschool: wat houdt dat juist in?",
-      "link": "https://www.gva.be/regio/antwerpen/almaar-meer-ouders-kiezen-voor-een-methodeschool-wat-houdt-dat-juist-in/165615806.html",
-      "description": "In de Kempen komen er volgend schooljaar drie middelbare freinetscholen bij. Methodeonderwijs wordt jaar na jaar populairder in Vlaanderen. Over de laatste tien jaar steeg het aantal leerlingen in de basisschool in metho",
-      "source": "GVA",
-      "province": "antwerpen",
+      "title": "Frances Lefebure (38) en Jits Van Belle (50) hekelen Vlaamse fictiewereld: “Tegenwoordig zijn alle rollen voor twintigers en veertigers, en altijd de happy few”",
+      "link": "https://www.hln.be/showbizz/frances-lefebure-38-en-jits-van-belle-50-hekelen-vlaamse-fictiewereld-tegenwoordig-zijn-alle-rollen-voor-twintigers-en-veertigers-en-altijd-de-happy-few~a0720a2d/",
+      "description": "“Ik heb nu veel meer last van gierende hormonen dan in mijn puberteit.” Frances Lefebure (38) was geen lastige tiener: haar mama, die ze jong verloor aan kanker, was toen al ziek. Samen met Jits Van Belle (50) blikt ze i",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "7 dec 15:30",
+      "published": "2026-12-07T14:30:07+00:00"
+    },
+    {
+      "title": "Sylvia (56) en Jan (65) openen belevingsstudio Glasmakers op Vissersplein: “Je hoeft geen kunstenaar te zijn”",
+      "link": "https://kw.be/nieuws/economie/lokale-handel/sylvia-56-en-jan-65-openen-belevingsstudio-glasmakers-op-vissersplein-je-hoeft-geen-kunstenaar-te-zijn/",
+      "description": "Een origineel geschenk maken of gewoon even creatief bezig zijn? Vanaf vrijdag 4 december kunnen geïnteresseerden terecht bij Glasmakers op het Vissersplein in Oostende. Sylvia De Nobele (56) en echtgenoot Jan Demasieres",
+      "source": "KW",
+      "province": "west-vlaanderen",
       "provinces": [
-        "antwerpen"
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Oostende"
+      ],
+      "pubDate": "7 dec 15:30",
+      "published": "2026-12-07T14:30:00+00:00"
+    },
+    {
+      "title": "Elf winnaars krijgen prijzen voor wandelzoektocht van werkgroep 11.11.11",
+      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/denderregio/hamme/elf-winnaars-krijgen-prijzen-voor-wandelzoektocht-van-werkgroep-11.11.11/165639121.html",
+      "description": "De werkgroep 11.11.11 reikte de prijzen uit van haar 6de wandelzoektocht.",
+      "source": "Nieuwsblad Oost-Vlaanderen",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
       ],
       "places": [],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
+      "pubDate": "7 dec 15:30",
+      "published": "2026-12-07T14:30:00+00:00"
     },
     {
-      "title": "“Er zijn veel emoties geweest”: hoe Roos Vanotterdijk zich herpakte na WK vol drama",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/er-zijn-veel-emoties-geweest-hoe-roos-vanotterdijk-zich-herpakte-na-wk-vol-drama/165631147.html",
-      "description": "Roos Vanotterdijk is vice-wereldkampioene op de 100 meter vlinderslag. Peking dreigde het WK van de gemiste kansen te worden, maar net toen de druk het hoogst werd, hees de Houthalense zwemster zich over alle tegenslagen",
+      "title": "Verdachte aangehouden voor brandbomaanslag in Steenhuffel",
+      "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/verdachte-aangehouden-voor-brandbomaanslag-in-steenhuffel/165668937.html",
+      "description": "In het onderzoek naar een brandbomaanslag op een woning in Steenhuffel heeft de Federale Gerechtelijke Politie Halle-Vilvoorde een verdachte gearresteerd. De 20-jarige man uit het Brusselse werd voorgeleid bij de onderzo",
+      "source": "Nieuwsblad Vlaams-Brabant",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant",
+        "brussel"
+      ],
+      "places": [
+        "Vilvoorde",
+        "Brussel"
+      ],
+      "pubDate": "7 dec 15:28",
+      "published": "2026-12-07T14:28:00+00:00"
+    },
+    {
+      "title": "Vanaf juli 2028 alleen nog vieringen in Sint-Baafskerk: Emmaüsparochie stoot twee kerken af",
+      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/vanaf-juli-2028-alleen-nog-vieringen-in-sint-baafskerk-emmausparochie-stoot-twee-kerken-af/165655980.html",
+      "description": "De Sint-Baafskerk wordt vanaf 1 juli 2028 de enige kerk voor vieringen binnen de Sint-Emmaüsparochie. \"We vragen de kerkfabriek en de stad Brugge om de kerk in orde te brengen”, zegt pastoor Filip Vanbesien.",
+      "source": "Nieuwsblad West-Vlaanderen",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Brugge"
+      ],
+      "pubDate": "7 dec 15:27",
+      "published": "2026-12-07T14:27:00+00:00"
+    },
+    {
+      "title": "Jarenlange heroïneverslaving kost man opnieuw zijn rijbewijs: “Zo laag kun je vallen door drugs”",
+      "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/dilbeek/jarenlange-heroneverslaving-kost-man-opnieuw-zijn-rijbewijs-zo-laag-kun-je-vallen-door-drugs/165665033.html",
+      "description": "Roekeloos rijgedrag bracht twee keer aan het licht dat een man reed hoewel hij eerder rijongeschikt was verklaard. De man zelf gaf aan dat hij, na een jarenlange heroïneverslaving, weer op de goede weg is. Aan een zware ",
+      "source": "Nieuwsblad Vlaams-Brabant",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [],
+      "pubDate": "7 dec 15:25",
+      "published": "2026-12-07T14:25:00+00:00"
+    },
+    {
+      "title": "Aardbeving, gifgasaanval en de verovering van Andalusië: Heemkring Waregemse Verhalen pakt uit met bijzonder jaarboek",
+      "link": "https://kw.be/nieuws/cultuur/boeken/aardbeving-gifgasaanval-en-de-verovering-van-andalusie-heemkring-waregemse-verhalen-pakt-uit-met-bijzonder-jaarboek/",
+      "description": "Een stukje lokale geschiedenis onder de kerstboom? Geschied- en Heemkundig Genootschap Waregemse Verhalen heeft zijn Jaarboek 2026 klaar. Het is intussen het derde werk op rij. The post Aardbeving, gifgasaanval en de ver",
+      "source": "KW",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [],
+      "pubDate": "7 dec 15:24",
+      "published": "2026-12-07T14:24:50+00:00"
+    },
+    {
+      "title": "Daisy Vervenne, aangehouden adjunct-kabinetschef van minister Verlinden, verschijnt dinsdag voor raadkamer",
+      "link": "https://kw.be/nieuws/criminaliteit/fraude/daisy-vervenne-aangehouden-adjunct-kabinetschef-van-minister-verlinden-verschijnt-dinsdag-voor-raadkamer/",
+      "description": "Daisy Vervenne , de voormalig adjunct-kabinetschef van de beleidscel Justitie die onder aanhoudingsbevel is geplaatst voor omkoping, valsheid in geschrifte, illegale belangenvermenging, schending beroepsgeheim en deelnam",
+      "source": "KW",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [],
+      "pubDate": "7 dec 15:23",
+      "published": "2026-12-07T14:23:16+00:00"
+    },
+    {
+      "title": "19-jarige Hasselaar verdacht van drugsdealen",
+      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/19-jarige-hasselaar-verdacht-van-drugsdealen/165668490.html",
+      "description": "De politie heeft afgelopen weekend een 19-jarige e-stepper aan de kant gezet bij een overlast controle. De Hasselaar had hasj, twee gsm’s en geld bij zich. Bij een huiszoeking vonden de agenten nog dealershoveelheden has",
       "source": "Nieuwsblad Limburg",
       "province": "limburg",
       "provinces": [
         "limburg"
       ],
       "places": [],
-      "pubDate": "7 dec 03:00",
-      "published": "2026-12-07T02:00:00+00:00"
+      "pubDate": "7 dec 15:21",
+      "published": "2026-12-07T14:21:06+00:00"
     },
     {
-      "title": "Explosie aan woning in Berchem: “Onderzoeken betrokkenheid van twee personen”",
-      "link": "https://www.hln.be/antwerpen/explosie-aan-woning-in-berchem-onderzoeken-betrokkenheid-van-twee-personen~a21519d3/",
-      "description": "In de nacht van zondag op maandag heeft zich kort na middernacht een explosie voorgedaan aan een woning aan de Diksmuidelaan in Berchem. De materiële schade bleef beperkt. Niemand raakte gewond. Kort na de feiten trof de",
+      "title": "“Jongens van de A-kern gaven ons een meerwaarde”: HO Kalken B schrijft derby bij SKV Overmere op zijn naam",
+      "link": "https://www.nieuwsblad.be/sport/sportregio/jongens-van-de-a-kern-gaven-ons-een-meerwaarde-ho-kalken-b-schrijft-derby-bij-skv-overmere-op-zijn-naam/165310925.html",
+      "description": "Onderin de rangschikking deed HO Kalken B een goede zaak door met 1-2 bij SKV Overmere te winnen. Overmere verzuimde zo om via een zege de top vijf binnen te dringen.",
+      "source": "Nieuwsblad Oost-Vlaanderen",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Laarne"
+      ],
+      "pubDate": "7 dec 15:20",
+      "published": "2026-12-07T14:20:00+00:00"
+    },
+    {
+      "title": "Co-leider Coretec Oostende gaat op bezoek bij reeds uitgeschakeld Dinamo Boekarest, maar toch is Simon Buysse op z’n hoede: “Zege in Girona nu bevestigen”",
+      "link": "https://www.nieuwsblad.be/sport/sportregio/co-leider-coretec-oostende-gaat-op-bezoek-bij-reeds-uitgeschakeld-dinamo-boekarest-maar-toch-is-simon-buysse-op-zn-hoede-zege-in-girona-nu-bevestigen/165523788.html",
+      "description": "Op de achtste van tien speeldagen in poule B van de FIBA Europe Cup gaat co-leider Coretec Oostende dinsdagavond op verplaatsing bij het Roemeense Dinamo Boekarest op zoek naar een vierde Europese zege op rij.",
+      "source": "Nieuwsblad West-Vlaanderen",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Oostende"
+      ],
+      "pubDate": "7 dec 15:19",
+      "published": "2026-12-07T14:19:53+00:00"
+    },
+    {
+      "title": "Minder metro-ingangen en meer groen: voorontwerp Antwerpse Meir is goedgekeurd",
+      "link": "https://www.hln.be/antwerpen/minder-metro-ingangen-en-meer-groen-voorontwerp-antwerpse-meir-is-goedgekeurd~a807e47e/",
+      "description": "Na een eerste concept is nu ook het voorontwerp voor de heraanleg van de Meir en de omliggende straten goedgekeurd. Er komt meer ruimte en comfort voor voetgangers, meer groen, meer zitplekken, beter zicht op de erfgoedp",
       "source": "HLN Antwerpen",
       "province": "antwerpen",
       "provinces": [
         "antwerpen"
       ],
-      "places": [],
-      "pubDate": "7 dec 01:38",
-      "published": "2026-12-07T00:38:00+00:00"
+      "places": [
+        "Antwerpen"
+      ],
+      "pubDate": "7 dec 15:19",
+      "published": "2026-12-07T14:19:00+00:00"
     },
     {
-      "title": "Zwaar bewolkt in Lokeren in de nacht",
-      "link": "https://www.hln.be/lokeren/weer-lokeren~acc403de/",
-      "description": "Veel bewolking maar het blijft waarschijnlijk droog in Lokeren. De temperatuur ligt rond de 5 graden. De wind is zwak en gaat uit het zuidoosten waaien.",
+      "title": "Directie Den Azalee reageert op onrust: “Reorganisatie is geen afbouw, maar heroriëntering”",
+      "link": "https://www.hln.be/sint-niklaas/directie-den-azalee-reageert-op-onrust-reorganisatie-is-geen-afbouw-maar-herorientering~a6e7dfca/",
+      "description": "Maatwerkbedrijf Den Azalee in Sint-Niklaas reageert op de onrust bij sommige personeelsleden over de geplande reorganisatie. Volgens de directie behouden alle maatwerkers en op één na alle coaches hun plek. De nieuwe wer",
       "source": "HLN Lokeren",
       "province": "oost-vlaanderen",
       "provinces": [
         "oost-vlaanderen"
       ],
       "places": [
-        "Lokeren"
+        "Lokeren",
+        "Sint-Niklaas"
       ],
-      "pubDate": "7 dec 01:04",
-      "published": "2026-12-07T00:04:00+00:00"
+      "pubDate": "7 dec 15:18",
+      "published": "2026-12-07T14:18:00+00:00"
     },
     {
-      "title": "Wolken met lokaal kans op mist, weinig ruimte voor opklaringen. in Brussel in de nacht",
-      "link": "https://www.hln.be/brussel/weer-brussel~a3dc699d/",
-      "description": "In in Brussel is het bewolkt, maar het blijft droog. De maximumtemperatuur ligt rond de 4 graden. De oostelijke wind is zwak.",
-      "source": "HLN Brussel",
+      "title": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
+      "link": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
+      "description": "Na jaren onderhandelen heeft minister van Onderwijs Zuhal Demir (N-VA) eindelijk een lerarenloopbaanpact te pakken. Minister, vakbonden en onderwijskoepels raakten het zondagavond eens over een plan, zo verneemt onze red",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "7 dec 15:18",
+      "published": "2026-12-07T14:18:00+00:00"
+    },
+    {
+      "title": "Sammy Mahdi hoopt aan Lambermont op spoedig akkoord: “Er zijn andere mensen waar ik liever tijd mee doorbreng in kerstperiode”",
+      "link": "https://www.standaard.be/politiek/sammy-mahdi-hoopt-aan-lambermont-op-spoedig-akkoord-er-zijn-andere-mensen-waar-ik-liever-tijd-mee-doorbreng-in-kerstperiode/35089272.html",
+      "description": "Lees hier alle updates over de federale, Vlaamse, Waalse en Brusselse politiek.",
+      "source": "De Standaard",
       "province": "brussel",
       "provinces": [
         "brussel"
@@ -206,72 +264,27 @@
       "places": [
         "Brussel"
       ],
-      "pubDate": "7 dec 01:04",
-      "published": "2026-12-07T00:04:00+00:00"
+      "pubDate": "7 dec 15:17",
+      "published": "2026-12-07T14:17:00+00:00"
     },
     {
-      "title": "Vermiste tiener uit Elsene in goede gezondheid teruggevonden",
-      "link": "https://www.nieuwsblad.be/nieuws/vermiste-tiener-uit-elsene-in-goede-gezondheid-teruggevonden/165639291.html",
-      "description": "De 15-jarige jongen die zondag vermist raakte in Elsene, is in goede gezondheid teruggevonden.",
-      "source": "Nieuwsblad Brussel",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Elsene"
-      ],
-      "pubDate": "7 dec 00:25",
-      "published": "2026-12-06T23:25:07+00:00"
-    },
-    {
-      "title": "Stad Brussel wil samen met lokale partners en handelaars ratten verdelgen",
-      "link": "https://www.hln.be/brussel/stad-brussel-wil-samen-met-lokale-partners-en-handelaars-ratten-verdelgen~a715cac5/",
-      "description": "De stad Brussel wil nauwer samenwerken met andere lokale diensten, handelaars, handelsverenigingen en professionals om het rattenprobleem in de hoofdstad te bestrijden. Met een gezamenlijke aanpak wil de stad vooral inze",
+      "title": "Dealer moet zich laten behandelen: “Al tien jaar cannabisgebruiker”",
+      "link": "https://www.hln.be/vilvoorde/dealer-moet-zich-laten-behandelen-al-tien-jaar-cannabisgebruiker~ac31888b/",
+      "description": "Een Vilvoordenaar is veroordeeld tot 18 maanden cel met probatie-uitstel voor het verhandelen van drugs.",
       "source": "HLN Brussel",
       "province": "brussel",
       "provinces": [
         "brussel"
-      ],
-      "places": [
-        "Brussel"
-      ],
-      "pubDate": "7 dec 00:09",
-      "published": "2026-12-06T23:09:00+00:00"
-    },
-    {
-      "title": "Sint-Truiden huurt noodwoning per vergissing voor negen jaar",
-      "link": "https://www.hbvl.be/regio/limburg/sint-truiden/sint-truiden-huurt-noodwoning-per-vergissing-voor-negen-jaar/165594516.html",
-      "description": "Het OCMW van Sint-Truiden wilde een noodwoning in de sociale wijk Nonnentap nog een halfjaar langer huren. Maar door een administratieve vergissing zit het stadsbestuur plots met een contract van negen jaar. Toch ziet sc",
-      "source": "HBVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Sint-Truiden"
-      ],
-      "pubDate": "6 dec 23:59",
-      "published": "2026-12-06T22:59:00+00:00"
-    },
-    {
-      "title": "Kristof en Koen starten eerste Limburgse spoorwegmaatschappij op: “We hebben een verzekering van 70 miljoen euro afgesloten”",
-      "link": "https://www.nieuwsblad.be/regio/limburg/oudsbergen/kristof-en-koen-starten-eerste-limburgse-spoorwegmaatschappij-op-we-hebben-een-verzekering-van-70-miljoen-euro-afgesloten/165637047.html",
-      "description": "Met Rail4Rent Logistics heeft Limburg nu ook zijn spoorwegmaatschappij, opgericht door Peltenaar Kristof Christis en Koen Jacobs uit Hamont. “Sinds we onze treinbestuurdersvergunning haalden, is het een passie geworden. ",
-      "source": "Nieuwsblad Limburg",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
       ],
       "places": [],
-      "pubDate": "6 dec 23:59",
-      "published": "2026-12-06T22:59:00+00:00"
+      "pubDate": "7 dec 15:14",
+      "published": "2026-12-07T14:14:30+00:00"
     },
     {
-      "title": "Sneeuwwitje krijgt geen zeven, maar tien dwergen in Genkse inclusieve musical: “Op ons podium telt iedereen mee”",
-      "link": "https://www.hbvl.be/media-en-cultuur/sneeuwwitje-krijgt-geen-zeven-maar-tien-dwergen-in-genkse-inclusieve-musical-op-ons-podium-telt-iedereen-mee/165591414.html",
-      "description": "Wie denkt dat Sneeuwwitje in het bos werd gevonden door zeven dwergen, heeft het mis: het waren er tien. Tenminste toch in ‘Sneeuwwitje en de 10 dwergen’, de inclusieve musical die in Genk wordt opgevoerd. “Deze mensen k",
-      "source": "HBVL",
+      "title": "Opnieuw brandweerschaar uit kazerne gestolen: bij inbraak bij Genkse juwelier werd zo’n apparaat ook gebruikt",
+      "link": "https://www.nieuwsblad.be/regio/limburg/hamont-achel/opnieuw-brandweerschaar-uit-kazerne-gestolen-bij-inbraak-bij-genkse-juwelier-werd-zon-apparaat-ook-gebruikt/165667710.html",
+      "description": "Zaterdag is uit de brandweerkazerne van Budel een hydraulische spreider gestolen. Zo’n toestel wordt gebruikt wanneer personen gekneld zitten. Het is al de zoveelste diefstal van dit soort brandweermateriaal. Bij een inb",
+      "source": "Nieuwsblad Limburg",
       "province": "limburg",
       "provinces": [
         "limburg"
@@ -279,88 +292,406 @@
       "places": [
         "Genk"
       ],
-      "pubDate": "6 dec 23:59",
-      "published": "2026-12-06T22:59:00+00:00"
+      "pubDate": "7 dec 15:11",
+      "published": "2026-12-07T14:11:25+00:00"
     },
     {
-      "title": "Antwerp snakt naar de wintermercato, maar haalt coach Compper die wel?",
-      "link": "https://www.standaard.be/sport/antwerp-snakt-naar-de-wintermercato-maar-haalt-coach-compper-die-wel/165637176.html",
-      "description": "Na de 6 op 33 in de competitie nu ook roemloos gewipt in de beker: het houdt niet op voor Antwerp. Steeds opnieuw worden de zwakheden in de kern blootgelegd, en hoewel er een winterstop is om zaken recht te zetten, blijf",
+      "title": "Benieuwd waar De Wever over de begroting vergadert? Het Lambermontgebouw is online te bezoeken",
+      "link": "https://www.standaard.be/politiek/benieuwd-waar-de-wever-over-de-begroting-vergadert-het-lambermontgebouw-is-online-te-bezoeken/165662645.html",
+      "description": "Premier De Wever overlegt met de partijvoorzitters van zijn regering over de begroting in het Lambermontgebouw, waar al grote akkoorden zijn gesloten. Je kunt het gebouw virtueel bezoeken.",
       "source": "De Standaard",
       "province": "vlaanderen",
       "provinces": [],
       "places": [],
-      "pubDate": "6 dec 23:59",
-      "published": "2026-12-06T22:59:00+00:00"
+      "pubDate": "7 dec 15:04",
+      "published": "2026-12-07T14:04:56+00:00"
     },
     {
-      "title": "Na bewogen Formule 1-seizoen is het slotakkoord toch weer voor Max Verstappen",
-      "link": "https://www.standaard.be/sport/na-bewogen-formule-1-seizoen-is-het-slotakkoord-toch-weer-voor-max-verstappen/165630954.html",
-      "description": "Met de GP van Abu Dhabi is het doek gevallen over jaargang 2026 van de Formule 1. De laatste race van het seizoen ging naar Max Verstappen, Kimi Antonelli werd de jongste wereldkampioen uit de geschiedenis. Maar wat onth",
-      "source": "De Standaard",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "6 dec 23:59",
-      "published": "2026-12-06T22:59:00+00:00"
-    },
-    {
-      "title": "De bekeruitschakeling als druppel: Antwerp ontslaat coach Marvin Compper",
-      "link": "https://www.hln.be/antwerp/de-bekeruitschakeling-als-druppel-antwerp-ontslaat-coach-marvin-compper~a8220c3e7/",
-      "description": "Antwerp heeft coach Marvin Compper ontslagen. De pijnlijke bekeruitschakeling tegen OH Leuven was de druppel. Assistent Jelle Coen neemt voorlopig de leiding over.",
-      "source": "HLN",
-      "province": "vlaams-brabant",
+      "title": "Animal Rights dient strafklacht in voor dierenmishandeling van kalf door VDK-student UGent",
+      "link": "https://vrtnws.be/p.RaJy0PqQ6",
+      "description": "Dierenrechtenorganisatie Animal Rights heeft een strafklacht ingediend tegen een lid van de studentenkring van de dierenartsen in Gent (VDK) voor mogelijk seksuele handelingen met een kalf. Het parket voerde al een opspo",
+      "source": "VRT NWS",
+      "province": "oost-vlaanderen",
       "provinces": [
-        "vlaams-brabant"
+        "oost-vlaanderen"
       ],
       "places": [
-        "Leuven"
+        "Gent"
       ],
-      "pubDate": "6 dec 23:37",
-      "published": "2026-12-06T22:37:00+00:00"
+      "pubDate": "7 dec 15:02",
+      "published": "2026-12-07T14:02:10+00:00"
     },
     {
-      "title": "Dirk Kuyt zag bij vuurdoop fans het verschil maken tegen Antwerp: “Je voelde dat ze ons naar voren zouden duwen”",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/dirk-kuyt-zag-bij-vuurdoop-fans-het-verschil-maken-tegen-antwerp-je-voelde-dat-ze-ons-naar-voren-zouden-duwen/165366705.html",
-      "description": "Erdoor is erdoor. Dat is zo bij examens en dat is zo bij bekervoetbal. Oud-Heverlee Leuven kwam terug tegen Antwerp zonder sprankelend voetbal en mag uitkijken naar een thuismatch tegen SK Beveren in de kwartfinales. “Ho",
+      "title": "OVERZICHT. Kerstkraampjes in de kerk en een wintermarkt in de brouwerij: de gezelligste kerstmarkten in Limburg",
+      "link": "https://www.nieuwsblad.be/regio/limburg/alken/overzicht.-kerstkraampjes-in-de-kerk-en-een-wintermarkt-in-de-brouwerij-de-gezelligste-kerstmarkten-in-limburg/165666830.html",
+      "description": "Nog op zoek naar een cadeautje voor onder de boom of vooral zin in een glühwein met vrienden? In Limburg kan je deze decembermaand snuisteren op tal van kerstmarkten. Een overzicht van de gezelligste plekken.",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "7 dec 15:00",
+      "published": "2026-12-07T14:00:31+00:00"
+    },
+    {
+      "title": "Xander Martlé komt weer aan de oppervlakte bij Mandel United: “Niet het juiste gevoel bij Lokeren, maar prof zijn blijft een droom”",
+      "link": "https://www.nieuwsblad.be/sport/sportregio/xander-martle-komt-weer-aan-de-oppervlakte-bij-mandel-united-niet-het-juiste-gevoel-bij-lokeren-maar-prof-zijn-blijft-een-droom/165526520.html",
+      "description": "Kiezen is verliezen. Xander Martlé kan het getuigen. Na een termijn bij Jong Cercle kon hij vorige zomer naar Daknam, maar hij ging niet in op het voorstel van Sporting Lokeren en tekende voor twee jaar bij Mandel United",
+      "source": "Nieuwsblad West-Vlaanderen",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren"
+      ],
+      "pubDate": "7 dec 14:59",
+      "published": "2026-12-07T13:59:49+00:00"
+    },
+    {
+      "title": "Wat als je partner een seriemoordenaar blijkt? “Niet alleen je heden, ook je verleden verandert plots”",
+      "link": "https://www.nieuwsblad.be/binnenland/wat-als-je-partner-een-seriemoordenaar-blijkt-niet-alleen-je-heden-ook-je-verleden-verandert-plots/165567431.html",
+      "description": "Wat als op een doodgewone dag de deurbel gaat, je opendoet en de politie je de meest ondenkbare boodschap meedeelt: de persoon met wie je jarenlang lief en leed deelde, blijkt een seriemoordenaar. “Het zal tijd vragen om",
       "source": "Nieuwsblad Vlaams-Brabant",
       "province": "vlaams-brabant",
       "provinces": [
-        "oost-vlaanderen",
+        "vlaams-brabant"
+      ],
+      "places": [],
+      "pubDate": "7 dec 14:52",
+      "published": "2026-12-07T13:52:13+00:00"
+    },
+    {
+      "title": "Brusselse actrice Virginie Efira genomineerd voor Golden Globe voor rol in film 'Soudain'",
+      "link": "https://vrtnws.be/p.3BwxPvn05",
+      "description": "De Brusselse actrice Virginie Efira is genomineerd voor een Golden Globe in de categorie beste vrouwelijke hoofdrol voor haar vertolking in de film 'Soudain' van de Japanse cineast Ryusuke Hamaguchi. Die film zelf heeft ",
+      "source": "VRT NWS",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [
+        "Brussel"
+      ],
+      "pubDate": "7 dec 14:50",
+      "published": "2026-12-07T13:50:08+00:00"
+    },
+    {
+      "title": "“Haargel is oorzaak van positieve alcoholtest”: beklaagde komt met opvallend excuus naar rechtbank",
+      "link": "https://www.hln.be/sint-niklaas/haargel-is-oorzaak-van-positieve-alcoholtest-beklaagde-komt-met-opvallend-excuus-naar-rechtbank~a3f6ecca/",
+      "description": "Voor een pakje sigaretten stapte S. uit het Oost-Vlaamse Beveren na een nieuwjaarsfeestje in zijn wagen. Hij botste tegen een geparkeerde auto, reed weg en werd thuis door de politie betrapt. Nu riskeert hij voor de rech",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Beveren"
+      ],
+      "pubDate": "7 dec 14:46",
+      "published": "2026-12-07T13:46:00+00:00"
+    },
+    {
+      "title": "Belgische marine volgt Russisch konvooi met oorlogsschip voor de kust",
+      "link": "https://vrtnws.be/p.5waj8nxNl",
+      "description": "Een konvooi van Russische schepen is in de nacht van zondag op maandag voor de Belgische kust gepasseerd. Dat meldt de Franstalige openbare omroep RTBF. Het gaat om 3 vrachtschepen die in oostelijke richting varen, begel",
+      "source": "VRT NWS",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "7 dec 14:35",
+      "published": "2026-12-07T13:35:17+00:00"
+    },
+    {
+      "title": "Worden moordzaken in onze regio binnenkort niet meer opgelost? \"Wetsartsen dreigen met acties tegen hervormingsplannen\"",
+      "link": "https://www.robtv.be/nieuws/worden-moordzaken-in-onze-regio-binnenkort-niet-meer-opgelost-wetsartsen-dreigen-met-acties-tegen-hervormingsplannen-216482",
+      "description": "Worden moordzaken in onze regio binnenkort niet meer opgelost? Het kan zomaar, want de wetsdokters dreigen met acties tegen de hervormingsplannen binnen hun sector. Als ze niet zelf betrokken worden bij de plannen, zulle",
+      "source": "ROBtv",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [],
+      "pubDate": "7 dec 14:32",
+      "published": "2026-12-07T13:32:06+00:00"
+    },
+    {
+      "title": "Kerstsfeer in Herent: kunstenaar ArtHugo beschildert de ruiten van Herentse winkels met wintertaferelen",
+      "link": "https://www.robtv.be/nieuws/kerstsfeer-in-herent-kunstenaar-arthugo-beschildert-de-ruiten-van-herentse-winkels-met-wintertaferelen-216477",
+      "description": "In Herent worden de komende dagen tientallen ramen van handelszaken omgetoverd tot winterse kunstwerken. Die moeten voor wat kerstsfeer en gezelligheid zorgen in deze donkere periode.",
+      "source": "ROBtv",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [],
+      "pubDate": "7 dec 14:24",
+      "published": "2026-12-07T13:24:15+00:00"
+    },
+    {
+      "title": "Kunst en koekjes voor 100 euro op Art Antwerp: “Opbrengst van de koekendozen is voor KickCancer”, zegt bakkerij Verleysen",
+      "link": "https://www.hln.be/aalst/kunst-en-koekjes-voor-100-euro-op-art-antwerp-opbrengst-van-de-koekendozen-is-voor-kickcancer-zegt-bakkerij-verleysen~ad2d758d/",
+      "description": "Op Art Antwerp 2026 lanceren de Aalsterse verzamelaars Alain en Hilde Verleysen van bakkerij Verleysen The Collectors’ Cookie Tin, een liefdadigheidsproject ten voordele van KickCancer. “Voor 100 euro heb je een kunstwer",
+      "source": "HLN Antwerpen",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Aalst"
+      ],
+      "pubDate": "7 dec 14:13",
+      "published": "2026-12-07T13:13:45+00:00"
+    },
+    {
+      "title": "Nieuwe trajectcontrole in Diest levert al meteen 750.000 euro op: \"Meer dan 12.300 bestuurders reden te snel\"",
+      "link": "https://www.robtv.be/nieuws/nieuwe-trajectcontrole-in-diest-levert-al-meteen-750000-euro-op-meer-dan-12300-bestuurders-reden-te-snel-216480",
+      "description": "De nieuwe trajectcontrole op de Halensebaan in Diest bracht in acht weken tijd liefst 750.000 euro op aan boetes. Van half september tot begin november reden meer dan 12.300 autobestuurders te snel.&nbsp;Dat blijkt uit c",
+      "source": "ROBtv",
+      "province": "vlaams-brabant",
+      "provinces": [
         "vlaams-brabant"
       ],
       "places": [
-        "Beveren",
-        "Leuven"
+        "Diest"
       ],
-      "pubDate": "6 dec 22:37",
-      "published": "2026-12-06T21:37:33+00:00"
+      "pubDate": "7 dec 14:09",
+      "published": "2026-12-07T13:09:22+00:00"
     },
     {
-      "title": "“Alles geven om basisplaats te behouden”: Terry Van De Ven kan topweek niet afsluiten met punten tegen Dender",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/alles-geven-om-basisplaats-te-behouden-terry-van-de-ven-kan-topweek-niet-afsluiten-met-punten-tegen-dender/165366779.html",
-      "description": "Het gaat op en neer bij RSCA Futures, dat is de conclusie na zes matchen onder Karim Mokeddem in 1B. Er is alvast een verbetering na de 1 op 18 onder Jelle Coen. Voor Terry Van De Ven was zijn doelpunt wel de kers op de ",
+      "title": "Acrobate valt meters naar beneden tijdens Sinterklaascircus in de Schorre: “Ze vroeg zelf om de show te laten doorgaan”",
+      "link": "https://www.standaard.be/binnenland/acrobate-valt-meters-naar-beneden-tijdens-sinterklaascircus-in-de-schorre-ze-vroeg-zelf-om-de-show-te-laten-doorgaan/165643999.html",
+      "description": "Een Tsjechische acrobate (36) is zondagnamiddag stevig gevallen tijdens de voorstelling ‘Sinterklaas in het circus’ in het provinciaal recreatiedomein De Schorre in Boom.",
+      "source": "De Standaard",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "7 dec 14:02",
+      "published": "2026-12-07T13:02:08+00:00"
+    },
+    {
+      "title": "Horecaman (35) voor rechter voor verkrachting adoptiedochter (14) en zijn eigen echtgenote: “Toen ze dat filmpje zag, heeft ze meteen de echtscheiding aangevraagd”",
+      "link": "https://www.hln.be/blankenberge/horecaman-35-voor-rechter-voor-verkrachting-adoptiedochter-14-en-zijn-eigen-echtgenote-toen-ze-dat-filmpje-zag-heeft-ze-meteen-de-echtscheiding-aangevraagd~a2db8d61/",
+      "description": "Maandag startte het proces tegen een 35-jarige horecaman uit het West-Vlaamse Blankenberge die ervan wordt beschuldigd zijn adoptiedochter van 14 herhaaldelijk te hebben verkracht. Hij vloog vorig najaar in de cel, toen ",
+      "source": "HLN Regio",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Blankenberge"
+      ],
+      "pubDate": "7 dec 14:00",
+      "published": "2026-12-07T13:00:00+00:00"
+    },
+    {
+      "title": "“Ze zei zelf nog dat de show moest doorgaan”: Klara (36) is ongedeerd maar wel diep onder de indruk na val tijdens circusact in Boom",
+      "link": "https://www.hln.be/boom/ze-zei-zelf-nog-dat-de-show-moest-doorgaan-klara-36-is-ongedeerd-maar-wel-diep-onder-de-indruk-na-val-tijdens-circusact-in-boom~a6a4f2ae/",
+      "description": "“In 20 jaar circus heb ik nog nooit zoiets meegemaakt.” De Tsjechische acrobate Klara (36) kwam zondagavond lelijk ten val tijdens een optreden van het Boxtalino Theater Circus in De Schorre in het Antwerpse Boom. Toen z",
+      "source": "HLN Regio",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [
+        "Antwerpen",
+        "Boom"
+      ],
+      "pubDate": "7 dec 13:40",
+      "published": "2026-12-07T12:40:00+00:00"
+    },
+    {
+      "title": "Supermarktuitbater uit Houthalen-Helchteren meldt zich aan in gevangenis voor assisenproces",
+      "link": "https://www.tvl.be/nieuws/supermarktuitbater-uit-houthalen-helchteren-meldt-zich-aan-in-gevangenis-voor-assisenproces-184738",
+      "description": "De 48-jarige supermarktuitbater uit Houthalen-Helchteren die vrijdag voor het hof van assisen moet verschijnen, heeft zich vandaag aangemeld in de gevangenis. Morgen wordt de volksjury samengesteld.­De man moet zich vera",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "7 dec 13:38",
+      "published": "2026-12-07T12:38:27+00:00"
+    },
+    {
+      "title": "Grootschalige politieactie in Lochristi en Zelzate: bestuurder betrapt onder invloed van drugs",
+      "link": "https://www.hln.be/zelzate/grootschalige-politieactie-in-lochristi-en-zelzate-bestuurder-betrapt-onder-invloed-van-drugs~abc65fd2/",
+      "description": "De politiezone Regio Puyenbroeck heeft in de nacht van zaterdag op zondag controles uitgevoerd in Lochristi en Zelzate. Dat gebeurde in het kader van de grootschalige politieactie ‘Goliath’, die gericht was op de aanpak ",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Lochristi",
+        "Zelzate"
+      ],
+      "pubDate": "7 dec 13:30",
+      "published": "2026-12-07T12:30:03+00:00"
+    },
+    {
+      "title": "Phishingbende veroordeeld nadat man bijna 10.000 euro verliest: “Het roven van zuurverdiende spaarcenten is een plaag in onze samenleving”",
+      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/ieper/phishingbende-veroordeeld-nadat-man-bijna-10.000-euro-verliest-het-roven-van-zuurverdiende-spaarcenten-is-een-plaag-in-onze-samenleving/165641026.html",
+      "description": "Een man raakte in een mum van tijd 9.630 euro kwijt door phishing. Een onderzoek tot in alle hoeken van het land bracht een jonge bende in beeld. De meesten zijn nu veroordeeld. “Het roven van zuurverdiende spaarcenten i",
       "source": "Nieuwsblad Brussel",
       "province": "brussel",
       "provinces": [
         "brussel"
       ],
       "places": [],
-      "pubDate": "6 dec 22:21",
-      "published": "2026-12-06T21:21:00+00:00"
+      "pubDate": "7 dec 13:30",
+      "published": "2026-12-07T12:30:00+00:00"
     },
     {
-      "title": "Eerste editie Nouter Winterpark in Dranouter slaat aan met 6.500 bezoekers",
-      "link": "https://kw.be/nieuws/cultuur/evenement/eerste-editie-nouter-winterpark-in-dranouter-slaat-aan-met-6-500-bezoekers/",
-      "description": "De eerste editie van Nouter Winterpark in het West-Vlaamse Dranouter heeft afgelopen twee weekends 6.500 bezoekers naar de Westhoek gebracht. Het winterevenement is een organisatie van Dranoeter vzw, de werking achter Fe",
-      "source": "KW",
-      "province": "west-vlaanderen",
+      "title": "Nieuwe bondscoach Red Dragons neemt het donderdag op tegen Greenyard Maaseik",
+      "link": "https://www.tvl.be/nieuws/nieuwe-bondscoach-red-dragons-neemt-het-donderdag-op-tegen-greenyard-maaseik-184745",
+      "description": "Roberto Piazza wordt op 1 januari 2027 de nieuwe bondscoach van de Belgische volleybalmannen. De 58-jarige Italiaan krijgt een contract voor twee jaar en een ambitieuze opdracht: de Red Dragons naar de Olympische Spelen ",
+      "source": "TVL",
+      "province": "limburg",
       "provinces": [
-        "west-vlaanderen"
+        "limburg"
+      ],
+      "places": [
+        "Maaseik"
+      ],
+      "pubDate": "7 dec 13:09",
+      "published": "2026-12-07T12:09:56+00:00"
+    },
+    {
+      "title": "Donderdagse markt verhuist tot en met 7 januari naar Hendrik Heymanplein: “Activiteiten van Sint-Niklaas Wintert op Grote Markt”",
+      "link": "https://www.hln.be/sint-niklaas/donderdagse-markt-verhuist-tot-en-met-7-januari-naar-hendrik-heymanplein-activiteiten-van-sint-niklaas-wintert-op-grote-markt~a23a7515/",
+      "description": "Van donderdag 10 december tot en met donderdag 7 januari staan de kramen van de donderdagse markt in Sint-Niklaas niet op de Grote Markt, maar op het Hendrik Heymanplein. De Grote Markt is in die periode nodig voor de ac",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Sint-Niklaas"
+      ],
+      "pubDate": "7 dec 13:06",
+      "published": "2026-12-07T12:06:54+00:00"
+    },
+    {
+      "title": "Schietincident in Vrasene is mogelijk gevolg van ruzie tussen twee families: politie voert arrestaties uit",
+      "link": "https://www.hln.be/beveren-kruibeke-zwijndrecht/schietincident-in-vrasene-is-mogelijk-gevolg-van-ruzie-tussen-twee-families-politie-voert-arrestaties-uit~ad47f38d/",
+      "description": "Het incident waarbij schoten afgevuurd werden op de gevel van een woning in het Oost-Vlaamse Vrasene (Beveren) zou niet gelinkt zijn aan het drugsmilieu, maar kaderen in een dispuut tussen twee families. Volgens bronnen ",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Beveren"
+      ],
+      "pubDate": "7 dec 13:00",
+      "published": "2026-12-07T12:00:00+00:00"
+    },
+    {
+      "title": "Tweede Little Santa Run voor jonge kinderen in Waasland Shopping: “Opbrengst naar het goede doel”",
+      "link": "https://www.hln.be/sint-niklaas/tweede-little-santa-run-voor-jonge-kinderen-in-waasland-shopping-opbrengst-naar-het-goede-doel~ad6243b9/",
+      "description": "Waasland Shopping in Sint-Niklaas houdt op zondag 13 december voor de tweede keer de Little Santa Run, een kerstloop door het shoppingcenter voor kinderen van 2 tot en met 7 jaar. Het volledige inschrijvingsgeld gaat naa",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Sint-Niklaas"
+      ],
+      "pubDate": "7 dec 12:56",
+      "published": "2026-12-07T11:56:37+00:00"
+    },
+    {
+      "title": "Hij handelde nog papierwerk af en knuffelde dan in tranen zijn kinderen: zo verliep het afscheid van Hasan, die naar gevangenis moet voor assisenproces",
+      "link": "https://www.hln.be/houthalen-helchteren/hij-handelde-nog-papierwerk-af-en-knuffelde-dan-in-tranen-zijn-kinderen-zo-verliep-het-afscheid-van-hasan-die-naar-gevangenis-moet-voor-assisenproces~a7eadb23/",
+      "description": "Zijn kindje van drie slaapt wanneer Hasan Yetik (52) de kleuter in de auto tilt en zijn gordel vastmaakt. Zijn vrouw Gentiana kruipt huilend achter het stuur. Ze gaan eerst hun kindje wegbrengen, waarna Hasan zich bij de",
+      "source": "HLN Regio",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "7 dec 12:30",
+      "published": "2026-12-07T11:30:00+00:00"
+    },
+    {
+      "title": "Demir bereikt akkoord over lerarenberoep: vaste benoeming blijft behouden",
+      "link": "https://www.tvl.be/nieuws/demir-bereikt-akkoord-over-lerarenberoep-vaste-benoeming-blijft-behouden-184744",
+      "description": "Vlaams minister van Onderwijs Zuhal Demir (N-VA) heeft gisterenochtend een akkoord bereikt met de onderwijsvakbonden en onderwijskoepels over de hervorming van het lerarenberoep. Het akkoord moet het beroep aantrekkelijk",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
       ],
       "places": [],
-      "pubDate": "6 dec 21:18",
-      "published": "2026-12-06T20:18:53+00:00"
+      "pubDate": "7 dec 12:28",
+      "published": "2026-12-07T11:28:19+00:00"
+    },
+    {
+      "title": "OVERZICHT. Dit zijn de topschutters in de Oost-Vlaamse provinciale reeksen",
+      "link": "https://www.nieuwsblad.be/sport/sportregio/overzicht.-dit-zijn-de-topschutters-in-de-oost-vlaamse-provinciale-reeksen/162941701.html",
+      "description": "Ook afgelopen weekend werd er duchtig gescoord op onze amateurvelden. Wij hebben het overzicht van de topschutters uit de Oost-Vlaamse provinciale reeksen zoals elke week mooi voor u gebundeld.",
+      "source": "Nieuwsblad Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren"
+      ],
+      "pubDate": "7 dec 12:17",
+      "published": "2026-12-07T11:17:00+00:00"
+    },
+    {
+      "title": "Bezoek scholen in jouw buurt tijdens de Openschooldagen op 22 januari en 25 februari 2027",
+      "link": "https://www.sint-niklaas.be/actueel/bezoek-scholen-jouw-buurt-tijdens-de-openschooldagen-op-22-januari-en-25-februari-2027",
+      "description": "Is jouw kindje geboren in 2025? Het lijkt nog vroeg. Toch is het nu al tijd om een school te kiezen en in te schrijven. Het project 'School Dichtbij' is een initiatief van stad Sint-Niklaas en helpt ouders die voor het e",
+      "source": "Stad Sint-Niklaas",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Sint-Niklaas"
+      ],
+      "pubDate": "7 dec 11:22",
+      "published": "2026-12-07T10:22:53+00:00"
+    },
+    {
+      "title": "30 minuten file op E17 richting Gent na ongeval in Lokeren - HLN",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0R4LUJXalZ0ai1PMUZHMVRpUm5TR1VlOC1abEZ4dmZUdU9nRmhST0dXUi0zc2NOdV93WTY4MHI3bEE2Z2JKTGZNeE5vZUZyZ09RMFRvaFg1MFNpRmZJX3AxbnVPYURWMjEyZmphMWlLU0dFcGVsWF80UXUzd2dubm9FbVdUQXRpWnlvUUNlTmprVjgteVVvMHFCYw?oc=5",
+      "description": "30 minuten file op E17 richting Gent na ongeval in Lokeren HLN",
+      "source": "Google Nieuws",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Gent"
+      ],
+      "pubDate": "7 dec 08:21",
+      "published": "2026-12-07T07:21:47+00:00"
+    },
+    {
+      "title": "Toneelvrienden vieren verjaardag met komedie: “Opgedragen aan onze overleden oprichters Theo en Jet”",
+      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/lokeren/toneelvrienden-vieren-verjaardag-met-komedie-opgedragen-aan-onze-overleden-oprichters-theo-en-jet/165640785.html",
+      "description": "De Heiendse Toneelvrienden Scarabee vieren dit jaar hun dertigste verjaardag. Wat ooit begon als een spontaan idee na een geslaagd schoolfeestje, groeide uit tot een vaste waarde in het lokale verenigingsleven. Het jubil",
+      "source": "Nieuwsblad Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren"
+      ],
+      "pubDate": "7 dec 07:48",
+      "published": "2026-12-07T06:48:00+00:00"
     },
     {
       "title": "OVERZICHT. Alle uitslagen en alle doelpuntenmakers van alle wedstrijden van dit weekend in het Oost-Vlaamse voetbal",
@@ -378,168 +709,10 @@
       "published": "2026-12-06T20:13:12+00:00"
     },
     {
-      "title": "David Casteleyn schuift door naar Sassport Boezinge A (1): “Honger naar een vaste groep groeide”",
-      "link": "https://kw.be/sport/voetbal/3de-provinciale-west-vlaanderen-b/david-casteleyn-schuift-door-naar-sassport-boezinge-a-1-honger-naar-een-vaste-groep-groeide/",
-      "description": "Na een zoektocht van enkele weken kwam er witte rook in het centrum van Boezinge. David Casteleyn, tot afgelopen weekend nog de T1 van derdeprovincialer Sassport Boezinge B, zet voortaan de sportieve lijnen uit bij de A-",
-      "source": "KW",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [],
-      "pubDate": "6 dec 21:06",
-      "published": "2026-12-06T20:06:50+00:00"
-    },
-    {
-      "title": "Belgisch succes met Mathis De Tollenaere op pistemeeting in Gent, Hanne Polus haalt het net niet: “Jammer, maar ben best tevreden over vandaag”",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/belgisch-succes-met-mathis-de-tollenaere-op-pistemeeting-in-gent-hanne-polus-haalt-het-net-niet-jammer-maar-ben-best-tevreden-over-vandaag/164469973.html",
-      "description": "Op zondag werd er gesprint op de piste in Gent. Op de open sprintmeeting kregen we enkele keren een duel der lage landen op de baan. Mathis De Tollenaere won bij de junioren: “Ik wil graag ervaring opdoen en verder werke",
-      "source": "Nieuwsblad Vlaams-Brabant",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Gent"
-      ],
-      "pubDate": "6 dec 21:02",
-      "published": "2026-12-06T20:02:44+00:00"
-    },
-    {
-      "title": "Palestijnse Noor (32) wil haar man via de rechtbank vanuit Gaza bij haar en dochtertje krijgen: “Laat hem ons nogmaals redden”",
-      "link": "https://www.hln.be/lebbeke/palestijnse-noor-32-wil-haar-man-via-de-rechtbank-vanuit-gaza-bij-haar-en-dochtertje-krijgen-laat-hem-ons-nogmaals-redden~a1f3fbb4/",
-      "description": "“Ik heb maar één wens, breng mijn man terug bij mij en mijn dochtertje.” Noor Jarour (32) slaakt een noodkreet. Bij een bombardement in Gaza verloor ze haar zoontje en raakte ze zelf, samen met haar dochtertje, zwaargewo",
-      "source": "HLN Regio",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "6 dec 21:00",
-      "published": "2026-12-06T20:00:43+00:00"
-    },
-    {
-      "title": "Fonnefeesten lossen eerste namen: Ozark Henry, Dana Winner en Isabelle A komen naar gratis stadsfestival",
-      "link": "https://www.hln.be/lokeren/fonnefeesten-lossen-eerste-namen-ozark-henry-dana-winner-en-isabelle-a-komen-naar-gratis-stadsfestival~a5a5e16c/",
-      "description": "De Fonnefeesten hebben de eerste artiesten voor de komende editie bekendgemaakt. Het gratis stadsfestival in Lokeren strikt onder meer Ozark Henry, Dana Winner en Isabelle A voor zondag 1 augustus. Ook Sunnyvale, Marcel ",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 20:59",
-      "published": "2026-12-06T19:59:10+00:00"
-    },
-    {
-      "title": "Vrouwen van Roeselare stoten na vlotte derbyzege tegen Waregem door naar halve finales van Beker van België volleybal",
-      "link": "https://kw.be/sport/volleybal/beker-volleybal/vrouwen-van-roeselare-stoten-na-vlotte-derbyzege-tegen-waregem-door-naar-halve-finales-van-beker-van-belgie-volleybal/",
-      "description": "Na Brabo Antwerpen en Oudegem hebben ook Asterix Beveren en Roeselare zich geplaatst voor de halve finales in de Beker van België in het vrouwenvolley. The post Vrouwen van Roeselare stoten na vlotte derbyzege tegen Ware",
-      "source": "KW",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen",
-        "antwerpen",
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Roeselare",
-        "Antwerpen",
-        "Waregem",
-        "Beveren"
-      ],
-      "pubDate": "6 dec 20:38",
-      "published": "2026-12-06T19:38:48+00:00"
-    },
-    {
-      "title": "Deflem maakt twee goals voor Zepperen-Brustem in wedstrijd tegen KAC Betekom",
-      "link": "https://www.nieuwsblad.be/regio/limburg/sint-truiden/deflem-maakt-twee-goals-voor-zepperen-brustem-in-wedstrijd-tegen-kac-betekom/165635451.html",
-      "description": "Zepperen-Brustem won zondag de thuiswedstrijd tegen KAC Betekom met 4-1. KAC Betekom eindigde de wedstrijd met 10 spelers nadat één speler van het team van het veld werd gestuurd.",
-      "source": "Nieuwsblad Vlaams-Brabant",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "6 dec 20:38",
-      "published": "2026-12-06T19:38:40+00:00"
-    },
-    {
-      "title": "Is dit het politieke einde van 'King Bibi', de langstzittende premier van Israël?",
-      "link": "https://vrtnws.be/p.LNW6eaMnk",
-      "description": "Benjamin Netanyahu (77) kijkt tegen het einde van zijn premierschap aan, nu zijn grote uitdager Eisenkot zijn nieuwe coalitie aan de president heeft aangekondigd. 'King Bibi' was de voorbije 30 jaar 19 jaar lang premier,",
-      "source": "VRT NWS",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "6 dec 20:38",
-      "published": "2026-12-06T19:38:07+00:00"
-    },
-    {
-      "title": "Racing Genk moet naar Charleroi in kwartfinale Beker van België",
-      "link": "https://www.tvl.be/nieuws/racing-genk-moet-naar-charleroi-in-kwartfinale-beker-van-belgie-184732",
-      "description": "Racing Genk neemt het in de kwartfinales van de Beker van België op tegen Sporting Charleroi. Dat heeft de loting zondagavond uitgewezen. De Limburgers moeten op bezoek bij de Carolo's in de strijd om een ticket voor de ",
-      "source": "TVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Genk"
-      ],
-      "pubDate": "6 dec 20:35",
-      "published": "2026-12-06T19:35:08+00:00"
-    },
-    {
-      "title": "REGIONAAL VOETBAL. Hoe deed jouw favoriete streekploeg het dit weekend? En wie scoorde? Ontdek het hier!",
-      "link": "https://www.hln.be/sport-in-de-buurt/regionaal-voetbal-hoe-deed-jouw-favoriete-streekploeg-het-dit-weekend-en-wie-scoorde-ontdek-het-hier~a7c66a33a/",
-      "description": "Dit weekend werd er weer volop gevoetbald door de clubs uit de regio. Hoe deed jouw favoriete streekploeg het? Wie scoorde de goals, en wie zag gele of rode kaarten? Je leest het allemaal in onze overzichten.",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 19:41",
-      "published": "2026-12-06T18:41:00+00:00"
-    },
-    {
-      "title": "FIT zet haar vrijwilligers in de kijker",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/lokeren/fit-zet-haar-vrijwilligers-in-de-kijker/165632736.html",
-      "description": "De bewonersgroep Fit Moerbeke vierde op 5 december de Internationale Dag van de Vrijwilliger met een gezellig feest. De aanwezigen konden bijpraten en genieten van muziek van De Avent.",
-      "source": "Nieuwsblad Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 19:30",
-      "published": "2026-12-06T18:30:00+00:00"
-    },
-    {
-      "title": "Fonnefeesten maken eerste namen bekend voor editie 2027",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/lokeren/fonnefeesten-maken-eerste-namen-bekend-voor-editie-2027/165632727.html",
-      "description": "Nadat de voorbije weken de buren van de Lokerse Feesten al de eerste namen voor hun affiche van volgend jaar bekendmaakten zijn ook de eerste artiesten voor de Fonnefeesten gekend.",
-      "source": "Nieuwsblad Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 19:21",
-      "published": "2026-12-06T18:21:00+00:00"
-    },
-    {
-      "title": "Dit zijn de voetbaluitslagen uit Lokeren van het weekend van 5 en 6 december",
-      "link": "https://www.hln.be/lokeren/dit-zijn-de-voetbaluitslagen-uit-lokeren-van-het-weekend-van-5-en-6-december~a104e03a/",
-      "description": "Benieuwd hoe de eerste elftallen uit Lokeren in de provinciale voetbalcompetitie hebben gespeeld in het weekend van 5 en 6 december? Ontdek hier de voetbaluitslagen uit Lokeren.",
-      "source": "HLN Lokeren",
+      "title": "Hoe deden de voetbalclubs uit Lokeren het afgelopen weekend in hun reeks? - HLN",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnRSTk81LWtHZlZHV0RaOWFzZjZ4TnhEOTJfZmEybnJTeURDZ3g0WDE0eVAwczdfcjQ4R2d5dmR1ZF9yY2hSVk5rUlVmNkFJR0k3MXhnUWVlcUUwV2pPdXpZamJVVjZ2UnZPRmQ1dzFEZWdJMWJsNkFVcjRYZGhXSmp5MDd5VXB6OVpYX0ZzRlFMUnlRa1J0bEl1eTR4X2JESUVENllnUmc3RkhaQVE?oc=5",
+      "description": "Hoe deden de voetbalclubs uit Lokeren het afgelopen weekend in hun reeks? HLN",
+      "source": "Google Nieuws",
       "province": "oost-vlaanderen",
       "provinces": [
         "oost-vlaanderen"
@@ -549,200 +722,6 @@
       ],
       "pubDate": "6 dec 19:18",
       "published": "2026-12-06T18:18:57+00:00"
-    },
-    {
-      "title": "Score zondag 6 december",
-      "link": "https://www.robtv.be/programmas/score-score-zondag-6-december-216468",
-      "description": "&nbsp;&nbsp;&nbsp;",
-      "source": "ROBtv",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "6 dec 19:07",
-      "published": "2026-12-06T18:07:15+00:00"
-    },
-    {
-      "title": "TVL Score, 6 december 2026",
-      "link": "https://www.tvl.be/sport/tvl-score-6-december-2026-184731",
-      "description": "Herbekijk hier TVL Score van zondag 6 december 2026.",
-      "source": "TVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
-      "pubDate": "6 dec 19:05",
-      "published": "2026-12-06T18:05:51+00:00"
-    },
-    {
-      "title": "Nieuws zondag 6 december",
-      "link": "https://www.robtv.be/nieuws/nieuws-zondag-6-december-216467",
-      "description": "&nbsp;&nbsp;&nbsp;",
-      "source": "ROBtv",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "6 dec 18:53",
-      "published": "2026-12-06T17:53:23+00:00"
-    },
-    {
-      "title": "Dender en Eupen naderen drie punten op leider Beerschot",
-      "link": "https://www.hln.be/sport-in-de-buurt/dender-en-eupen-naderen-drie-punten-op-leider-beerschot~a54f1166/",
-      "description": "Op de dertiende speeldag in de Challenger Pro League kwam leider Beerschot door de bekermatch tegen Genk niet in actie. Achtervolgers Dender en Eupen profiteerden om drie punten dichterbij te sluipen, al ging dat niet zo",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen",
-        "limburg"
-      ],
-      "places": [
-        "Lokeren",
-        "Genk"
-      ],
-      "pubDate": "6 dec 18:33",
-      "published": "2026-12-06T17:33:00+00:00"
-    },
-    {
-      "title": "Groot-Dilbeek wint duel tegen Ritterklub Jette",
-      "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/dilbeek/groot-dilbeek-wint-duel-tegen-ritterklub-jette/165630202.html",
-      "description": "Groot-Dilbeek won zondag het thuisduel tegen Ritterklub Jette. De wedstrijd eindigde op 3-0.",
-      "source": "Nieuwsblad Brussel",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [
-        "Dilbeek"
-      ],
-      "pubDate": "6 dec 18:18",
-      "published": "2026-12-06T17:18:40+00:00"
-    },
-    {
-      "title": "Buurtbewoners eisen veiligere oversteekplaatsen na dodelijk ongeval in Ukkel",
-      "link": "https://www.bruzz.be/actua/veiligheid/buurtbewoners-eisen-veiligere-oversteekplaatsen-na-dodelijk-ongeval-ukkel-2026-12-06",
-      "description": "Zondagnamiddag verzamelden tientallen sympathisanten op de plek waar woensdagavond een 18-jarige vrouw overleed bij een aanrijding.",
-      "source": "BRUZZ",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Ukkel"
-      ],
-      "pubDate": "6 dec 18:03",
-      "published": "2026-12-06T17:03:09+00:00"
-    },
-    {
-      "title": "Jonge Brusselse regisseur Andy Sarfo grote winnaar op Kortfilmfestival Leuven",
-      "link": "https://www.bruzz.be/actua/cultuurnieuws/jonge-brusselse-regisseur-andy-sarfo-grote-winnaar-op-kortfilmfestival-leuven-2026-12-06",
-      "description": "'Not All That Glitters Is Gold' van Andy Sarfo heeft zes prijzen gewonnen op de 32e editie van het Kortfilmfestival Leuven.",
-      "source": "BRUZZ",
-      "province": "brussel",
-      "provinces": [
-        "brussel",
-        "vlaams-brabant"
-      ],
-      "places": [
-        "Brussel",
-        "Leuven"
-      ],
-      "pubDate": "6 dec 18:00",
-      "published": "2026-12-06T17:00:22+00:00"
-    },
-    {
-      "title": "KFC Vrasene verslaat FC Eksaarde na hattrick Schelfhout",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/lokeren/kfc-vrasene-verslaat-fc-eksaarde-na-hattrick-schelfhout/165627657.html",
-      "description": "Geoffrey Schelfhout maakte een hattrick voor KFC Vrasene dat met 1-5 won van FC Eksaarde in de uitwedstrijd. Jeroen De Saegher en Roy Vermincksel scoorden de andere doelpunten voor de uitploeg, Arthur Everaert maakte een",
-      "source": "Nieuwsblad Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 17:31",
-      "published": "2026-12-06T16:31:40+00:00"
-    },
-    {
-      "title": "KFC Moerbeke boekt overtuigende zege tegen SVH Waasmunster",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/lokeren/kfc-moerbeke-boekt-overtuigende-zege-tegen-svh-waasmunster/165619765.html",
-      "description": "KFC Moerbeke heeft zondag een goede zaak gedaan door het thuisduel tegen SVH Waasmunster te winnen met 3-0. De thuisploeg leidde bij rust met 2-0.",
-      "source": "Nieuwsblad Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "6 dec 14:46",
-      "published": "2026-12-06T13:46:40+00:00"
-    },
-    {
-      "title": "Zo liggen de kaarten net voor de derde vertrouwensstemming over het schepencollege van Eeklo: van “politieke spelletjes” tot “broodnodige controle”",
-      "link": "https://www.hln.be/eeklo/zo-liggen-de-kaarten-net-voor-de-derde-vertrouwensstemming-over-het-schepencollege-van-eeklo-van-politieke-spelletjes-tot-broodnodige-controle~a0969d85/",
-      "description": "Het is op dinsdag 8 december nog een keer erop of eronder voor het schepencollege van Eeklo. Oppositiepartijen Durf! en Vlaams Belang roepen voor de tweede keer dit najaar een extra gemeenteraad samen in de zaak van het ",
-      "source": "HLN Regio",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Eeklo"
-      ],
-      "pubDate": "6 dec 10:30",
-      "published": "2026-12-06T09:30:00+00:00"
-    },
-    {
-      "title": "Winnende reeks van KFC Moerbeke eindigt na wedstrijd tegen Bosdam Beveren",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/waasland/beveren-kruibeke-zwijndrecht/winnende-reeks-van-kfc-moerbeke-eindigt-na-wedstrijd-tegen-bosdam-beveren/165607771.html",
-      "description": "KFC Moerbeke’s reeks van zes opeenvolgende overwinningen is geëindigd in de uitwedstrijd tegen Bosdam Beveren. De wedstrijd van zaterdag eindigde op 0-0.",
-      "source": "Nieuwsblad Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren",
-        "Beveren"
-      ],
-      "pubDate": "5 dec 22:59",
-      "published": "2026-12-05T21:59:42+00:00"
-    },
-    {
-      "title": "Geen Sinterklaascadeau voor terugkerende Peter Maes: Lokeren verliest met 2-1 in Luik - TV OOST",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUXRyaTVrdURDNklXYzdDak9FYWZSLTMyNDI4VWZJMjZmSXlpb01ZMW5nanZfMkZINnJSeFh1MkpJVl90TlRJNDRRaGltWUU3QWpyaUNlSDJFc09nQXo2TjRUT0dudWtWY3ZqWEdPZk1KMFhqYXh4N0M3NVExRnlnWDEyR2JBNDBSMW5CSDNfSkQwbnVIYlRiQUE5NHJSS19wbnZSMWNxRkpnN01LTk1TUU1ZTzg3aHVXVVIxRg?oc=5",
-      "description": "Geen Sinterklaascadeau voor terugkerende Peter Maes: Lokeren verliest met 2-1 in Luik TV OOST",
-      "source": "Google Nieuws",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "5 dec 17:27",
-      "published": "2026-12-05T16:27:02+00:00"
-    },
-    {
-      "title": "Rolstoelvriendelijk pad naar urnenveld aangelegd op begraafplaats Laarne - HLN",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGNLWjBveHZuNjVYSnpWYzlwWmFGbTliLTR5eUtMaF9mNmtONHpfQ1J6ZTY4QndTWUZhVFAyQU5sSjJzZFdmRUZmUlR0UTRqNF9qQVhkS0ZSUEFZTGQ5VThKZUthRnRxTVRkTGJhS3N4X0NhRVBJd3FtUE1zMUdRSEJINlZwRUM5aWZDUjZNd0NFdHNlNXAzc1RJX3hoMk4yclMyVkpHck05Y1Rla3c?oc=5",
-      "description": "Rolstoelvriendelijk pad naar urnenveld aangelegd op begraafplaats Laarne HLN",
-      "source": "Google Nieuws",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Laarne"
-      ],
-      "pubDate": "5 dec 15:34",
-      "published": "2026-12-05T14:34:00+00:00"
     },
     {
       "title": "Geef een stukje Mechelen cadeau",
@@ -773,18 +752,31 @@
       ],
       "pubDate": "4 dec 11:50",
       "published": "2026-12-04T10:50:20+00:00"
+    },
+    {
+      "title": "Ethanol gelekt door onderaannemer: meer bekend over vermoedelijke oorzaak van grote brand op Tomorrowland",
+      "link": "https://www.gva.be/regio/antwerpen/regio-antwerpen/boom/ethanol-gelekt-door-onderaannemer-meer-bekend-over-vermoedelijke-oorzaak-van-grote-brand-op-tomorrowland/158601721.html",
+      "description": "De vermoedelijke oorzaak van de zware brand op Tomorrowland vorig jaar is bekend. Tijdens het testen van de vuurschalen had een onderaannemer per ongeluk ethanol - een zeer brandbare stof - op het hoofdpodium gelekt. Dat",
+      "source": "ATV",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [],
+      "pubDate": "11 jul 19:30",
+      "published": "2026-07-11T17:30:00+00:00"
     }
   ],
   "count": 54,
   "scores": {
     "alles": 95,
-    "lokerse-streek": 76,
-    "west-vlaanderen": 78,
-    "oost-vlaanderen": 85,
-    "antwerpen": 78,
-    "limburg": 83,
-    "vlaams-brabant": 86,
-    "brussel": 83
+    "lokerse-streek": 82,
+    "west-vlaanderen": 80,
+    "oost-vlaanderen": 90,
+    "antwerpen": 67,
+    "limburg": 78,
+    "vlaams-brabant": 78,
+    "brussel": 90
   },
   "sources": [
     {
@@ -840,7 +832,7 @@
     {
       "name": "Nieuwsblad Vlaams-Brabant",
       "province": "vlaams-brabant",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Nieuwsblad Brussel",
@@ -855,12 +847,12 @@
     {
       "name": "GVA",
       "province": "antwerpen",
-      "count": 2
+      "count": 0
     },
     {
       "name": "HBVL",
       "province": "limburg",
-      "count": 4
+      "count": 0
     },
     {
       "name": "TVL",
@@ -875,7 +867,7 @@
     {
       "name": "ATV",
       "province": "antwerpen",
-      "count": 0
+      "count": 4
     },
     {
       "name": "BRUZZ",
@@ -895,7 +887,7 @@
     {
       "name": "HLN Brussel",
       "province": "brussel",
-      "count": 3
+      "count": 4
     },
     {
       "name": "VRT NWS",
