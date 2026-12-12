@@ -1,10 +1,70 @@
 {
-  "updated": "2026-12-12T02:56:01.126697",
+  "updated": "2026-12-12T17:27:44.632271",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 6,
   "items": [
+    {
+      "id": "EVT22603363",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.94602,
+      "lon": 4.07749,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Aalst"
+    },
+    {
+      "id": "EVT22603329",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.87596,
+      "lon": 4.27452,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22603337",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.20501,
+      "lon": 4.44017,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22603281",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88202,
+      "lon": 4.46065,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22603370",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.21115,
+      "lon": 4.47055,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22603369",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88208,
+      "lon": 4.28457,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
     {
       "id": "EVT22514126",
       "label": "Weg afgesloten",
@@ -96,14 +156,24 @@
       "place": "Roeselare"
     },
     {
-      "id": "EVT22603087",
+      "id": "EVT22603261",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 51.35366,
-      "lon": 4.33856,
-      "until": "",
+      "lat": 51.24261,
+      "lon": 4.42796,
+      "until": "2026-12-14",
       "province": "antwerpen",
       "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22601235",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.78101,
+      "lon": 4.92181,
+      "until": "2026-12-18",
+      "province": "vlaams-brabant",
+      "place": "Tienen"
     },
     {
       "id": "EVT22583396",
@@ -334,76 +404,6 @@
       "until": "2027-01-04",
       "province": "vlaams-brabant",
       "place": "Vilvoorde"
-    },
-    {
-      "id": "EVT22290506",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.80425,
-      "lon": 4.28866,
-      "until": "2027-03-15",
-      "province": "brussel",
-      "place": "Anderlecht"
-    },
-    {
-      "id": "EVT22589727",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.89509,
-      "lon": 4.69103,
-      "until": "2026-12-18",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
-      "id": "EVT22572984",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.80286,
-      "lon": 3.08461,
-      "until": "2026-12-31",
-      "province": "west-vlaanderen",
-      "place": "Roeselare"
-    },
-    {
-      "id": "EVT22511471",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.08095,
-      "lon": 5.37882,
-      "until": "2027-01-01",
-      "province": "limburg",
-      "place": "Peer"
-    },
-    {
-      "id": "EVT22549456",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.13389,
-      "lon": 5.75854,
-      "until": "2026-12-18",
-      "province": "limburg",
-      "place": "Maaseik"
-    },
-    {
-      "id": "EVT22592353",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.04704,
-      "lon": 4.45407,
-      "until": "2026-12-14",
-      "province": "antwerpen",
-      "place": "Mechelen"
-    },
-    {
-      "id": "EVT22549918",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.85014,
-      "lon": 4.27595,
-      "until": "2027-03-05",
-      "province": "vlaams-brabant",
-      "place": "Dilbeek"
     }
   ]
 }
