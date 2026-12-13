@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:58:58.227573",
+  "updated": "2026-12-13T22:31:06.433961",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
@@ -106,14 +106,44 @@
       "place": "Tienen"
     },
     {
-      "id": "EVT22603261",
+      "id": "EVT22603539",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 51.24261,
-      "lon": 4.42796,
-      "until": "2026-12-14",
+      "lat": 51.34972,
+      "lon": 4.34381,
+      "until": "",
       "province": "antwerpen",
       "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22603540",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 51.23366,
+      "lon": 4.43526,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22603533",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.98476,
+      "lon": 4.48093,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22603541",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.86926,
+      "lon": 4.46863,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
     },
     {
       "id": "EVT22583396",
@@ -374,36 +404,6 @@
       "until": "2026-12-31",
       "province": "west-vlaanderen",
       "place": "Roeselare"
-    },
-    {
-      "id": "EVT22511471",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.08095,
-      "lon": 5.37882,
-      "until": "2027-01-01",
-      "province": "limburg",
-      "place": "Peer"
-    },
-    {
-      "id": "EVT22549456",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.13389,
-      "lon": 5.75854,
-      "until": "2026-12-18",
-      "province": "limburg",
-      "place": "Maaseik"
-    },
-    {
-      "id": "EVT22592353",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.04704,
-      "lon": 4.45407,
-      "until": "2026-12-14",
-      "province": "antwerpen",
-      "place": "Mechelen"
     }
   ]
 }
