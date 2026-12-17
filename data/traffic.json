@@ -1,30 +1,10 @@
 {
-  "updated": "2026-12-16T22:25:37.396870",
+  "updated": "2026-12-17T02:35:49.499050",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 2,
+  "warnings": 0,
   "items": [
-    {
-      "id": "EVT22609157",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.07442,
-      "lon": 5.14213,
-      "until": "",
-      "province": "limburg",
-      "place": "Beringen"
-    },
-    {
-      "id": "EVT22609144",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.09814,
-      "lon": 5.06967,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mol"
-    },
     {
       "id": "EVT22514126",
       "label": "Weg afgesloten",
@@ -166,16 +146,6 @@
       "place": "Tervuren"
     },
     {
-      "id": "EVT22609151",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 50.85772,
-      "lon": 4.42565,
-      "until": "",
-      "province": "brussel",
-      "place": "Schaarbeek"
-    },
-    {
       "id": "EVT22601235",
       "label": "Wegenwerken",
       "severity": "info",
@@ -186,14 +156,14 @@
       "place": "Tienen"
     },
     {
-      "id": "EVT22609150",
+      "id": "EVT22609149",
       "label": "Wegenwerken",
       "severity": "info",
-      "lat": 50.89178,
-      "lon": 4.30132,
+      "lat": 50.89793,
+      "lon": 4.10275,
       "until": "",
-      "province": "brussel",
-      "place": "Sint-Jans-Molenbeek"
+      "province": "oost-vlaanderen",
+      "place": "Aalst"
     },
     {
       "id": "EVT22609107",
@@ -214,6 +184,16 @@
       "until": "2026-12-17",
       "province": "oost-vlaanderen",
       "place": "Gent"
+    },
+    {
+      "id": "EVT22609163",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 51.19144,
+      "lon": 4.30358,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Beveren"
     },
     {
       "id": "EVT22609141",
@@ -404,6 +384,26 @@
       "until": "2027-01-29",
       "province": "limburg",
       "place": "Maasmechelen"
+    },
+    {
+      "id": "EVT22594046",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.75126,
+      "lon": 4.392,
+      "until": "2027-01-08",
+      "province": "brussel",
+      "place": "Ukkel"
+    },
+    {
+      "id": "EVT22566074",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.05827,
+      "lon": 5.3829,
+      "until": "2026-12-18",
+      "province": "limburg",
+      "place": "Peer"
     }
   ]
 }
