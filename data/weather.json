@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-17T15:34:18.493193",
+  "updated": "2026-12-17T20:04:23.495219",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
-      "temp": 8,
-      "windspeed": 12.6,
-      "weathercode": 1,
-      "description": "Overwegend helder",
+      "temp": 7,
+      "windspeed": 12.2,
+      "weathercode": 3,
+      "description": "Bewolkt",
       "max": 9,
-      "min": 7
+      "min": 6
     },
     "oost-vlaanderen": {
       "id": "oost-vlaanderen",
       "name": "Gent",
-      "temp": 9,
-      "windspeed": 11.9,
+      "temp": 8,
+      "windspeed": 12.6,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
-      "min": 8
+      "min": 7
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
-      "temp": 10,
-      "windspeed": 10.1,
+      "temp": 9,
+      "windspeed": 12.6,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
@@ -45,8 +45,8 @@
     "vlaams-brabant": {
       "id": "vlaams-brabant",
       "name": "Leuven",
-      "temp": 9,
-      "windspeed": 8.3,
+      "temp": 8,
+      "windspeed": 9.4,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
@@ -55,8 +55,8 @@
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
-      "temp": 10,
-      "windspeed": 9.7,
+      "temp": 9,
+      "windspeed": 8.3,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
@@ -65,8 +65,8 @@
     "lokerse-streek": {
       "id": "lokerse-streek",
       "name": "Lokeren",
-      "temp": 9,
-      "windspeed": 11.2,
+      "temp": 8,
+      "windspeed": 13.0,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
@@ -75,12 +75,12 @@
     "vlaanderen": {
       "id": "vlaanderen",
       "name": "Vlaanderen",
-      "temp": 9,
-      "windspeed": 10.4,
+      "temp": 8,
+      "windspeed": 11.2,
       "weathercode": 0,
       "description": "Bewolkt",
       "max": 10,
-      "min": 8
+      "min": 7
     }
   }
 }
