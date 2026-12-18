@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-17T23:43:19.709471",
+  "updated": "2026-12-18T02:50:46.974405",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 1,
   "items": [
+    {
+      "id": "EVT22611169",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.81013,
+      "lon": 5.5171,
+      "until": "",
+      "province": "limburg",
+      "place": "Tongeren"
+    },
     {
       "id": "EVT22610644",
       "label": "Weg afgesloten",
@@ -156,16 +166,6 @@
       "place": "Roeselare"
     },
     {
-      "id": "EVT22611159",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 51.08263,
-      "lon": 3.15508,
-      "until": "",
-      "province": "west-vlaanderen",
-      "place": "Torhout"
-    },
-    {
       "id": "EVT22601235",
       "label": "Wegenwerken",
       "severity": "info",
@@ -184,26 +184,6 @@
       "until": "",
       "province": "vlaams-brabant",
       "place": "Leuven"
-    },
-    {
-      "id": "EVT22611141",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 51.22368,
-      "lon": 4.44908,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22611137",
-      "label": "Wegenwerken",
-      "severity": "info",
-      "lat": 51.02645,
-      "lon": 4.32283,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Willebroek"
     },
     {
       "id": "EVT22583396",
@@ -404,6 +384,26 @@
       "until": "2026-12-18",
       "province": "limburg",
       "place": "Peer"
+    },
+    {
+      "id": "EVT22549927",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.84456,
+      "lon": 4.28087,
+      "until": "2027-03-05",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22485648",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.89573,
+      "lon": 4.43227,
+      "until": "2027-01-04",
+      "province": "vlaams-brabant",
+      "place": "Vilvoorde"
     }
   ]
 }
