@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:55:23.058976",
+  "updated": "2026-12-21T01:38:59.029839",
   "items": [
     {
       "title": "Dag van de Academies op 30.01",
@@ -15,6 +15,136 @@
       ],
       "pubDate": "4 jan 13:00",
       "published": "2027-01-04T12:00:00+00:00"
+    },
+    {
+      "title": "Zwaar bewolkt met weinig ruimte voor opklaringen in Lokeren in de nacht",
+      "link": "https://www.hln.be/lokeren/weer-lokeren~acc403de/",
+      "description": "In Lokeren is het licht wisselvallig weer. De maximumtemperatuur ligt rond de 9 graden. De wind komt uit het zuidwesten en is zwak.",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren"
+      ],
+      "pubDate": "21 dec 01:04",
+      "published": "2026-12-21T00:04:00+00:00"
+    },
+    {
+      "title": "Zwaar bewolkt met weinig ruimte voor opklaringen in Antwerpen in de nacht",
+      "link": "https://www.hln.be/antwerpen/weer-antwerpen~acb2a1ab/",
+      "description": "Het is wisselvallig weer met van tijd tot tijd enkele (lichte) buitjes in Antwerpen. De maxima liggen rond 9 graden. Er waait een zwakke zuidwestelijke wind.",
+      "source": "HLN Antwerpen",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [
+        "Antwerpen"
+      ],
+      "pubDate": "21 dec 01:04",
+      "published": "2026-12-21T00:04:00+00:00"
+    },
+    {
+      "title": "Zwaar bewolkt met weinig ruimte voor opklaringen in Brussel in de nacht",
+      "link": "https://www.hln.be/brussel/weer-brussel~a3dc699d/",
+      "description": "Het is wisselvallig weer in Brussel: bewolkt met nu en dan (mot)regen. Het wordt een graad of 8. Er waait een zuidwestelijke zwakke wind.",
+      "source": "HLN Brussel",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [
+        "Brussel"
+      ],
+      "pubDate": "21 dec 01:04",
+      "published": "2026-12-21T00:04:00+00:00"
+    },
+    {
+      "title": "Vlaamse regering zet nieuwe stap naar uitbreiding Nelissen Steenfabrieken",
+      "link": "https://www.nieuwsblad.be/regio/limburg/lanaken/vlaamse-regering-zet-nieuwe-stap-naar-uitbreiding-nelissen-steenfabrieken/166546240.html",
+      "description": "De Vlaamse regering heeft het ruimtelijk uitvoeringsplan van Nelissen Steenfabrieken principieel goedgekeurd. Daarmee komt de geplande uitbreiding van de fabriek in Lanaken opnieuw een stap dichterbij.",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "21 dec 01:00",
+      "published": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "title": "LIVE. Na cyberaanvallen op Bpost, Eurostar, Carrefour en fiscus nu ook website van Argenta getroffen",
+      "link": "https://www.hln.be/binnenland/live-na-cyberaanvallen-op-bpost-eurostar-carrefour-en-fiscus-nu-ook-website-van-argenta-getroffen~a2c440ea/",
+      "description": "Ons land kreeg afgelopen weekend te maken met een golf van cyberaanvallen. Onder meer de fiscus, postbedrijf Bpost, supermarktketen Carrefour, hogesnelheidstreinuitbater Eurostar en de bank Argenta werden getroffen. Volg",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "21 dec 00:30",
+      "published": "2026-12-20T23:30:19+00:00"
+    },
+    {
+      "title": "Noa Lang wordt op sociale media afgemaakt door eigen voorzitter bij Napoli: “We speelden met 9 tegen 13”",
+      "link": "https://www.hln.be/serie-a/noa-lang-wordt-op-sociale-media-afgemaakt-door-eigen-voorzitter-bij-napoli-we-speelden-met-9-tegen-13~a98d4e9c/",
+      "description": "Alweer geen zege voor Napoli. Ook zonder Kevin De Bruyne konden de Napolitanen niet winnen bij het Atalanta van Charles De Ketelaere: 2-2. Achteraf spuwde voorzitter Aurelio De Laurentiis zijn gal op sociale media. Moest",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "21 dec 00:15",
+      "published": "2026-12-20T23:15:00+00:00"
+    },
+    {
+      "title": "Brandweer kreeg al 651 oproepen voor gebouwbranden in 2026",
+      "link": "https://www.hbvl.be/regio/limburg/brandweer-kreeg-al-651-oproepen-voor-gebouwbranden-in-2026/166251473.html",
+      "description": "De drie Limburgse brandweerzones hebben in 2026 samen al 651 meldingen binnengekregen voor gebouwbranden. Hoe wapen je je rond de feestdagen best tegen een vuurzee? “Geef iemand een blusdeken als laat kerstcadeau.”",
+      "source": "HBVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "20 dec 23:59",
+      "published": "2026-12-20T22:59:00+00:00"
+    },
+    {
+      "title": "Waarom Truiense jongens ongelukkiger zijn dan tieners op dit Afrikaans eiland: “Minder fris en vrolijk”",
+      "link": "https://www.nieuwsblad.be/regio/limburg/sint-truiden/waarom-truiense-jongens-ongelukkiger-zijn-dan-tieners-op-dit-afrikaans-eiland-minder-fris-en-vrolijk/166544646.html",
+      "description": "Zijn kinderen uit Zepperen en Madagaskar even gelukkig? Dat heeft Universiteit Hasselt onderzocht. Het resultaat: de Truiense jongens voelen zich minder fris en vrolijk dan hun Afrikaanse evenknieën. “We hebben alles nog",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [
+        "Hasselt"
+      ],
+      "pubDate": "20 dec 23:59",
+      "published": "2026-12-20T22:59:00+00:00"
+    },
+    {
+      "title": "Rechtse Israëli’s protesteren gewelddadig tegen regering-Eisenkot",
+      "link": "https://www.standaard.be/buitenland/rechtse-israelis-protesteren-gewelddadig-tegen-regering-eisenkot/166548053.html",
+      "description": "",
+      "source": "De Standaard",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "20 dec 23:59",
+      "published": "2026-12-20T22:59:00+00:00"
+    },
+    {
+      "title": "Hoe Anderlecht de hel van Sclessin bluste, en Standard-fans over de schreef gingen met grove beledigingen aan Bertaccini",
+      "link": "https://www.standaard.be/sport/voetbal/hoe-anderlecht-de-hel-van-sclessin-bluste-en-standard-fans-over-de-schreef-gingen-met-grove-beledigingen-aan-bertaccini/166540690.html",
+      "description": "In een intense topper met een joelend thuispubliek heeft Anderlecht Standard verslagen met 0-2. Zo rukt paars-wit op naar de top drie in het klassement. Na de wedstrijd deelde Bertaccini vulgaire beledigingen van Luikse ",
+      "source": "De Standaard",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "20 dec 23:59",
+      "published": "2026-12-20T22:59:00+00:00"
     },
     {
       "title": "Brand naast de Zoo in Antwerpen: geen gewonden, wel zware schade aan gebouw",
@@ -45,7 +175,7 @@
       "published": "2026-12-20T22:35:00+00:00"
     },
     {
-      "title": "Veel schade aan woning in Ommeganckstraat in Antwerpen na korte maar felle brand",
+      "title": "Veel schade aan appartementsgebouw in Ommeganckstraat in Antwerpen na korte maar felle brand",
       "link": "https://vrtnws.be/p.8ep1VQDaa",
       "description": "In de Ommeganckstraat, in het centrum van Antwerpen, heeft een felle brand gewoed in een appartementsgebouw. De schade aan het gebouw is groot, maar er zijn geen gewonden. Ook de 2 aanpalende huizen werden ontruimd.",
       "source": "VRT NWS",
@@ -129,82 +259,6 @@
       "places": [],
       "pubDate": "20 dec 23:10",
       "published": "2026-12-20T22:10:23+00:00"
-    },
-    {
-      "title": "Uitslaande brand in Ommeganckstraat naast Antwerpse Zoo: twee aanpalende gebouwen ontruimd, appartement verzegeld",
-      "link": "https://www.hln.be/antwerpen/uitslaande-brand-in-ommeganckstraat-naast-antwerpse-zoo-twee-aanpalende-gebouwen-ontruimd-appartement-verzegeld~a8bc74dd/",
-      "description": "De Antwerpse brandweer is zondagavond uitgerukt naar de Ommeganckstraat, vlak naast de Zoo. Daar was brand uitgebroken in een appartementsgebouw met drie verdiepingen. De politie startte meteen de evacuatie van het gebou",
-      "source": "HLN Antwerpen",
-      "province": "antwerpen",
-      "provinces": [
-        "antwerpen"
-      ],
-      "places": [
-        "Antwerpen"
-      ],
-      "pubDate": "20 dec 22:56",
-      "published": "2026-12-20T21:56:00+00:00"
-    },
-    {
-      "title": "LIVE. Z’n ‘walk-on’ was nog het opvallendste: Luke Littler kent weinig moeite met Amerikaan Adam Sevada en stoot door",
-      "link": "https://www.hln.be/darts/live-zn-walk-on-was-nog-het-opvallendste-luke-littler-kent-weinig-moeite-met-amerikaan-adam-sevada-en-stoot-door~a579ba6f/",
-      "description": "Het WK darts is volop aan de gang. Kroont Luke Littler (19) zich op 3 januari voor de derde keer op een rij tot wereldkampioen? Voor de drie Belgen zit het WK er na de eerste ronde al definitief op. Volg hier alle update",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "20 dec 22:56",
-      "published": "2026-12-20T21:56:00+00:00"
-    },
-    {
-      "title": "Onze chef voetbal na tien dagen van de ultieme relatietest tussen Ivan Leko en Club Brugge: “Aan de kerstdis kan eenieder eens reflecteren”",
-      "link": "https://www.hln.be/club-brugge/onze-chef-voetbal-na-tien-dagen-van-de-ultieme-relatietest-tussen-ivan-leko-en-club-brugge-aan-de-kerstdis-kan-eenieder-eens-reflecteren~a0c70c43/",
-      "description": "Ivan Leko & Club Brugge: dan toch een vredige kerst. De kloof op Union is niet groter geworden - dankzij de nodige portie “luck”. Een keer zo en een keer anders, redeneert Leko. Donderdagavond zal hem niettemin deugd doe",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "20 dec 22:49",
-      "published": "2026-12-20T21:49:00+00:00"
-    },
-    {
-      "title": "Jong Genk pakt eerste zege sinds 5 september: “We domineerden van begin tot einde”",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/jong-genk-pakt-eerste-zege-sinds-5-september-we-domineerden-van-begin-tot-einde/166551879.html",
-      "description": "Jong Genk pakte de volle buit op ’t Lisp. Het won met 1-2 bij Lierse SK. “We zijn er bijlange nog niet, maar we kunnen we met een goed gevoel de winterbreak in”, sprak Stijn Vreven, die met een vier op zes startte.",
-      "source": "Nieuwsblad Limburg",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Genk"
-      ],
-      "pubDate": "20 dec 22:20",
-      "published": "2026-12-20T21:20:13+00:00"
-    },
-    {
-      "title": "Union laat kans op vroege titeldreun liggen, Ivan Leko vindt nieuwe ademruimte",
-      "link": "https://www.standaard.be/sport/voetbal/union-laat-kans-op-vroege-titeldreun-liggen-ivan-leko-vindt-nieuwe-ademruimte/166540471.html",
-      "description": "Met snoeihard hogedrukvoetbal gaf Union Sint-Gillis tegen Club Brugge een demonstratie van zijn titelambities. Maar dat het een dominante prestatie niet kon omzetten in winst, baart ook zorgen.",
-      "source": "De Standaard",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "20 dec 22:20",
-      "published": "2026-12-20T21:20:00+00:00"
-    },
-    {
-      "title": "Belg richt ravage aan in Maastricht: schade aan geparkeerde auto’s na botsing, bestuurder aangehouden",
-      "link": "https://www.hbvl.be/regio/limburg/grensstreek/belg-richt-ravage-aan-in-maastricht-schade-aan-geparkeerde-autos-na-botsing-bestuurder-aangehouden/166551736.html",
-      "description": "Een automobilist is zondagavond met zijn voertuig tegen twee geparkeerde auto’s gebotst in Maastricht. De bestuurder van de auto met een Belgisch kenteken is aangehouden.",
-      "source": "HBVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
-      "pubDate": "20 dec 22:15",
-      "published": "2026-12-20T21:15:38+00:00"
     },
     {
       "title": "Stan Dewulf loopt meerdere breuken op bij ongeval op training in Spanje",
@@ -292,17 +346,6 @@
       "published": "2026-12-20T19:56:23+00:00"
     },
     {
-      "title": "Ook cyberaanval bij Carrefour: mogelijk persoonsgegevens van klanten gestolen",
-      "link": "https://vrtnws.be/p.OvkK9k0JZ",
-      "description": "Winkelketen Carrefour is het slachtoffer geworden van een cyberaanval. Daarbij zijn mogelijk persoonsgegevens van klanten gestolen via het klantenprogramma Carrefour Bonus Card. Het gaat onder meer om namen, adressen, ge",
-      "source": "VRT NWS",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "20 dec 20:54",
-      "published": "2026-12-20T19:54:38+00:00"
-    },
-    {
       "title": "Union en Club Brugge spelen gelijk in topper",
       "link": "https://www.bruzz.be/actua/sport/union-en-club-brugge-spelen-gelijk-topper-2026-12-20",
       "description": "Union en Club Brugge hebben zondag 2-2 gelijkgespeeld in de topwedstrijd van de vijftiende speeldag in de Jupiler Pro League. De Brusselaars kwamen twee keer op voorsprong, maar telkens slaagde Club e",
@@ -346,21 +389,6 @@
       "published": "2026-12-20T19:29:21+00:00"
     },
     {
-      "title": "Santa Run in Hasselt lokt zeshonderd deelnemers: Kerstman, kerstbomen en zelfs minister lopen mee",
-      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/santa-run-in-hasselt-lokt-zeshonderd-deelnemers-kerstman-kerstbomen-en-zelfs-minister-lopen-mee/166549046.html",
-      "description": "Zeshonderd deelnemers hebben zondagavond door de Hasseltse binnenstad gelopen of gewandeld tijdens de derde editie van de Santa Run. Zelfs de Kerstman, enkele kerstbomen en zowaar een Hasseltse minister liepen mee.",
-      "source": "Nieuwsblad Limburg",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Hasselt"
-      ],
-      "pubDate": "20 dec 20:27",
-      "published": "2026-12-20T19:27:55+00:00"
-    },
-    {
       "title": "Winterkasteel in Alden Biesen kijkt terug op succesvolle eerste editie: \"Het kriebelt al voor volgend jaar\"",
       "link": "https://www.tvl.be/nieuws/winterkasteel-in-alden-biesen-kijkt-terug-op-succesvolle-eerste-editie-het-kriebelt-al-voor-volgend-jaar-185007",
       "description": "Het weekend had heel wat wintermagie in petto in Alden-Biesen. De makers van het Sintpaleis pakten er voor het eerst uit met een wintervoorstelling.­Met zes uitverkochte voorstellingen, goed voor zo'n 1.500 bezoekers, bl",
@@ -389,19 +417,6 @@
       ],
       "pubDate": "20 dec 20:00",
       "published": "2026-12-20T19:00:30+00:00"
-    },
-    {
-      "title": "Hoelang mag je wakker liggen? “Moe is niet hetzelfde als slaperig”",
-      "link": "https://www.hbvl.be/lifestyle/fit-en-gezond/hoelang-mag-je-wakker-liggen-moe-is-niet-hetzelfde-als-slaperig/166020496.html",
-      "description": "Wie moeilijk inslaapt, kruipt vaak vroeger onder de wol in de hoop toch voldoende uren slaap te halen. Herkenbaar? “Toch werkt dat meestal averechts”, weet slaapexpert Annelies Smolders.",
-      "source": "HBVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
-      "pubDate": "20 dec 20:00",
-      "published": "2026-12-20T19:00:00+00:00"
     },
     {
       "title": "“Groot verschil tussen de eerste en tweede helft”: gebrek aan efficiëntie nekt KSC Lokeren in Hasselt",
@@ -577,6 +592,19 @@
       "published": "2026-12-20T18:00:00+00:00"
     },
     {
+      "title": "TVL Score, 20 december 2026",
+      "link": "https://www.tvl.be/sport/tvl-score-20-december-2026-185006",
+      "description": "Herbekijk hier TVL Score van zondag 20 december 2026.",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "20 dec 18:33",
+      "published": "2026-12-20T17:33:45+00:00"
+    },
+    {
       "title": "KIJK. Postbode gooit pakket van meters ver uit auto tegen gevel van Johan: “Hij deed alsof hij geen Nederlands verstond”",
       "link": "https://www.hln.be/aarschot/kijk-postbode-gooit-pakket-van-meters-ver-uit-auto-tegen-gevel-van-johan-hij-deed-alsof-hij-geen-nederlands-verstond~aa92a9b7/",
       "description": "Opmerkelijke beelden uit het Vlaams-Brabantse Aarschot. Daar ontving Johan ten Haaft zaterdagmiddag een pakketje van Bpost met een steelpan in, al had hij zich die levering wel anders voorgesteld. “Plots was er een luide",
@@ -616,36 +644,6 @@
       "places": [],
       "pubDate": "20 dec 18:04",
       "published": "2026-12-20T17:04:00+00:00"
-    },
-    {
-      "title": "Lokeren huldigt sportkampioenen: Rune Herregodts en Thea Van Rumst zijn sportman en sportvrouw van het jaar",
-      "link": "https://www.hln.be/lokeren/lokeren-huldigt-sportkampioenen-rune-herregodts-en-thea-van-rumst-zijn-sportman-en-sportvrouw-van-het-jaar~a080a4b1/",
-      "description": "Lokeren heeft zaterdagavond tijdens het jaarlijkse Sportgala in het Sport- en Jeugdcentrum zijn sportkampioenen en laureaten in de bloemetjes gezet. Naast de huldiging van een honderdtal individuele sporters en teams kre",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "20 dec 17:15",
-      "published": "2026-12-20T16:15:46+00:00"
-    },
-    {
-      "title": "“We zijn eigenlijk een mini-pretpark”: K3, Nachtwacht en Piet Piraat lokken gezinnen naar Kids Winter Wonderland in Brussel",
-      "link": "https://www.hln.be/brussel/we-zijn-eigenlijk-een-mini-pretpark-k3-nachtwacht-en-piet-piraat-lokken-gezinnen-naar-kids-winter-wonderland-in-brussel~aad25e9d/",
-      "description": "Meer dan 30 activiteiten, 4.000 vierkante meter aan springkastelen en optredens van bekende Studio 100-figuren: Kids Winter Wonderland is zaterdag aan zijn vijfde editie begonnen op Tour & Taxis in Brussel. De organisato",
-      "source": "HLN Brussel",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Brussel"
-      ],
-      "pubDate": "20 dec 16:37",
-      "published": "2026-12-20T15:37:00+00:00"
     },
     {
       "title": "Zege voor KFC Moerbeke thuis tegen KFC Heikant Zele",
@@ -844,7 +842,7 @@
     {
       "name": "Nieuwsblad Limburg",
       "province": "limburg",
-      "count": 4
+      "count": 6
     },
     {
       "name": "Nieuwsblad Vlaams-Brabant",
@@ -869,7 +867,7 @@
     {
       "name": "HBVL",
       "province": "limburg",
-      "count": 2
+      "count": 1
     },
     {
       "name": "TVL",
@@ -899,7 +897,7 @@
     {
       "name": "HLN Antwerpen",
       "province": "antwerpen",
-      "count": 2
+      "count": 3
     },
     {
       "name": "HLN Brussel",
