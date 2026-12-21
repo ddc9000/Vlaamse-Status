@@ -1,26 +1,36 @@
 {
-  "updated": "2026-12-21T07:58:53.152036",
+  "updated": "2026-12-21T17:29:18.563520",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 2,
+  "warnings": 3,
   "items": [
     {
-      "id": "EVT22613252",
+      "id": "EVT22614055",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 50.8281,
-      "lon": 4.48012,
+      "lat": 51.21062,
+      "lon": 4.48286,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22613751",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.83288,
+      "lon": 4.48315,
       "until": "",
       "province": "vlaams-brabant",
       "place": "Tervuren"
     },
     {
-      "id": "EVT22613260",
+      "id": "EVT22614062",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.13783,
-      "lon": 4.37815,
+      "lat": 51.13705,
+      "lon": 4.37795,
       "until": "",
       "province": "antwerpen",
       "place": "Boom"
@@ -166,16 +176,6 @@
       "place": "Gent"
     },
     {
-      "id": "EVT22613223",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.89045,
-      "lon": 4.65043,
-      "until": "2026-12-21",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -264,26 +264,6 @@
       "until": "2026-12-31",
       "province": "west-vlaanderen",
       "place": "Roeselare"
-    },
-    {
-      "id": "EVT22613215",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.21422,
-      "lon": 5.38155,
-      "until": "2026-12-21",
-      "province": "limburg",
-      "place": "Lommel"
-    },
-    {
-      "id": "EVT22613217",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.85038,
-      "lon": 5.56438,
-      "until": "2026-12-21",
-      "province": "limburg",
-      "place": "Bilzen"
     },
     {
       "id": "EVT22290659",
@@ -404,6 +384,26 @@
       "until": "2027-01-22",
       "province": "antwerpen",
       "place": "Mechelen"
+    },
+    {
+      "id": "EVT22290651",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.20255,
+      "lon": 3.23536,
+      "until": "2027-06-18",
+      "province": "west-vlaanderen",
+      "place": "Brugge"
+    },
+    {
+      "id": "EVT22556033",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.13875,
+      "lon": 5.59175,
+      "until": "2027-03-30",
+      "province": "limburg",
+      "place": "Bree"
     }
   ]
 }
