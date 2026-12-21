@@ -1,40 +1,10 @@
 {
-  "updated": "2026-12-21T17:29:18.563520",
+  "updated": "2026-12-21T23:44:35.628229",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 3,
+  "warnings": 0,
   "items": [
-    {
-      "id": "EVT22614055",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21062,
-      "lon": 4.48286,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22613751",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.83288,
-      "lon": 4.48315,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
-    },
-    {
-      "id": "EVT22614062",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.13705,
-      "lon": 4.37795,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -124,6 +94,16 @@
       "until": "2027-03-05",
       "province": "vlaams-brabant",
       "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22614082",
+      "label": "Wegenwerken",
+      "severity": "info",
+      "lat": 50.98583,
+      "lon": 5.52154,
+      "until": "",
+      "province": "limburg",
+      "place": "Genk"
     },
     {
       "id": "EVT22607356",
@@ -404,6 +384,26 @@
       "until": "2027-03-30",
       "province": "limburg",
       "place": "Bree"
+    },
+    {
+      "id": "EVT22549078",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.77088,
+      "lon": 2.82655,
+      "until": "2027-01-04",
+      "province": "west-vlaanderen",
+      "place": "Ieper"
+    },
+    {
+      "id": "EVT22347947",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.85596,
+      "lon": 4.64721,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
     }
   ]
 }
