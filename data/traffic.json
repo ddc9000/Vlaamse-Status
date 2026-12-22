@@ -1,70 +1,10 @@
 {
-  "updated": "2026-12-22T18:23:10.219248",
+  "updated": "2026-12-22T23:23:15.299612",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 6,
+  "warnings": 0,
   "items": [
-    {
-      "id": "EVT22614866",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.14358,
-      "lon": 4.37957,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22614860",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.9299,
-      "lon": 3.94465,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Aalst"
-    },
-    {
-      "id": "EVT22614545",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.08649,
-      "lon": 5.37742,
-      "until": "",
-      "province": "limburg",
-      "place": "Peer"
-    },
-    {
-      "id": "EVT22614861",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.97789,
-      "lon": 3.82733,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Laarne"
-    },
-    {
-      "id": "EVT22614726",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.19059,
-      "lon": 4.41246,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22614865",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.20507,
-      "lon": 4.44022,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -404,6 +344,66 @@
       "until": "2027-02-07",
       "province": "antwerpen",
       "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22572395",
+      "label": "Versmalde rijstroken",
+      "severity": "info",
+      "lat": 51.0431,
+      "lon": 4.45287,
+      "until": "2027-01-22",
+      "province": "antwerpen",
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22290651",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.20255,
+      "lon": 3.23536,
+      "until": "2027-06-18",
+      "province": "west-vlaanderen",
+      "place": "Brugge"
+    },
+    {
+      "id": "EVT22556033",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.13875,
+      "lon": 5.59175,
+      "until": "2027-03-30",
+      "province": "limburg",
+      "place": "Bree"
+    },
+    {
+      "id": "EVT22549078",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.77088,
+      "lon": 2.82655,
+      "until": "2027-01-04",
+      "province": "west-vlaanderen",
+      "place": "Ieper"
+    },
+    {
+      "id": "EVT22347947",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.85596,
+      "lon": 4.64721,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
+    },
+    {
+      "id": "EVT22530714",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.88909,
+      "lon": 4.45267,
+      "until": "2027-01-31",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
     }
   ]
 }
