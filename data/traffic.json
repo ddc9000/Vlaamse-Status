@@ -1,40 +1,10 @@
 {
-  "updated": "2026-12-23T17:39:16.081748",
+  "updated": "2026-12-23T22:19:36.262415",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 3,
+  "warnings": 0,
   "items": [
-    {
-      "id": "EVT22615262",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.82919,
-      "lon": 4.48083,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
-    },
-    {
-      "id": "EVT22615543",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.90585,
-      "lon": 4.33123,
-      "until": "",
-      "province": "brussel",
-      "place": "Sint-Jans-Molenbeek"
-    },
-    {
-      "id": "EVT22615333",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.87488,
-      "lon": 4.2729,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Dilbeek"
-    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -404,6 +374,36 @@
       "until": "2027-03-30",
       "province": "limburg",
       "place": "Bree"
+    },
+    {
+      "id": "EVT22549078",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.77088,
+      "lon": 2.82655,
+      "until": "2027-01-04",
+      "province": "west-vlaanderen",
+      "place": "Ieper"
+    },
+    {
+      "id": "EVT22347947",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.85596,
+      "lon": 4.64721,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
+    },
+    {
+      "id": "EVT22530714",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.88909,
+      "lon": 4.45267,
+      "until": "2027-01-31",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
     }
   ]
 }
