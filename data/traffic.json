@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:51:38.279398",
+  "updated": "2026-12-25T20:57:33.597184",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
@@ -156,16 +156,6 @@
       "place": "Gent"
     },
     {
-      "id": "EVT22615821",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.89042,
-      "lon": 4.65058,
-      "until": "2026-12-25",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -226,16 +216,6 @@
       "place": "Dilbeek"
     },
     {
-      "id": "EVT22615812",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.21422,
-      "lon": 5.38155,
-      "until": "2026-12-25",
-      "province": "limburg",
-      "place": "Lommel"
-    },
-    {
       "id": "EVT22485648",
       "label": "Nieuwe wegenwerken",
       "severity": "info",
@@ -284,16 +264,6 @@
       "until": "2027-09-30",
       "province": "vlaams-brabant",
       "place": "Tervuren"
-    },
-    {
-      "id": "EVT22615814",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.85038,
-      "lon": 5.56438,
-      "until": "2026-12-25",
-      "province": "limburg",
-      "place": "Bilzen"
     },
     {
       "id": "EVT22379648",
@@ -404,6 +374,36 @@
       "until": "2027-06-18",
       "province": "west-vlaanderen",
       "place": "Brugge"
+    },
+    {
+      "id": "EVT22556033",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.13875,
+      "lon": 5.59175,
+      "until": "2027-03-30",
+      "province": "limburg",
+      "place": "Bree"
+    },
+    {
+      "id": "EVT22549078",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.77088,
+      "lon": 2.82655,
+      "until": "2027-01-04",
+      "province": "west-vlaanderen",
+      "place": "Ieper"
+    },
+    {
+      "id": "EVT22347947",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.85596,
+      "lon": 4.64721,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
     }
   ]
 }
