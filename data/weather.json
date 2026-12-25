@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-25T08:20:34.587344",
+  "updated": "2026-12-25T15:51:37.127324",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
       "temp": 13,
-      "windspeed": 13.0,
+      "windspeed": 17.3,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 13,
@@ -16,30 +16,30 @@
       "id": "oost-vlaanderen",
       "name": "Gent",
       "temp": 13,
-      "windspeed": 12.6,
+      "windspeed": 14.8,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 14,
+      "max": 13,
       "min": 12
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
       "temp": 13,
-      "windspeed": 14.8,
+      "windspeed": 13.7,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 14,
+      "max": 13,
       "min": 11
     },
     "limburg": {
       "id": "limburg",
       "name": "Hasselt",
       "temp": 12,
-      "windspeed": 13.0,
-      "weathercode": 3,
-      "description": "Bewolkt",
-      "max": 13,
+      "windspeed": 11.5,
+      "weathercode": 51,
+      "description": "Lichte motregen",
+      "max": 12,
       "min": 10
     },
     "vlaams-brabant": {
@@ -49,24 +49,24 @@
       "windspeed": 14.4,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 14,
+      "max": 13,
       "min": 11
     },
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
       "temp": 13,
-      "windspeed": 13.0,
+      "windspeed": 15.5,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 14,
+      "max": 13,
       "min": 11
     },
     "lokerse-streek": {
       "id": "lokerse-streek",
       "name": "Lokeren",
       "temp": 13,
-      "windspeed": 13.0,
+      "windspeed": 14.0,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 13,
@@ -76,10 +76,10 @@
       "id": "vlaanderen",
       "name": "Vlaanderen",
       "temp": 13,
-      "windspeed": 13.6,
+      "windspeed": 14.3,
       "weathercode": 0,
       "description": "Bewolkt",
-      "max": 14,
+      "max": 13,
       "min": 11
     }
   }
