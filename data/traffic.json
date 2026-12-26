@@ -1,10 +1,30 @@
 {
-  "updated": "2026-12-26T06:49:37.376587",
+  "updated": "2026-12-26T13:50:41.036399",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 2,
   "items": [
+    {
+      "id": "EVT22616149",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.11258,
+      "lon": 4.37142,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Boom"
+    },
+    {
+      "id": "EVT22616140",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.04567,
+      "lon": 3.59229,
+      "until": "",
+      "province": "oost-vlaanderen",
+      "place": "Deinze"
+    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -384,26 +404,6 @@
       "until": "2027-03-30",
       "province": "limburg",
       "place": "Bree"
-    },
-    {
-      "id": "EVT22549078",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.77088,
-      "lon": 2.82655,
-      "until": "2027-01-04",
-      "province": "west-vlaanderen",
-      "place": "Ieper"
-    },
-    {
-      "id": "EVT22347947",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.85596,
-      "lon": 4.64721,
-      "until": "2026-12-31",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
     }
   ]
 }
