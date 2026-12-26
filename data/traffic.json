@@ -1,20 +1,10 @@
 {
-  "updated": "2026-12-26T18:30:16.498948",
+  "updated": "2026-12-26T22:15:15.884757",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 1,
+  "warnings": 0,
   "items": [
-    {
-      "id": "EVT22616163",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.02221,
-      "lon": 3.68467,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -404,6 +394,16 @@
       "until": "2027-01-04",
       "province": "west-vlaanderen",
       "place": "Ieper"
+    },
+    {
+      "id": "EVT22347947",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.85596,
+      "lon": 4.64721,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
     }
   ]
 }
