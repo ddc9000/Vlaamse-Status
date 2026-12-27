@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-27T07:53:24.701774",
+  "updated": "2026-12-27T14:53:57.877504",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 1,
   "items": [
+    {
+      "id": "EVT22616319",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.33822,
+      "lon": 3.28687,
+      "until": "",
+      "province": "west-vlaanderen",
+      "place": "Knokke-Heist"
+    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -394,16 +404,6 @@
       "until": "2027-01-04",
       "province": "west-vlaanderen",
       "place": "Ieper"
-    },
-    {
-      "id": "EVT22347947",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.85596,
-      "lon": 4.64721,
-      "until": "2026-12-31",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
     }
   ]
 }
