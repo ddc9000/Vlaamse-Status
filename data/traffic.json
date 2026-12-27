@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T14:53:57.877504",
+  "updated": "2026-12-27T19:15:37.692035",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
   "warnings": 1,
   "items": [
     {
-      "id": "EVT22616319",
+      "id": "EVT22616355",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.33822,
-      "lon": 3.28687,
+      "lat": 51.20836,
+      "lon": 4.36836,
       "until": "",
-      "province": "west-vlaanderen",
-      "place": "Knokke-Heist"
+      "province": "antwerpen",
+      "place": "Antwerpen"
     },
     {
       "id": "EVT22611422",
