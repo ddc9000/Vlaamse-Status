@@ -1,159 +1,19 @@
 {
-  "updated": "2026-12-28T10:29:43.519094",
+  "updated": "2026-12-28T20:58:49.380736",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 15,
+  "warnings": 1,
   "items": [
     {
-      "id": "EVT22616502",
+      "id": "EVT22617061",
       "label": "Verstoord verkeer",
       "severity": "warning",
-      "lat": 51.13843,
-      "lon": 4.37814,
+      "lat": 50.85329,
+      "lon": 3.24805,
       "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22616438",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21369,
-      "lon": 4.35624,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22616482",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21183,
-      "lon": 4.34519,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22616456",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.02319,
-      "lon": 3.73431,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22616501",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.2924,
-      "lon": 4.52302,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Brasschaat"
-    },
-    {
-      "id": "EVT22616439",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.96719,
-      "lon": 3.84952,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Wetteren"
-    },
-    {
-      "id": "EVT22616503",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.30618,
-      "lon": 4.55074,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Brasschaat"
-    },
-    {
-      "id": "EVT22616504",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21078,
-      "lon": 4.48573,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22616466",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.20072,
-      "lon": 4.37697,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22616493",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.87243,
-      "lon": 4.46672,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Zaventem"
-    },
-    {
-      "id": "EVT22616491",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.79542,
-      "lon": 4.47723,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
-    },
-    {
-      "id": "EVT22616451",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.01256,
-      "lon": 3.71984,
-      "until": "",
-      "province": "oost-vlaanderen",
-      "place": "Gent"
-    },
-    {
-      "id": "EVT22616505",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.21223,
-      "lon": 4.52244,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Mortsel"
-    },
-    {
-      "id": "EVT22616500",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 51.13217,
-      "lon": 4.37662,
-      "until": "",
-      "province": "antwerpen",
-      "place": "Boom"
-    },
-    {
-      "id": "EVT22616441",
-      "label": "Verstoord verkeer",
-      "severity": "warning",
-      "lat": 50.83565,
-      "lon": 4.48377,
-      "until": "",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
+      "province": "west-vlaanderen",
+      "place": "Kortrijk"
     },
     {
       "id": "EVT22611422",
@@ -306,16 +166,6 @@
       "place": "Gent"
     },
     {
-      "id": "EVT22616387",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.89042,
-      "lon": 4.65058,
-      "until": "2026-12-28",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -404,6 +254,156 @@
       "until": "2026-12-31",
       "province": "west-vlaanderen",
       "place": "Roeselare"
+    },
+    {
+      "id": "EVT22290659",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.78994,
+      "lon": 4.48798,
+      "until": "2027-09-30",
+      "province": "vlaams-brabant",
+      "place": "Tervuren"
+    },
+    {
+      "id": "EVT22290658",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.79269,
+      "lon": 4.48217,
+      "until": "2027-09-30",
+      "province": "vlaams-brabant",
+      "place": "Tervuren"
+    },
+    {
+      "id": "EVT22379648",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.20255,
+      "lon": 3.23536,
+      "until": "2027-06-18",
+      "province": "west-vlaanderen",
+      "place": "Brugge"
+    },
+    {
+      "id": "EVT22549919",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.84609,
+      "lon": 4.27927,
+      "until": "2027-03-05",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22290575",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.89179,
+      "lon": 4.25348,
+      "until": "2027-05-01",
+      "province": "vlaams-brabant",
+      "place": "Dilbeek"
+    },
+    {
+      "id": "EVT22569444",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.9437,
+      "lon": 5.69263,
+      "until": "2027-11-26",
+      "province": "limburg",
+      "place": "Maasmechelen"
+    },
+    {
+      "id": "EVT22556035",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.13882,
+      "lon": 5.5914,
+      "until": "2027-03-30",
+      "province": "limburg",
+      "place": "Bree"
+    },
+    {
+      "id": "EVT22545522",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.10083,
+      "lon": 3.71469,
+      "until": "2027-01-04",
+      "province": "oost-vlaanderen",
+      "place": "Gent"
+    },
+    {
+      "id": "EVT22603546",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.28979,
+      "lon": 4.37638,
+      "until": "2027-03-15",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22290547",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.94799,
+      "lon": 5.69308,
+      "until": "2028-08-31",
+      "province": "limburg",
+      "place": "Maasmechelen"
+    },
+    {
+      "id": "EVT22464576",
+      "label": "Versmalde rijstroken",
+      "severity": "info",
+      "lat": 51.28979,
+      "lon": 4.37638,
+      "until": "2027-02-07",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
+    {
+      "id": "EVT22572395",
+      "label": "Versmalde rijstroken",
+      "severity": "info",
+      "lat": 51.0431,
+      "lon": 4.45287,
+      "until": "2027-01-22",
+      "province": "antwerpen",
+      "place": "Mechelen"
+    },
+    {
+      "id": "EVT22290651",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.20255,
+      "lon": 3.23536,
+      "until": "2027-06-18",
+      "province": "west-vlaanderen",
+      "place": "Brugge"
+    },
+    {
+      "id": "EVT22556033",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 51.13875,
+      "lon": 5.59175,
+      "until": "2027-03-30",
+      "province": "limburg",
+      "place": "Bree"
+    },
+    {
+      "id": "EVT22549078",
+      "label": "Verkeersmaatregel",
+      "severity": "info",
+      "lat": 50.77088,
+      "lon": 2.82655,
+      "until": "2027-01-04",
+      "province": "west-vlaanderen",
+      "place": "Ieper"
     }
   ]
 }
