@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:41:45.286629",
+  "updated": "2026-12-28T10:29:41.851712",
   "items": [
     {
       "title": "Dag van de Academies op 30.01",
@@ -17,31 +17,224 @@
       "published": "2027-01-04T12:00:00+00:00"
     },
     {
-      "title": "Frank Ocean deelt na zes jaar weer nieuwe muziek",
-      "link": "https://www.hln.be/showbizz/frank-ocean-deelt-na-zes-jaar-weer-nieuwe-muziek~aa862e7c/",
-      "description": "Frank Ocean heeft voor het eerst in zes jaar tijd nieuwe muziek gedeeld. Zondag liet de Amerikaanse artiest een nieuw nummer horen via Instagram. Eerder deze maand ging het gerucht dat Ocean met kerst een nieuwe plaat zo",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "28 dec 03:21",
-      "published": "2026-12-28T02:21:00+00:00"
+      "title": "Verknal het niet",
+      "link": "https://www.mechelen.be/stad-en-bestuur/nieuws-pers-en-communicatie/nieuws/verknal-het-niet",
+      "description": "Vuurwerk en bommetjes zijn verboden",
+      "source": "Stad Mechelen",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [
+        "Mechelen"
+      ],
+      "pubDate": "28 dec 13:00",
+      "published": "2026-12-28T12:00:00+00:00"
     },
     {
-      "title": "Trump zal chips-wet niet ondertekenen en wacht tot het voorstel automatisch wet wordt",
-      "link": "https://www.standaard.be/buitenland/trump-zal-chips-wet-niet-ondertekenen-en-wacht-tot-het-voorstel-automatisch-wet-wordt/35131945.html",
-      "description": "De Amerikaanse tussentijdse verkiezingen zijn uitgedraaid op een duidelijke zege voor de Democraten. Toch lijkt president Donald Trump niet van plan om gas terug te nemen. Volg hier updates.",
+      "title": "Sporting Budingen sluit clubicoon terug in de armen",
+      "link": "https://www.nieuwsblad.be/sport/sportregio/sporting-budingen-sluit-clubicoon-terug-in-de-armen/166650420.html",
+      "description": "Na een seizoen afwezigheid keert voormalig T1 Steven Van Eycken terug naar Sporting Budingen en wel als sportief verantwoordelijke.",
+      "source": "Nieuwsblad Vlaams-Brabant",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [],
+      "pubDate": "28 dec 11:27",
+      "published": "2026-12-28T10:27:00+00:00"
+    },
+    {
+      "title": "Ontwerp voor herinrichting van de Markt in de maak",
+      "link": "https://kw.be/nieuws/verkeer-en-mobiliteit/ontwerp-voor-herinrichting-van-de-markt-in-de-maak/",
+      "description": "Voor de herinrichting van de Markt is in het meerjarenplan een totaalbudget van 300.000 euro voorzien, waarvan 50.000 euro in 2027 en 250.000 euro in 2028. De voorbereiding omvat zowel studiewerk als participatie. In maa",
+      "source": "KW",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [],
+      "pubDate": "28 dec 11:26",
+      "published": "2026-12-28T10:26:23+00:00"
+    },
+    {
+      "title": "Amper tien dagen haar rijbewijs en al door het rood: jonge bestuurster wijst naar bumperklever",
+      "link": "https://www.hln.be/antwerpen/amper-tien-dagen-haar-rijbewijs-en-al-door-het-rood-jonge-bestuurster-wijst-naar-bumperklever~a7a0716d/",
+      "description": "Amper tien dagen had D.O. haar rijbewijs op zak toen ze al door het rood reed. De jonge vrouw moest zich daar vandaag voor verantwoorden voor de Antwerpse politierechter. Zelf wees ze naar de bestuurder die achter haar r",
+      "source": "HLN Antwerpen",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [
+        "Antwerpen"
+      ],
+      "pubDate": "28 dec 11:26",
+      "published": "2026-12-28T10:26:13+00:00"
+    },
+    {
+      "title": "Lichtstoet lokt ruim 6.000 bezoekers naar Sint-Katelijne-Waver: “Het was een supereditie”",
+      "link": "https://www.nieuwsblad.be/regio/antwerpen/rivierenland/sint-katelijne-waver/lichtstoet-lokt-ruim-6.000-bezoekers-naar-sint-katelijne-waver-het-was-een-supereditie/166794419.html",
+      "description": "De Lichtstoet in Sint-Katelijne-Waver op tweede kerstdag werd opnieuw een groot succes. De organisatie telde meer dan 6.000 bezoekers. Er namen ruim zestig versierde praalwagens en tractoren deel aan de stoet. Voor het e",
+      "source": "Nieuwsblad Antwerpen",
+      "province": "antwerpen",
+      "provinces": [
+        "antwerpen"
+      ],
+      "places": [],
+      "pubDate": "28 dec 11:24",
+      "published": "2026-12-28T10:24:51+00:00"
+    },
+    {
+      "title": "Martine (67) heeft definitief de deur dichtgetrokken van Bakkerij Maenhoudt: “Ik ga volgend jaar vrijwilligerswerk doen”",
+      "link": "https://kw.be/nieuws/samenleving/martine-67-heeft-definitief-de-deur-dichtgetrokken-van-bakkerij-maenhoudt-ik-ga-volgend-jaar-vrijwilligerswerk-doen/",
+      "description": "Zondag 27 december 2026 is een datum die Martine Maenhoudt nooit zal vergeten. Nadat ze 48 jaar achter de toonbank stond, trekt ze voorgoed de deur dicht van Bakkerij Maenhoudt, de familiezaak die haar papa in 1957 overn",
+      "source": "KW",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [],
+      "pubDate": "28 dec 11:20",
+      "published": "2026-12-28T10:20:12+00:00"
+    },
+    {
+      "title": "Johnny Montero uit Ingooigem wint zangwedstrijd en verovert een professionele single en videoclip",
+      "link": "https://kw.be/nieuws/cultuur/muziek/johnny-montero-uit-ingooigem-wint-zangwedstrijd-en-verovert-een-professionele-single-en-videoclip/",
+      "description": "Zanger Johnny Montero (42) uit Ingooigem won vorige maand de eerste prijs op de zangwedstrijd ‘Stanley Hazes zoekt The Voice 2026’ in horecacentrum De Bosparel in het Nederlandse Bakel. De wedstrijd werd georganiseerd do",
+      "source": "KW",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [],
+      "pubDate": "28 dec 11:18",
+      "published": "2026-12-28T10:18:17+00:00"
+    },
+    {
+      "title": "Cuba noemt Amerikaanse aanval schending van het internationaal recht: “Het vaderland of de dood, we zullen overwinnen”",
+      "link": "https://www.standaard.be/buitenland/cuba-noemt-amerikaanse-aanval-schending-van-het-internationaal-recht-het-vaderland-of-de-dood-we-zullen-overwinnen/35131945.html",
+      "description": "President Donald Trump zegt dat de VS de aanval op Cuba hebben ingezet. Volg hier alle updates.",
       "source": "De Standaard",
       "province": "vlaanderen",
       "provinces": [],
       "places": [],
-      "pubDate": "28 dec 03:16",
-      "published": "2026-12-28T02:16:51+00:00"
+      "pubDate": "28 dec 11:16",
+      "published": "2026-12-28T10:16:19+00:00"
     },
     {
-      "title": "Op deze 7 plekken wil Gent meer woningen bouwen: “Een voldoende groot deel moet betaalbaar zijn”",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/gent/op-deze-7-plekken-wil-gent-meer-woningen-bouwen-een-voldoende-groot-deel-moet-betaalbaar-zijn/166776518.html",
-      "description": "Gent heeft zeven zones vastgelegd waar in de toekomst extra woningen bij moeten komen. Op die plekken, vooral rond steenwegen en in de deelgemeenten, zou meer en hoger gebouwd mogen worden.",
+      "title": "“Op een overvolle bus geraak je als abonnee vaak niet eens bij de scanner”",
+      "link": "https://www.hln.be/binnenland/op-een-overvolle-bus-geraak-je-als-abonnee-vaak-niet-eens-bij-de-scanner~a84b8034/",
+      "description": "Welkom op de lezersblog van HLN, de plek waar je de boeiendste reacties op het nieuws vindt. Die selecteren we uit de berichten die jullie onder de artikels op HLN delen. Alle reacties komen in aanmerking zolang ze voldo",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "28 dec 11:15",
+      "published": "2026-12-28T10:15:00+00:00"
+    },
+    {
+      "title": "Musical ‘Hamilton’ mag niet spelen in China en Hongkong: vergunningen geweigerd",
+      "link": "https://www.hln.be/buitenland/musical-hamilton-mag-niet-spelen-in-china-en-hongkong-vergunningen-geweigerd~ae7dc28d/",
+      "description": "De Chinese autoriteiten hebben geen vergunning verleend voor de Amerikaanse musical 'Hamilton'. Daardoor gaan de geplande speelreeksen op het Chinese vasteland en in Hongkong volgend jaar niet door. Producent Jeffrey Sel",
+      "source": "HLN",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "28 dec 11:14",
+      "published": "2026-12-28T10:14:00+00:00"
+    },
+    {
+      "title": "Jong ACV verrast uitzendkantoren in Halle met kerstkaartjes",
+      "link": "https://www.hln.be/halle/jong-acv-verrast-uitzendkantoren-in-halle-met-kerstkaartjes~a6244586/",
+      "description": "Jong ACV Halle bezocht vorige week vijf interimkantoren in het centrum van Halle. Met de actie wou Jong ACV uitzendkrachten informeren over hun rechten en arbeidsvoorwaarden.",
+      "source": "HLN Brussel",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [
+        "Halle"
+      ],
+      "pubDate": "28 dec 11:10",
+      "published": "2026-12-28T10:10:31+00:00"
+    },
+    {
+      "title": "“Scheldende en stalkende” ereburgemeester (83) van Waasmunster mag dan toch in rusthuis blijven: “Rechter vindt dat we daar professioneel mee om moeten kunnen”",
+      "link": "https://www.hln.be/sint-niklaas/scheldende-en-stalkende-ereburgemeester-83-van-waasmunster-mag-dan-toch-in-rusthuis-blijven-rechter-vindt-dat-we-daar-professioneel-mee-om-moeten-kunnen~ae951085/",
+      "description": "Ereburgemeester Willy Strobbe (83) van het Oost-Vlaamse Waasmunster mag van de vrederechter in zijn studio in woonzorgcentrum Hofstede in Sint-Niklaas blijven wonen. De directie had een proces aangespannen om hem buiten ",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Sint-Niklaas"
+      ],
+      "pubDate": "28 dec 11:07",
+      "published": "2026-12-28T10:07:00+00:00"
+    },
+    {
+      "title": "Blackboard weer actief bij UHasselt, PXL en UCLL: “Blijkbaar is er bij ons niets gelekt”",
+      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/blackboard-weer-actief-bij-uhasselt-pxl-en-ucll-blijkbaar-is-er-bij-ons-niets-gelekt/166793367.html",
+      "description": "De studenten van de UHasselt, PXL en UCLL kunnen terug aan hun digitale lesmateriaal. Even na tienen ging leerplatform Blackboard opnieuw live, nadat het zaterdag offline was gegaan vanwege een datalek.",
+      "source": "Nieuwsblad Limburg",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [
+        "Tienen"
+      ],
+      "pubDate": "28 dec 11:06",
+      "published": "2026-12-28T10:06:34+00:00"
+    },
+    {
+      "title": "Belfort van Veurne staat in de steigers: houten torenspits gaat tijdelijk naar beneden",
+      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/veurne/belfort-van-veurne-staat-in-de-steigers-houten-torenspits-gaat-tijdelijk-naar-beneden/166669662.html",
+      "description": "Het Belfort van Veurne staat sinds kort in de stellingen voor een ingrijpende restauratie. Het 17de-eeuwse gebouw vertoont verzakkingen aan één van de muren en de klokkenstoel heeft eveneens dringend onderhoud nodig. Daa",
+      "source": "Nieuwsblad West-Vlaanderen",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Veurne"
+      ],
+      "pubDate": "28 dec 11:03",
+      "published": "2026-12-28T10:03:39+00:00"
+    },
+    {
+      "title": "Blackboard weer volledig online voor studenten van KU Leuven",
+      "link": "https://www.standaard.be/binnenland/blackboard-weer-volledig-online-voor-studenten-van-ku-leuven/166793389.html",
+      "description": "Het digitale leerplatform Blackboard is opnieuw online voor de studenten van KU Leuven en de geassocieerde hogescholen. Voor studenten van de UAntwerpen is er een tijdelijk platform opgezet.",
+      "source": "De Standaard",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [
+        "Leuven"
+      ],
+      "pubDate": "28 dec 11:03",
+      "published": "2026-12-28T10:03:00+00:00"
+    },
+    {
+      "title": "Nieuw in 2027: lagere verkeerstaks, maar extra kosten voor wegenvignet",
+      "link": "https://www.standaard.be/inspiratie/helpdesk/nieuw-in-2027-lagere-verkeerstaks-maar-extra-kosten-voor-wegenvignet/166675327.html",
+      "description": "De nieuwe Vlaamse verkeersbelasting die vanaf januari ingaat, valt voor 80 procent van de autobezitters goedkoper uit. Maar door de invoering van een verplicht wegenvignet, vanaf mei, wordt 72 procent van het autopark in",
+      "source": "De Standaard",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "28 dec 11:01",
+      "published": "2026-12-28T10:01:00+00:00"
+    },
+    {
+      "title": "Deze 12 feestbussen voeren je naar Gent en weer naar huis op oudejaarsavond",
+      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/gent/deze-12-feestbussen-voeren-je-naar-gent-en-weer-naar-huis-op-oudejaarsavond/166791753.html",
+      "description": "Voor wie in Gent oudejaarsavond wil vieren, zet De Lijn twaalf feestbuslijnen en de tramlijnen T1 en T2 in.",
       "source": "Nieuwsblad Oost-Vlaanderen",
       "province": "oost-vlaanderen",
       "provinces": [
@@ -50,63 +243,278 @@
       "places": [
         "Gent"
       ],
-      "pubDate": "28 dec 03:01",
-      "published": "2026-12-28T02:01:00+00:00"
+      "pubDate": "28 dec 11:00",
+      "published": "2026-12-28T10:00:00+00:00"
     },
     {
-      "title": "Van sluiting Groeningemuseum tot nieuw mobiliteitsplan: dit heeft 2027 in petto voor Brugge",
-      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/regio-brugge/brugge/van-sluiting-groeningemuseum-tot-nieuw-mobiliteitsplan-dit-heeft-2027-in-petto-voor-brugge/166700660.html",
-      "description": "De eerste steen van het nieuwe Club Brugge-stadion, de bouw van een nieuwe Krakelebrug, maar ook de invoering van een nieuw mobiliteitsplan: er staat in Brugge heel wat op stapel in het nieuwe jaar. Een overzicht.",
+      "title": "Sint-Genesius-Rode wil ‘afvaltoerisme’ tegengaan en voert forse prijsverhoging door voor recyclagepark",
+      "link": "https://www.hln.be/sint-genesius-rode/sint-genesius-rode-wil-afvaltoerisme-tegengaan-en-voert-forse-prijsverhoging-door-voor-recyclagepark~a629b14a/",
+      "description": "Vanaf 1 januari 2027 wijzigen zowel de openingsuren als de tarieven van het gemeentelijk recyclagepark van Sint-Genesius-Rode. Bezoekers betalen voortaan niet langer op basis van het type voertuig waarmee ze langskomen, ",
+      "source": "HLN Brussel",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [],
+      "pubDate": "28 dec 10:57",
+      "published": "2026-12-28T09:57:06+00:00"
+    },
+    {
+      "title": "Tienduizenden toeschouwers verwacht voor nieuwjaarsvuurwerk, MIVB hele nacht gratis",
+      "link": "https://www.bruzz.be/select/events-festivals/tienduizenden-toeschouwers-verwacht-voor-nieuwjaarsvuurwerk-aan-het-atomium-2026-12-28",
+      "description": "Op donderdag 31 december vindt opnieuw het traditionele nieuwjaarsvuurwerk plaats aan de voet van het Atomium.",
+      "source": "BRUZZ",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [],
+      "pubDate": "28 dec 10:50",
+      "published": "2026-12-28T09:50:16+00:00"
+    },
+    {
+      "title": "Wintervuurwerk lokt meer dan 10.000 bezoekers: “Mensen zakten al vroeg af”",
+      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/regio-brugge/knokke-heist/wintervuurwerk-lokt-meer-dan-10.000-bezoekers-mensen-zakten-al-vroeg-af/166786987.html",
+      "description": "Het weekend tussen Kerstmis en nieuwjaar ging letterlijk en figuurlijk gepaard met een knal in Knokke-Heist: daar lokte het wintervuurwerk zondagavond meer dan 10.000 bezoekers naar de Zeedijk.",
+      "source": "Nieuwsblad West-Vlaanderen",
+      "province": "west-vlaanderen",
+      "provinces": [
+        "west-vlaanderen"
+      ],
+      "places": [
+        "Knokke-Heist"
+      ],
+      "pubDate": "28 dec 10:48",
+      "published": "2026-12-28T09:48:00+00:00"
+    },
+    {
+      "title": "Gratis openbaar vervoer tijdens nieuwjaarsnacht in Brussel: metro’s en trams rijden langer, nachtbussen tot 5.30 uur",
+      "link": "https://www.hln.be/brussel/gratis-openbaar-vervoer-tijdens-nieuwjaarsnacht-in-brussel-metros-en-trams-rijden-langer-nachtbussen-tot-5-30-uur~a5670c63/",
+      "description": "Wie op oudejaarsavond in Brussel gaat feesten, kan tijdens de nieuwjaarsnacht gratis gebruikmaken van het openbaar vervoer. De MIVB versterkt haar aanbod en laat metro’s, trams en verschillende buslijnen rijden tot 2.30 ",
+      "source": "HLN Brussel",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [
+        "Brussel"
+      ],
+      "pubDate": "28 dec 10:46",
+      "published": "2026-12-28T09:46:16+00:00"
+    },
+    {
+      "title": "Van bijenhotels tot groene voortuin: vier lokale initiatieven krijgen steun om groene plannen te realiseren",
+      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/koksijde/van-bijenhotels-tot-groene-voortuin-vier-lokale-initiatieven-krijgen-steun-om-groene-plannen-te-realiseren/166786992.html",
+      "description": "Vier lokale initiatieven krijgen financiële steun van de gemeente Koksijde om hun groene plannen te realiseren. Begin dit jaar werd een oproep gelanceerd voor projecten binnen het burgerbudget.",
       "source": "Nieuwsblad West-Vlaanderen",
       "province": "west-vlaanderen",
       "provinces": [
         "west-vlaanderen"
       ],
       "places": [],
-      "pubDate": "28 dec 03:00",
-      "published": "2026-12-28T02:00:00+00:00"
+      "pubDate": "28 dec 10:43",
+      "published": "2026-12-28T09:43:04+00:00"
     },
     {
-      "title": "Kleine Amylia brengt viergeslacht",
-      "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/regio-gent/eeklo/kleine-amylia-brengt-viergeslacht/166771288.html",
-      "description": "De geboorte van Amylia Verkimpe is extra bijzonder voor de vrouwen uit de familie, want de baby zorgt voor een viergeslacht.",
-      "source": "Nieuwsblad Oost-Vlaanderen",
+      "title": "Online lesmateriaal op Blackboard is opnieuw bereikbaar: \"Geen gebruikersdata van de KU Leuven betrokken\"",
+      "link": "https://www.robtv.be/nieuws/online-lesmateriaal-op-blackboard-is-opnieuw-bereikbaar-geen-gebruikersdata-van-de-ku-leuven-betrokken-217033",
+      "description": "Blackboard, de digitale software waarmee de KU Leuven via haar eigen Toledoplatform vakinhouden beschikbaar stelt aan studenten, is opnieuw bereikbaar. Zaterdag werd de toepassing offline gehaald na een veiligheidsincide",
+      "source": "ROBtv",
+      "province": "vlaams-brabant",
+      "provinces": [
+        "vlaams-brabant"
+      ],
+      "places": [
+        "Leuven"
+      ],
+      "pubDate": "28 dec 10:19",
+      "published": "2026-12-28T09:19:49+00:00"
+    },
+    {
+      "title": "UPDATE: Blackboard en Toledo opnieuw beschikbaar voor studenten",
+      "link": "https://www.tvl.be/nieuws/update-blackboard-en-toledo-opnieuw-beschikbaar-voor-studenten-185112",
+      "description": "Het digitale leerplatform Blackboard komt geleidelijk weer online nadat het uit voorzorg werd stilgelegd wegens een beveiligingsincident. Het bedrijf verwacht dat het platform dinsdag opnieuw volledig beschikbaar is.Blac",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "28 dec 10:11",
+      "published": "2026-12-28T09:11:41+00:00"
+    },
+    {
+      "title": "Dit was 2026: Limburg neemt afscheid van Michiel Vandeweert",
+      "link": "https://www.tvl.be/nieuws/dit-was-2026-limburg-neemt-afscheid-van-michiel-vandeweert-185114",
+      "description": "In het TVL-jaaroverzicht blikt collega Laurentien Adriaens terug op het afgelopen jaar. Zij keert terug naar begin augustus wanneer Limburg afscheid neemt van Michiel Vandeweert.(beelden: Pickx)",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "28 dec 10:04",
+      "published": "2026-12-28T09:04:35+00:00"
+    },
+    {
+      "title": "Persoon opgepakt in Molenbeek voor illegale verkoop van vuurwerk via Telegram",
+      "link": "https://www.bruzz.be/actua/justitie/persoon-opgepakt-molenbeek-voor-illegale-verkoop-van-vuurwerk-telegram-2026-12-28",
+      "description": "Een persoon die illegaal vuurwerk verkocht via Telegram is opgepakt na een huiszoeking in Sint-Jans-Molenbeek.",
+      "source": "BRUZZ",
+      "province": "brussel",
+      "provinces": [
+        "brussel"
+      ],
+      "places": [
+        "Sint-Jans-Molenbeek"
+      ],
+      "pubDate": "28 dec 09:51",
+      "published": "2026-12-28T08:51:05+00:00"
+    },
+    {
+      "title": "Brand bij bedrijf in Lummen zorgt voor rookontwikkeling en geurhinder",
+      "link": "https://www.nieuwsblad.be/regio/limburg/lummen/brand-bij-bedrijf-in-lummen-zorgt-voor-rookontwikkeling-en-geurhinder/166783440.html",
+      "description": "Zondagavond is een brand uitgebroken bij een bedrijf in de Klaverbladstraat in Lummen. Dat zorgde voor rook- en geurhinder in de omgeving.",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "28 dec 09:50",
+      "published": "2026-12-28T08:50:00+00:00"
+    },
+    {
+      "title": "“Die bevalling in de auto, midden in een file, vergeet ik nooit”: Dominique (67) en Anne (66) kijken terug op 45 jaar als vroedvrouw",
+      "link": "https://www.hln.be/mechelen/die-bevalling-in-de-auto-midden-in-een-file-vergeet-ik-nooit-dominique-67-en-anne-66-kijken-terug-op-45-jaar-als-vroedvrouw~a8473296/",
+      "description": "“Hey, jij was mijn vroedvrouw.” Nog deze week werd Dominique Franquet (67) vanop een bakfiets aangesproken door een vrouw die ze ooit hielp bevallen. Het typeert een loopbaan die duizenden levens raakte. Na 45 jaar nemen",
+      "source": "HLN Regio",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "28 dec 09:49",
+      "published": "2026-12-28T08:49:00+00:00"
+    },
+    {
+      "title": "Nieuwe ombudsdienst helpt consumenten bij bouwgeschillen",
+      "link": "https://www.tvl.be/nieuws/nieuwe-ombudsdienst-helpt-consumenten-bij-bouwgeschillen-185115",
+      "description": "Vanaf 1 januari kunnen mensen die bouwen of verbouwen bij een conflict met hun aannemer of bouwfirma terecht bij de nieuwe Consumentenombudsdienst Bouw. De dienst biedt een gratis en eenvoudig alternatief voor een gerech",
+      "source": "TVL",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [],
+      "pubDate": "28 dec 09:47",
+      "published": "2026-12-28T08:47:03+00:00"
+    },
+    {
+      "title": "Pas getrouwd: Riet en Gerrit in Hasselt",
+      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/pas-getrouwd-riet-en-gerrit-in-hasselt/166789096.html",
+      "description": "",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [
+        "Hasselt"
+      ],
+      "pubDate": "28 dec 09:28",
+      "published": "2026-12-28T08:28:25+00:00"
+    },
+    {
+      "title": "Pas getrouwd: Annabelle en Tom in Hasselt",
+      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/pas-getrouwd-annabelle-en-tom-in-hasselt/166788958.html",
+      "description": "",
+      "source": "Nieuwsblad Limburg",
+      "province": "limburg",
+      "provinces": [
+        "limburg"
+      ],
+      "places": [
+        "Hasselt"
+      ],
+      "pubDate": "28 dec 09:24",
+      "published": "2026-12-28T08:24:31+00:00"
+    },
+    {
+      "title": "Van de eerste frituur in twee jaar tot een pilatesstudio: deze zaken openden recent in het Waasland en Dendermonde",
+      "link": "https://www.hln.be/lokeren/van-de-eerste-frituur-in-twee-jaar-tot-een-pilatesstudio-deze-zaken-openden-recent-in-het-waasland-en-dendermonde~ac1c6a61/",
+      "description": "Van een brasserie tot een sushizaak en een gezellige bistro: de afgelopen maanden openden in het Waasland en Dendermonde weer enkele nieuwe zaken hun deuren. De regioredactie van HLN ging bij hen langs. Hieronder vind je",
+      "source": "HLN Lokeren",
       "province": "oost-vlaanderen",
       "provinces": [
         "oost-vlaanderen"
       ],
-      "places": [],
-      "pubDate": "28 dec 03:00",
-      "published": "2026-12-28T02:00:00+00:00"
+      "places": [
+        "Lokeren",
+        "Dendermonde"
+      ],
+      "pubDate": "28 dec 08:30",
+      "published": "2026-12-28T07:30:09+00:00"
     },
     {
-      "title": "Een op drie bouwbedrijven keert stadswerven de rug toe: “Sommige werken kosten duizenden euro’s extra”",
-      "link": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/een-op-drie-bouwbedrijven-keert-stadswerven-de-rug-toe-sommige-werken-kosten-duizenden-euros-extra/166782441.html",
-      "description": "Meer dan één op de drie bouwbedrijven wil niet meer in steden werken. Vooral parkeerproblemen en de dure en omslachtige vergunningen voor werken op het openbare domein spelen hen parten.",
-      "source": "Nieuwsblad Antwerpen",
+      "title": "Rellen na KAA Gent - Antwerp in Gent: 5 agenten en 3 stewards lichtgewond",
+      "link": "https://vrtnws.be/p.XEV8OBj6G",
+      "description": "Na de wedstrijd tussen KAA Gent en Antwerp zijn zondagavond op de parking van de Planet Group-Arena in Gent rellen uitgebroken tussen supporters van beide ploegen. Vijf politieagenten en 3 stewards raakten daarbij lichtg",
+      "source": "VRT NWS",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Gent"
+      ],
+      "pubDate": "28 dec 08:21",
+      "published": "2026-12-28T07:21:24+00:00"
+    },
+    {
+      "title": "VS valt Cuba aan met 32 bommen, Trump: \"Je hebt nog steeds mensen nodig die het land gaan besturen\"",
+      "link": "https://vrtnws.be/p.E1d6V1LjD",
+      "description": "",
+      "source": "VRT NWS",
+      "province": "vlaanderen",
+      "provinces": [],
+      "places": [],
+      "pubDate": "28 dec 08:19",
+      "published": "2026-12-28T07:19:34+00:00"
+    },
+    {
+      "title": "Dochter (13) van Jo kreeg boete van De Lijn ondanks geldig abonnement, en ze is lang niet alleen: “Je betaalt bijna dubbel”",
+      "link": "https://www.hln.be/binnenland/dochter-13-van-jo-kreeg-boete-van-de-lijn-ondanks-geldig-abonnement-en-ze-is-lang-niet-alleen-je-betaalt-bijna-dubbel~a4130183/",
+      "description": "“Beboet mensen die bewust zwartrijden. Toch niet iemand die al betaald heeft voor een abonnement.” De 13-jarige dochter van Jo De Bruycker uit Sint-Niklaas kreeg van De Lijn een boete, hoewel ze een geldig abonnement hee",
+      "source": "HLN Lokeren",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lokeren",
+        "Sint-Niklaas"
+      ],
+      "pubDate": "28 dec 06:00",
+      "published": "2026-12-28T05:00:00+00:00"
+    },
+    {
+      "title": "Fred (23) stak Noël (21) in het hart op dansvloer van dancing De Volkslust, maar niets is wat het lijkt: “Ik voelde me als advocaat beetgenomen”",
+      "link": "https://www.hln.be/duffel/fred-23-stak-noel-21-in-het-hart-op-dansvloer-van-dancing-de-volkslust-maar-niets-is-wat-het-lijkt-ik-voelde-me-als-advocaat-beetgenomen~ad23ab07/",
+      "description": "“Pas nadat de jury in beraad ging, zei hij dat alles was gelogen.” In 1990 verdedigde strafpleiter Jan De Man dagenlang Fred De Belder in het assisenhof van Antwerpen, met een verhaal over undercoverwerk en zelfverdedigi",
+      "source": "HLN Regio",
       "province": "antwerpen",
       "provinces": [
         "antwerpen"
       ],
-      "places": [],
-      "pubDate": "28 dec 03:00",
-      "published": "2026-12-28T02:00:00+00:00"
+      "places": [
+        "Antwerpen"
+      ],
+      "pubDate": "28 dec 05:35",
+      "published": "2026-12-28T04:35:00+00:00"
     },
     {
-      "title": "Trump ziet “kans om Cuba te bevrijden” en waarschuwt voor raketten en drones, Cuba heeft volgens minister“legitiem recht” zich te verdedigen tegen VS",
-      "link": "https://www.hln.be/buitenland/trump-ziet-kans-om-cuba-te-bevrijden-en-waarschuwt-voor-raketten-en-drones-cuba-heeft-volgens-ministerlegitiem-recht-zich-te-verdedigen-tegen-vs~a79c6d94/",
-      "description": "Volg alle ontwikkelingen over het presidentschap van Donald Trump in onze liveblog.",
-      "source": "HLN",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "28 dec 02:32",
-      "published": "2026-12-28T01:32:00+00:00"
-    },
-    {
-      "title": "Wolken met lokaal kans op mist, weinig ruimte voor opklaringen. in Lokeren in de nacht",
+      "title": "Mix van zon en wolken in Lokeren in de ochtend",
       "link": "https://www.hln.be/lokeren/weer-lokeren~acc403de/",
-      "description": "Het is bewolkt, maar de zon kan af en toe tevoorschijn komen in Lokeren. De maximumtemperatuur ligt rond de 11 graden. De westelijke wind is matig.",
+      "description": "Het is zonnig en droog in Lokeren, maar er komt wat meer bewolking opzetten. Het wordt een graad of 11. De wind is matig en gaat uit het westen waaien.",
       "source": "HLN Lokeren",
       "province": "oost-vlaanderen",
       "provinces": [
@@ -119,25 +527,10 @@
       "published": "2026-12-28T00:04:00+00:00"
     },
     {
-      "title": "Zwaar bewolkt met wat lichte regen in Antwerpen in de nacht",
-      "link": "https://www.hln.be/antwerpen/weer-antwerpen~acb2a1ab/",
-      "description": "Het is bewolkt en regenachtig in Antwerpen. De maximumtemperatuur ligt rond de 11 graden. Er waait een westelijke matige wind.",
-      "source": "HLN Antwerpen",
-      "province": "antwerpen",
-      "provinces": [
-        "antwerpen"
-      ],
-      "places": [
-        "Antwerpen"
-      ],
-      "pubDate": "28 dec 01:04",
-      "published": "2026-12-28T00:04:00+00:00"
-    },
-    {
-      "title": "Zwaar bewolkt met wat lichte regen in Brussel in de nacht",
-      "link": "https://www.hln.be/brussel/weer-brussel~a3dc699d/",
-      "description": "Het is bewolkt en plaatselijk kan er wat (lichte) regen of een bui vallen in Brussel. De temperatuur ligt rond de 10 graden. De wind is matig en gaat uit het westen waaien.",
-      "source": "HLN Brussel",
+      "title": "Metro-ongelijkheid zit de Brusselaars dwars: “De nieuwste metrostellen rijden naar de Europese instellingen, wij krijgen de oude”",
+      "link": "https://www.nieuwsblad.be/regio/brussel/brussel/metro-ongelijkheid-zit-de-brusselaars-dwars-de-nieuwste-metrostellen-rijden-naar-de-europese-instellingen-wij-krijgen-de-oude/166792720.html",
+      "description": "Wie de metro neemt in Brussel krijgt niet overal dezelfde rit. Reizigers stappen op lijnen 2 en 6 in toestellen van vijftig jaar oud, die geregeld stilvallen. Op lijnen 1 en 5 rijden de nieuwste metro’s.",
+      "source": "Nieuwsblad Brussel",
       "province": "brussel",
       "provinces": [
         "brussel"
@@ -145,237 +538,8 @@
       "places": [
         "Brussel"
       ],
-      "pubDate": "28 dec 01:04",
-      "published": "2026-12-28T00:04:00+00:00"
-    },
-    {
-      "title": "Nu waterputten, later stroom voor het hele dorp: Limburgs viertal net terug van Gambia",
-      "link": "https://www.nieuwsblad.be/regio/limburg/oudsbergen/nu-waterputten-later-stroom-voor-het-hele-dorp-limburgs-viertal-net-terug-van-gambia/166700596.html",
-      "description": "Ze zijn net terug uit Gambia, waar ze twee waterputten installeerden. Maar de bevriende koppels Pierre en Mia uit Oudsbergen en Ria en Guido uit Bree dromen al van een volgend project: “We willen het dorp van stroom voor",
-      "source": "Nieuwsblad Limburg",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
-      "pubDate": "28 dec 01:00",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "title": "Ook Pajottenland legt feestbussen in op Oudejaar: “We willen dat mensen veilig kunnen feesten”",
-      "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/pajottegem/ook-pajottenland-legt-feestbussen-in-op-oudejaar-we-willen-dat-mensen-veilig-kunnen-feesten/166785627.html",
-      "description": "Inwoners van het Pajottenland die tijdens de nacht van oud naar nieuw veilig willen feesten, kunnen ook dit jaar rekenen op de feestbussen van De Lijn. Samen met de Intergemeentelijke Preventiedienst en de gemeenten Beve",
-      "source": "Nieuwsblad Vlaams-Brabant",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "28 dec 01:00",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "title": "Halle bouwt voor het eerst nieuwjaarsfeestje op Grote Markt: “Trots op de Halse feestcultuur”",
-      "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/halle-vilvoorde/halle/halle-bouwt-voor-het-eerst-nieuwjaarsfeestje-op-grote-markt-trots-op-de-halse-feestcultuur/166785453.html",
-      "description": "Halle pakt voor het eerst uit met een groot openlucht feest op de Grote Markt op Oudejaar Hier wordt er sfeervol samen afgeteld naar het nieuwe jaar met gratis muziek en een lichtshow. Dj’s Sven Ornelis en Lennert Wolfs ",
-      "source": "Nieuwsblad Vlaams-Brabant",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [
-        "Halle"
-      ],
-      "pubDate": "28 dec 01:00",
-      "published": "2026-12-28T00:00:00+00:00"
-    },
-    {
-      "title": "Schouwbrand in Wijnendalestraat",
-      "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/westhoek/diksmuide/schouwbrand-in-wijnendalestraat/166785719.html",
-      "description": "Brandweer Westhoek posten Diksmuide en Leke repten zich zondagavond om 22.40 uur met een ladderwagen en autopomp naar de Wijnendalestraat in de Diksmuidse deelgemeente Beerst voor een schouwbrand.",
-      "source": "Nieuwsblad West-Vlaanderen",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Diksmuide"
-      ],
-      "pubDate": "28 dec 00:33",
-      "published": "2026-12-27T23:33:00+00:00"
-    },
-    {
-      "title": "Manusje-van-alles in het Brugse Sint-Jozefsinstituut Johan Sabbe gaat met pensioen",
-      "link": "https://kw.be/nieuws/samenleving/onderwijs/manusje-van-alles-in-het-brugse-sint-jozefsinstituut-johan-sabbe-gaat-met-pensioen/",
-      "description": "Na 41 jaar trouwe dienst neemt Joris Sabbe afscheid van het Sint-Jozefsinstituut in de Zilverstraat in Brugge. Op het einde van het jaar zwaaide hij de school uit om van een welverdiend pensioen te genieten. In al die ja",
-      "source": "KW",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Brugge"
-      ],
-      "pubDate": "28 dec 00:00",
-      "published": "2026-12-27T23:00:00+00:00"
-    },
-    {
-      "title": "De nieuwjaarswensen van comedian Mohsin Abbas: “Ik wens iedereen een roze bril toe”",
-      "link": "https://kw.be/nieuws/media/mohsin-abbas-wil-in-2027-wat-meer-rust-ik-wens-iedereen-een-roze-bril-toe/",
-      "description": "Standup-comedian Mohsin Abbas heeft een druk 2026 achter de rug: zijn show Moh! Lokte volle zalen en hij was te zien in verschillende tv-programma’s. De Oostendenaar staat nog met beide voeten op de grond en wil in 2027 ",
-      "source": "KW",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [],
-      "pubDate": "28 dec 00:00",
-      "published": "2026-12-27T23:00:00+00:00"
-    },
-    {
-      "title": "“Achter elke bedrijfspoort die dichtgaat, verdwijnt kennis die decennialang is opgebouwd”",
-      "link": "https://www.hbvl.be/economie/achter-elke-bedrijfspoort-die-dichtgaat-verdwijnt-kennis-die-decennialang-is-opgebouwd/166771453.html",
-      "description": "",
-      "source": "HBVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
       "pubDate": "27 dec 23:59",
       "published": "2026-12-27T22:59:00+00:00"
-    },
-    {
-      "title": "Waarom zijn we zo vrijgevig in december? “Niet elk motief is even warm”",
-      "link": "https://www.nieuwsblad.be/regio/limburg/hasselt/waarom-zijn-we-zo-vrijgevig-in-december-niet-elk-motief-is-even-warm/166780507.html",
-      "description": "Cadeaus, speciale acties, donaties voor goede doelen als ‘De warmste week’: in de eindejaarsperiode lijkt er geen rem op te staan. Maar hoe komt het dat we guller zijn in december? De Hasseltse psychologen Astrid Van Tor",
-      "source": "Nieuwsblad Limburg",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Hasselt"
-      ],
-      "pubDate": "27 dec 23:59",
-      "published": "2026-12-27T22:59:00+00:00"
-    },
-    {
-      "title": "Gevangenispersoneel staakt maandag en dinsdag",
-      "link": "https://www.standaard.be/binnenland/gevangenispersoneel-staakt-maandag-en-dinsdag/166783161.html",
-      "description": "De vakbonden ACOD en VSOA voeren opnieuw actie om de aanhoudende crisis in de gevangenissen aan de kaak te stellen. “Veilig werken is duidelijk geen prioriteit voor deze regering.”",
-      "source": "De Standaard",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "27 dec 23:59",
-      "published": "2026-12-27T22:59:00+00:00"
-    },
-    {
-      "title": "Stad Kortrijk geeft leegstaande etalage nieuw leven: Studenten Floris en Milan bijten de spits af",
-      "link": "https://kw.be/nieuws/economie/lokale-handel/stad-kortrijk-geeft-leegstaande-etalage-nieuw-leven-studenten-floris-en-milan-bijten-de-spits-af/",
-      "description": "Floris Steen en Milan Debuyck, twee jonge ondernemers van Start at K, kunnen dankzij stad Kortrijk hun producten gratis tentoonstellen. Ze kregen de ruimte in een etalage van een leegstaand handeslpand in de Korte Steens",
-      "source": "KW",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Kortrijk"
-      ],
-      "pubDate": "27 dec 23:14",
-      "published": "2026-12-27T22:14:33+00:00"
-    },
-    {
-      "title": "“De eerste 25 minuten zag ik geen bal en viel ik bijna in slaap”: Brent Gabriël botst met Zulte Waregem op laag blok van KV Mechelen",
-      "link": "https://www.nieuwsblad.be/sport/sportregio/de-eerste-25-minuten-zag-ik-geen-bal-en-viel-ik-bijna-in-slaap-brent-gabriel-botst-met-zulte-waregem-op-laag-blok-van-kv-mechelen/166643123.html",
-      "description": "De laatste match van het jaar was er te veel aan voor Zulte Waregem. Essevee was niet op de afspraak Achter De Kazerne. KV Mechelen won verdiend met 2-1, ook al werd het na de aansluitingstreffer van de ingevallen Hemsle",
-      "source": "Nieuwsblad West-Vlaanderen",
-      "province": "west-vlaanderen",
-      "provinces": [
-        "west-vlaanderen"
-      ],
-      "places": [
-        "Waregem"
-      ],
-      "pubDate": "27 dec 22:18",
-      "published": "2026-12-27T21:18:00+00:00"
-    },
-    {
-      "title": "Bokrijk ruilt Winterlicht in voor Winteravonden: nieuw concept lokt duizenden bezoekers",
-      "link": "https://www.tvl.be/nieuws/bokrijk-ruilt-winterlicht-in-voor-winteravonden-nieuw-concept-lokt-duizenden-bezoekers-185111",
-      "description": "Meer dan 7.500 bezoekers zijn vanavond afgezakt naar Bokrijk voor de Winteravonden.­Het openluchtmuseum gooit het dit jaar over een andere boeg. De nadruk ligt niet langer op lichtinstallaties, maar wel op oude wintertra",
-      "source": "TVL",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [],
-      "pubDate": "27 dec 21:53",
-      "published": "2026-12-27T20:53:31+00:00"
-    },
-    {
-      "title": "Scheikundeprofessor Radomir Šaičić (65) van Studentenlijst op weg naar overwinning in Servische presidentsverkiezingen",
-      "link": "https://vrtnws.be/p.LNWPlWjZV",
-      "description": "De Servische professor Radomir Šaičić van de Studentenlijst lijkt op weg om de presidentsverkiezingen van Servië te winnen. Dat meldt de onafhankelijke Servische opiniepeiler CRTA. De Studentenlijst heeft zelf al haar ka",
-      "source": "VRT NWS",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "27 dec 21:45",
-      "published": "2026-12-27T20:45:53+00:00"
-    },
-    {
-      "title": "Nieuws zondag 27 december",
-      "link": "https://www.robtv.be/nieuws/nieuws-zondag-27-december-217030",
-      "description": "",
-      "source": "ROBtv",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "27 dec 21:45",
-      "published": "2026-12-27T20:45:22+00:00"
-    },
-    {
-      "title": "Na kanker begon Pieter aan zijn droomreis met de fiets, maar bizarre pech gooide roet in het eten: “Daar lachen ze in Thailand blijkbaar niet mee”",
-      "link": "https://www.hln.be/malle/na-kanker-begon-pieter-aan-zijn-droomreis-met-de-fiets-maar-bizarre-pech-gooide-roet-in-het-eten-daar-lachen-ze-in-thailand-blijkbaar-niet-mee~a5a0a1b7/",
-      "description": "Hij stond op tien meter van het vliegtuig naar Thailand toen zijn wereldreis met de fiets plots op een vreemde manier even stilviel. Maar niet getreurd: na een noodgedwongen, tijdelijke terugkeer naar België heeft Pieter",
-      "source": "HLN Regio",
-      "province": "vlaanderen",
-      "provinces": [],
-      "places": [],
-      "pubDate": "27 dec 21:45",
-      "published": "2026-12-27T20:45:00+00:00"
-    },
-    {
-      "title": "Vergunning voor tram 15 in orde: “Verbindt bloeiende stadsdelen met elkaar”",
-      "link": "https://www.hln.be/brussel/vergunning-voor-tram-15-in-orde-verbindt-bloeiende-stadsdelen-met-elkaar~a63183c5/",
-      "description": "De toekomstige tram 15, die in Brussel Belgica via Thurn & Taxis met het Noordstation zal verbinden, heeft een stedenbouwkundige vergunning op zak. Dat meldt Brussels staatssecretaris voor Stedenbouw Audrey Henry.",
-      "source": "HLN Brussel",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Brussel"
-      ],
-      "pubDate": "27 dec 20:37",
-      "published": "2026-12-27T19:37:04+00:00"
-    },
-    {
-      "title": "Auto rijdt in sporthal van Waanrode: \"De bestuurster heeft zich ofwel van pedaal vergist, ofwel vooruit en achteruit verwisseld\"",
-      "link": "https://www.robtv.be/nieuws/auto-rijdt-in-sporthal-van-waanrode-de-bestuurster-heeft-zich-ofwel-van-pedaal-vergist-ofwel-vooruit-en-achteruit-verwisseld-217008",
-      "description": "In Waanrode bij Kortenaken is gisteravond een vrouw met haar auto dwars door de sporthal gereden. Niemand raakte daarbij gewond, maar de schade aan de sporthal zelf is wel aanzienlijk. Een deur en een deel van de muur zi",
-      "source": "ROBtv",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [],
-      "pubDate": "27 dec 20:29",
-      "published": "2026-12-27T19:29:10+00:00"
     },
     {
       "title": "Nieuw Belgisch record 300 meter voor cadet Eloïse Van Lokeren",
@@ -394,21 +558,6 @@
       "published": "2026-12-27T19:04:00+00:00"
     },
     {
-      "title": "De Lijn brengt feestvierders op oudejaarsavond naar de Grote Markt in Halle én weer veilig thuis",
-      "link": "https://www.hln.be/halle/de-lijn-brengt-feestvierders-op-oudejaarsavond-naar-de-grote-markt-in-halle-en-weer-veilig-thuis~a9ea088b/",
-      "description": "Wie op oudejaarsavond samen wil aftellen naar 2027 op de Grote Markt in Halle, kan rekenen op de feestbussen van De Lijn. Tijdens de nacht van 31 december op 1 januari verbinden vier buslijnen Halle met de omliggende gem",
-      "source": "HLN Brussel",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [
-        "Halle"
-      ],
-      "pubDate": "27 dec 20:00",
-      "published": "2026-12-27T19:00:50+00:00"
-    },
-    {
       "title": "KIJK. Kinderen trekken door straten van Berlare met zelfgemaakte verlichte tractoren: “Ik wilde ook graag meedoen met de grote jongens, maar ja...”",
       "link": "https://www.hln.be/berlare/kijk-kinderen-trekken-door-straten-van-berlare-met-zelfgemaakte-verlichte-tractoren-ik-wilde-ook-graag-meedoen-met-de-grote-jongens-maar-ja~acc7e589/",
       "description": "De verlichte tractorstoeten doorheen heel Vlaanderen zijn de laatste jaren ontzettend populair, maar de landelijke gilde van het Oost-Vlaamse Berlare gooit het over nog een heel andere boeg. Naast hun grote tractortocht ",
@@ -422,64 +571,6 @@
       ],
       "pubDate": "27 dec 18:23",
       "published": "2026-12-27T17:23:00+00:00"
-    },
-    {
-      "title": "Bilal en zijn gezin versieren kapelletje dat vandalen beschadigden: “Ik ben moslim, maar ik zie het verdriet van mijn christelijke buren”",
-      "link": "https://www.hln.be/brussel/bilal-en-zijn-gezin-versieren-kapelletje-dat-vandalen-beschadigden-ik-ben-moslim-maar-ik-zie-het-verdriet-van-mijn-christelijke-buren~aecae838/",
-      "description": "“Mijn zoontje van 3 jaar hielp mee. Zo kon ik hem toch al enkele waarden meegeven.” Een week geleden hebben vandalen toegeslagen in de kapel van het Sint-Niklaashuis in het Brusselse Neder-Over-Heembeek. En dat kon buurt",
-      "source": "HLN Regio",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Brussel"
-      ],
-      "pubDate": "27 dec 17:50",
-      "published": "2026-12-27T16:50:00+00:00"
-    },
-    {
-      "title": "Gevangenispersoneel voert op 28 en 29 december actie om aanhoudende crisis aan te klagen",
-      "link": "https://www.bruzz.be/actua/samenleving/gevangenispersoneel-voert-op-28-en-29-december-actie-om-aanhoudende-crisis-aan-te-klagen-2026-12-27",
-      "description": "Het gevangenispersoneel gaat op 28 en 29 december actievoeren om de aanhoudende crisis opnieuw aan de kaak te stellen.",
-      "source": "BRUZZ",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [],
-      "pubDate": "27 dec 16:22",
-      "published": "2026-12-27T15:22:08+00:00"
-    },
-    {
-      "title": "Anderlecht grijpt naast vijfde opeenvolgende zege",
-      "link": "https://www.bruzz.be/actua/sport/anderlecht-grijpt-naast-vijfde-opeenvolgde-zege-2026-12-27",
-      "description": "Anderlecht is zondag op de zestiende speeldag in de hoogste voetbalklasse thuis op 2-2 blijven steken tegen Sint-Truiden.",
-      "source": "BRUZZ",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Sint-Truiden"
-      ],
-      "pubDate": "27 dec 15:32",
-      "published": "2026-12-27T14:32:30+00:00"
-    },
-    {
-      "title": "Thomas (33) raakte verminkt door zelfgemaakt vuurwerk en waarschuwt: “Het is chic om te zien, hé. Maar dit is het niet waard”",
-      "link": "https://www.hln.be/lommel/thomas-33-raakte-verminkt-door-zelfgemaakt-vuurwerk-en-waarschuwt-het-is-chic-om-te-zien-he-maar-dit-is-het-niet-waard~ad0681e9/",
-      "description": "“Terwijl we in de tuin liepen, zag ik dat er een stukje van mijn duim loshing. Tegen dat we binnen waren, was het er al van af.” Thomas Jansen (33) uit het Limburgse Lommel raakte 17 jaar geleden – net voor de feestdagen",
-      "source": "HLN Regio",
-      "province": "limburg",
-      "provinces": [
-        "limburg"
-      ],
-      "places": [
-        "Lommel"
-      ],
-      "pubDate": "27 dec 13:09",
-      "published": "2026-12-27T12:09:00+00:00"
     },
     {
       "title": "Vuilnisbak in brand gestoken op Adolf Daensplein",
@@ -496,98 +587,6 @@
       ],
       "pubDate": "27 dec 11:40",
       "published": "2026-12-27T10:40:21+00:00"
-    },
-    {
-      "title": "Nancy (57) laat zich niet meer tegenhouden door starende blikken: “Ik zou zo graag mijn verhaal op tv brengen, in ‘De Tafel van Gert’ of zo”",
-      "link": "https://www.hln.be/boom/nancy-57-laat-zich-niet-meer-tegenhouden-door-starende-blikken-ik-zou-zo-graag-mijn-verhaal-op-tv-brengen-in-de-tafel-van-gert-of-zo~aad62bf4/",
-      "description": "“Ik stapte gewoon op hen af en vroeg: ‘wat is het probleem?’.” Nancy De Roost (57) uit het Antwerpse Boom gaat door het leven met het zeldzame Sturge-Weber-syndroom, dat bij haar pijnlijke zwellingen in het gezicht veroo",
-      "source": "HLN Regio",
-      "province": "antwerpen",
-      "provinces": [
-        "antwerpen"
-      ],
-      "places": [
-        "Antwerpen"
-      ],
-      "pubDate": "27 dec 11:35",
-      "published": "2026-12-27T10:35:00+00:00"
-    },
-    {
-      "title": "Wat met rellende jongeren na oudjaar? Jeugdrechter in Brussel: “Soms laat je beter iemand vrij onder voorwaarden dan een maand ‘weg te steken’”",
-      "link": "https://www.hln.be/brussel/wat-met-rellende-jongeren-na-oudjaar-jeugdrechter-in-brussel-soms-laat-je-beter-iemand-vrij-onder-voorwaarden-dan-een-maand-weg-te-steken~a648bf7d/",
-      "description": "“Je helpt je kind geen meter vooruit door het voortdurend de hand boven het hoofd te houden.” De Brusselse jeugdrechter Tine Suykerbuyk krijgt na oudejaarsnacht niet alleen rellende jongeren, maar ook hun ouders voor zic",
-      "source": "HLN Regio",
-      "province": "brussel",
-      "provinces": [
-        "brussel"
-      ],
-      "places": [
-        "Brussel"
-      ],
-      "pubDate": "27 dec 10:20",
-      "published": "2026-12-27T09:20:00+00:00"
-    },
-    {
-      "title": "Nutswerken Kroonmolenwijk gaan verder: Westerstraat twee weken dicht voor auto's",
-      "link": "https://www.hln.be/sint-niklaas/nutswerken-kroonmolenwijk-gaan-verder-westerstraat-twee-weken-dicht-voor-auto-s~aaa8dfdb/",
-      "description": "De Westerstraat in Sint-Niklaas wordt vanaf maandag 4 januari ongeveer twee weken afgesloten voor gemotoriseerd verkeer. Dat is nodig voor een nieuwe fase van de nutswerken in de Kroonmolenwijk, die ook in de weken daarn",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren",
-        "Sint-Niklaas"
-      ],
-      "pubDate": "27 dec 10:00",
-      "published": "2026-12-27T09:00:32+00:00"
-    },
-    {
-      "title": "PROA-team politie Sint-Niklaas onderschept ruim 4,5 kilogram cannabis en duizenden euro’s cash bij twee controles",
-      "link": "https://www.hln.be/sint-niklaas/proa-team-politie-sint-niklaas-onderschept-ruim-4-5-kilogram-cannabis-en-duizenden-euros-cash-bij-twee-controles~a9d15689/",
-      "description": "Het PROA-team van Politie Sint-Niklaas heeft op één dag bij twee afzonderlijke verkeerscontroles ruim 2 kilogram cannabis, hasj en meer dan 9.000 euro cash aangetroffen. Verder onderzoek leidde ook tot huiszoekingen in Z",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren",
-        "Sint-Niklaas"
-      ],
-      "pubDate": "27 dec 09:58",
-      "published": "2026-12-27T08:58:00+00:00"
-    },
-    {
-      "title": "Vlaanderen wil gratis trouwmoment in elke gemeente, maar Lokeren biedt het (nog) niet aan",
-      "link": "https://www.hln.be/lokeren/vlaanderen-wil-gratis-trouwmoment-in-elke-gemeente-maar-lokeren-biedt-het-nog-niet-aan~a8998dbc/",
-      "description": "Elke Vlaamse gemeente zou koppels op minstens één moment gratis moeten kunnen laten trouwen voor de wet. Dat maakt Vlaams minister van Binnenlands Bestuur Hilde Crevits (CD&V) duidelijk via een omzendbrief, nadat bleek d",
-      "source": "HLN Lokeren",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lokeren"
-      ],
-      "pubDate": "27 dec 08:30",
-      "published": "2026-12-27T07:30:00+00:00"
-    },
-    {
-      "title": "Storing bij leerplatform Blackboard: KU Leuven en Odisee zetten tijdelijk platform op",
-      "link": "https://www.bruzz.be/actua/onderwijs/storing-bij-leerplatform-blackboard-treft-ook-studenten-bij-ku-leuven-en-odisee-brussel-2026-12-26",
-      "description": "Het digitale platform Blackboard LMS is getroffen door een beveiligingsincident en heeft de website offline gehaald. Dat schrijft het platform zaterdag op zijn website.",
-      "source": "BRUZZ",
-      "province": "vlaams-brabant",
-      "provinces": [
-        "vlaams-brabant"
-      ],
-      "places": [
-        "Leuven"
-      ],
-      "pubDate": "26 dec 18:56",
-      "published": "2026-12-26T17:56:07+00:00"
     },
     {
       "title": "Twee agenten opgepakt in Brussel",
@@ -682,6 +681,21 @@
       "published": "2026-12-25T06:42:00+00:00"
     },
     {
+      "title": "Lochristi houdt vast aan 44,4 miljoen euro aan investeringen, ondanks moeilijkere financiële context - HLN",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS1k0Z1RRTFdvVlMtVzNLaFgzeXJjeFBqSTBhTkE2SzhaNkdveTQydkwtcXAxM1NldHl6akVDSDZkY0Z1RHpjc3dKaHlGTjlNbEF4U1Z1UGtRaVdMQzFKVnQ0YnN1ZkdTcUdiME0tTkwwdkg5ckJXUF9nOHgwbmtwNk40WHphY2NBRkpoQVRfemF2ZkpsWjkteGs3blItcE04M3JBOEFINUNNZHYtWk8zRDhEYTNfZ0Exb2pPUTZJUFVFa1RWTGt0bnJkQ2JmRzZ4NzYzNQ?oc=5",
+      "description": "Lochristi houdt vast aan 44,4 miljoen euro aan investeringen, ondanks moeilijkere financiële context HLN",
+      "source": "Google Nieuws",
+      "province": "oost-vlaanderen",
+      "provinces": [
+        "oost-vlaanderen"
+      ],
+      "places": [
+        "Lochristi"
+      ],
+      "pubDate": "24 dec 17:19",
+      "published": "2026-12-24T16:19:50+00:00"
+    },
+    {
       "title": "De Warmste Week komt in 2027 naar Sint-Niklaas!",
       "link": "https://www.sint-niklaas.be/actueel/de-warmste-week-komt-2027-naar-sint-niklaas",
       "description": "Sint-Niklaas wordt eind 2027 het warmste plekje van Vlaanderen. Van 18 tot en met 24 december strijkt De Warmste Week van VRT neer in Sint-Niklaas. Zeven dagen lang staat de stad in het teken van solidariteit, muziek en ",
@@ -695,21 +709,6 @@
       ],
       "pubDate": "24 dec 12:37",
       "published": "2026-12-24T11:37:05+00:00"
-    },
-    {
-      "title": "Grootste voedselbos van België groeit in Lochristi: 23 hectare vol notenbomen, fruit en meerjarige groenten - VRT",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXZpVEpSd3lQRTU2MVl6SWt6TzFyei1wOFo1OGRCbVZyVF9wQjB5MG9GVTZscGdRUjQzNU5rd3pJWFU4UUFPdHdkOGFpeUlJU09XUUd1WDAwMEhWLXQ1VVZmSUtFZk1aVnl1UV9mSGQ3UFZEd0Yxd2t4aVhIdGFyNnQ0aHF0VEx5VV92QXlucFVEdw?oc=5",
-      "description": "Grootste voedselbos van België groeit in Lochristi: 23 hectare vol notenbomen, fruit en meerjarige groenten VRT",
-      "source": "Google Nieuws",
-      "province": "oost-vlaanderen",
-      "provinces": [
-        "oost-vlaanderen"
-      ],
-      "places": [
-        "Lochristi"
-      ],
-      "pubDate": "24 dec 11:08",
-      "published": "2026-12-24T10:08:23+00:00"
     },
     {
       "title": "Luierbank Laarne: doneer luiers en help gezinnen die het nodig hebben",
@@ -742,19 +741,19 @@
       "published": "2026-12-23T11:09:00+00:00"
     },
     {
-      "title": "M-shuttle: uitzonderingen december en januari",
-      "link": "https://www.mechelen.be/stad-en-bestuur/nieuws-pers-en-communicatie/nieuws/m-shuttle-uitzonderingen-december-en-januari",
-      "description": "We sommen de uitzonderingen van de M-shuttle voor je op. Voor zowel de busjes, als de bootjes.",
-      "source": "Stad Mechelen",
-      "province": "antwerpen",
+      "title": "Associatie KU Leuven kan Blackboard weer gebruiken, was niet betrokken bij beveiligingsincident",
+      "link": "https://vrtnws.be/p.nwvxdw99X",
+      "description": "",
+      "source": "VRT NWS",
+      "province": "vlaams-brabant",
       "provinces": [
-        "antwerpen"
+        "vlaams-brabant"
       ],
       "places": [
-        "Mechelen"
+        "Leuven"
       ],
-      "pubDate": "22 dec 13:00",
-      "published": "2026-12-22T12:00:00+00:00"
+      "pubDate": "20 dec 08:31",
+      "published": "2026-12-20T07:31:23+00:00"
     },
     {
       "title": "Ethanol gelekt door onderaannemer: meer bekend over vermoedelijke oorzaak van grote brand op Tomorrowland",
@@ -772,14 +771,14 @@
   ],
   "count": 54,
   "scores": {
-    "alles": 89,
-    "lokerse-streek": 61,
+    "alles": 86,
+    "lokerse-streek": 54,
     "west-vlaanderen": 78,
-    "oost-vlaanderen": 67,
-    "antwerpen": 67,
-    "limburg": 86,
-    "vlaams-brabant": 83,
-    "brussel": 83
+    "oost-vlaanderen": 63,
+    "antwerpen": 76,
+    "limburg": 78,
+    "vlaams-brabant": 79,
+    "brussel": 71
   },
   "sources": [
     {
@@ -820,7 +819,7 @@
     {
       "name": "Nieuwsblad Oost-Vlaanderen",
       "province": "oost-vlaanderen",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Nieuwsblad Antwerpen",
@@ -855,7 +854,7 @@
     {
       "name": "HBVL",
       "province": "limburg",
-      "count": 3
+      "count": 0
     },
     {
       "name": "TVL",
@@ -890,7 +889,7 @@
     {
       "name": "HLN Brussel",
       "province": "brussel",
-      "count": 4
+      "count": 3
     },
     {
       "name": "VRT NWS",
@@ -900,7 +899,7 @@
     {
       "name": "HLN",
       "province": "vlaanderen",
-      "count": 5
+      "count": 4
     },
     {
       "name": "De Standaard",
