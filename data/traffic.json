@@ -1,10 +1,50 @@
 {
-  "updated": "2026-12-29T03:25:49.557399",
+  "updated": "2026-12-29T11:23:19.333661",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 4,
   "items": [
+    {
+      "id": "EVT22617230",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.88082,
+      "lon": 4.46102,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22617235",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.13705,
+      "lon": 4.37776,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Boom"
+    },
+    {
+      "id": "EVT22617233",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.26752,
+      "lon": 4.44907,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Brasschaat"
+    },
+    {
+      "id": "EVT22617197",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.21013,
+      "lon": 4.36643,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -156,6 +196,16 @@
       "place": "Gent"
     },
     {
+      "id": "EVT22617086",
+      "label": "Beurtelings verkeer",
+      "severity": "info",
+      "lat": 50.89042,
+      "lon": 4.65058,
+      "until": "2026-12-29",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
+    },
+    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -286,6 +336,16 @@
       "place": "Dilbeek"
     },
     {
+      "id": "EVT22617078",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.21422,
+      "lon": 5.38155,
+      "until": "2026-12-29",
+      "province": "limburg",
+      "place": "Lommel"
+    },
+    {
       "id": "EVT22290575",
       "label": "Nieuwe wegenwerken",
       "severity": "info",
@@ -304,6 +364,16 @@
       "until": "2027-11-26",
       "province": "limburg",
       "place": "Maasmechelen"
+    },
+    {
+      "id": "EVT22617080",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.85042,
+      "lon": 5.56443,
+      "until": "2026-12-29",
+      "province": "limburg",
+      "place": "Bilzen"
     },
     {
       "id": "EVT22556035",
@@ -334,76 +404,6 @@
       "until": "2027-03-15",
       "province": "antwerpen",
       "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22290547",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.94799,
-      "lon": 5.69308,
-      "until": "2028-08-31",
-      "province": "limburg",
-      "place": "Maasmechelen"
-    },
-    {
-      "id": "EVT22464576",
-      "label": "Versmalde rijstroken",
-      "severity": "info",
-      "lat": 51.28979,
-      "lon": 4.37638,
-      "until": "2027-02-07",
-      "province": "antwerpen",
-      "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22572395",
-      "label": "Versmalde rijstroken",
-      "severity": "info",
-      "lat": 51.0431,
-      "lon": 4.45287,
-      "until": "2027-01-22",
-      "province": "antwerpen",
-      "place": "Mechelen"
-    },
-    {
-      "id": "EVT22290651",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 51.20255,
-      "lon": 3.23536,
-      "until": "2027-06-18",
-      "province": "west-vlaanderen",
-      "place": "Brugge"
-    },
-    {
-      "id": "EVT22556033",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 51.13875,
-      "lon": 5.59175,
-      "until": "2027-03-30",
-      "province": "limburg",
-      "place": "Bree"
-    },
-    {
-      "id": "EVT22549078",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.77088,
-      "lon": 2.82655,
-      "until": "2027-01-04",
-      "province": "west-vlaanderen",
-      "place": "Ieper"
-    },
-    {
-      "id": "EVT22347947",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.85596,
-      "lon": 4.64721,
-      "until": "2026-12-31",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
     }
   ]
 }
