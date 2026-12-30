@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T18:58:16.482046",
+  "updated": "2026-12-30T00:02:18.881400",
   "source": "Open-Meteo",
   "locations": {
     "west-vlaanderen": {
       "id": "west-vlaanderen",
       "name": "Brugge",
       "temp": 10,
-      "windspeed": 19.1,
-      "weathercode": 55,
-      "description": "Dichte motregen",
+      "windspeed": 24.1,
+      "weathercode": 51,
+      "description": "Lichte motregen",
       "max": 10,
       "min": 6
     },
@@ -16,57 +16,57 @@
       "id": "oost-vlaanderen",
       "name": "Gent",
       "temp": 10,
-      "windspeed": 20.9,
+      "windspeed": 25.6,
       "weathercode": 51,
       "description": "Lichte motregen",
       "max": 10,
-      "min": 6
+      "min": 7
     },
     "antwerpen": {
       "id": "antwerpen",
       "name": "Antwerpen",
       "temp": 10,
-      "windspeed": 21.2,
-      "weathercode": 3,
-      "description": "Bewolkt",
+      "windspeed": 28.8,
+      "weathercode": 51,
+      "description": "Lichte motregen",
       "max": 10,
       "min": 7
     },
     "limburg": {
       "id": "limburg",
       "name": "Hasselt",
-      "temp": 8,
-      "windspeed": 20.2,
+      "temp": 10,
+      "windspeed": 30.6,
       "weathercode": 3,
       "description": "Bewolkt",
-      "max": 9,
+      "max": 10,
       "min": 7
     },
     "vlaams-brabant": {
       "id": "vlaams-brabant",
       "name": "Leuven",
       "temp": 10,
-      "windspeed": 20.5,
+      "windspeed": 27.0,
       "weathercode": 3,
       "description": "Bewolkt",
       "max": 10,
-      "min": 7
+      "min": 8
     },
     "brussel": {
       "id": "brussel",
       "name": "Brussel",
       "temp": 10,
-      "windspeed": 22.7,
-      "weathercode": 3,
-      "description": "Bewolkt",
+      "windspeed": 30.2,
+      "weathercode": 51,
+      "description": "Lichte motregen",
       "max": 10,
-      "min": 7
+      "min": 8
     },
     "lokerse-streek": {
       "id": "lokerse-streek",
       "name": "Lokeren",
-      "temp": 9,
-      "windspeed": 22.0,
+      "temp": 10,
+      "windspeed": 29.5,
       "weathercode": 51,
       "description": "Lichte motregen",
       "max": 10,
@@ -76,9 +76,9 @@
       "id": "vlaanderen",
       "name": "Vlaanderen",
       "temp": 10,
-      "windspeed": 20.4,
+      "windspeed": 27.2,
       "weathercode": 0,
-      "description": "Bewolkt",
+      "description": "Lichte motregen",
       "max": 10,
       "min": 7
     }
