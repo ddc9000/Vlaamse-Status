@@ -1,10 +1,40 @@
 {
-  "updated": "2026-12-31T08:08:39.765024",
+  "updated": "2026-12-31T16:36:01.678102",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 3,
   "items": [
+    {
+      "id": "EVT22618621",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 50.87786,
+      "lon": 4.463,
+      "until": "",
+      "province": "vlaams-brabant",
+      "place": "Zaventem"
+    },
+    {
+      "id": "EVT22618613",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.21115,
+      "lon": 4.47055,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22618597",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.19852,
+      "lon": 4.43595,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -166,16 +196,6 @@
       "place": "Gent"
     },
     {
-      "id": "EVT22618534",
-      "label": "Beurtelings verkeer",
-      "severity": "info",
-      "lat": 50.89042,
-      "lon": 4.65058,
-      "until": "2026-12-31",
-      "province": "vlaams-brabant",
-      "place": "Leuven"
-    },
-    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -244,16 +264,6 @@
       "until": "2027-01-04",
       "province": "vlaams-brabant",
       "place": "Vilvoorde"
-    },
-    {
-      "id": "EVT22618527",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 51.21422,
-      "lon": 5.38155,
-      "until": "2026-12-31",
-      "province": "limburg",
-      "place": "Lommel"
     },
     {
       "id": "EVT22290506",
@@ -374,16 +384,6 @@
       "until": "2027-03-15",
       "province": "antwerpen",
       "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22618530",
-      "label": "Nieuwe wegenwerken",
-      "severity": "info",
-      "lat": 50.85042,
-      "lon": 5.56443,
-      "until": "2026-12-31",
-      "province": "limburg",
-      "place": "Bilzen"
     },
     {
       "id": "EVT22290547",
