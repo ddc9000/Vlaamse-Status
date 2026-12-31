@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:27:04.422975",
+  "updated": "2026-12-31T08:08:39.765024",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
@@ -166,6 +166,16 @@
       "place": "Gent"
     },
     {
+      "id": "EVT22618534",
+      "label": "Beurtelings verkeer",
+      "severity": "info",
+      "lat": 50.89042,
+      "lon": 4.65058,
+      "until": "2026-12-31",
+      "province": "vlaams-brabant",
+      "place": "Leuven"
+    },
+    {
       "id": "EVT22431605",
       "label": "Beurtelings verkeer",
       "severity": "info",
@@ -234,6 +244,16 @@
       "until": "2027-01-04",
       "province": "vlaams-brabant",
       "place": "Vilvoorde"
+    },
+    {
+      "id": "EVT22618527",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 51.21422,
+      "lon": 5.38155,
+      "until": "2026-12-31",
+      "province": "limburg",
+      "place": "Lommel"
     },
     {
       "id": "EVT22290506",
@@ -356,6 +376,16 @@
       "place": "Antwerpen"
     },
     {
+      "id": "EVT22618530",
+      "label": "Nieuwe wegenwerken",
+      "severity": "info",
+      "lat": 50.85042,
+      "lon": 5.56443,
+      "until": "2026-12-31",
+      "province": "limburg",
+      "place": "Bilzen"
+    },
+    {
       "id": "EVT22290547",
       "label": "Nieuwe wegenwerken",
       "severity": "info",
@@ -374,36 +404,6 @@
       "until": "2027-02-07",
       "province": "antwerpen",
       "place": "Antwerpen"
-    },
-    {
-      "id": "EVT22572395",
-      "label": "Versmalde rijstroken",
-      "severity": "info",
-      "lat": 51.0431,
-      "lon": 4.45287,
-      "until": "2027-01-22",
-      "province": "antwerpen",
-      "place": "Mechelen"
-    },
-    {
-      "id": "EVT22290651",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 51.20255,
-      "lon": 3.23536,
-      "until": "2027-06-18",
-      "province": "west-vlaanderen",
-      "place": "Brugge"
-    },
-    {
-      "id": "EVT22556033",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 51.13875,
-      "lon": 5.59175,
-      "until": "2027-03-30",
-      "province": "limburg",
-      "place": "Bree"
     }
   ]
 }
