@@ -1,10 +1,30 @@
 {
-  "updated": "2027-01-02T03:46:48.043203",
+  "updated": "2027-01-02T10:55:58.169555",
   "source": "Verkeerscentrum Vlaanderen (DATEX II)",
   "license": "CC BY",
   "count": 40,
-  "warnings": 0,
+  "warnings": 2,
   "items": [
+    {
+      "id": "EVT22618775",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.1961,
+      "lon": 4.43424,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Mortsel"
+    },
+    {
+      "id": "EVT22618782",
+      "label": "Verstoord verkeer",
+      "severity": "warning",
+      "lat": 51.21013,
+      "lon": 4.36643,
+      "until": "",
+      "province": "antwerpen",
+      "place": "Antwerpen"
+    },
     {
       "id": "EVT22611422",
       "label": "Weg afgesloten",
@@ -384,26 +404,6 @@
       "until": "2027-03-30",
       "province": "limburg",
       "place": "Bree"
-    },
-    {
-      "id": "EVT22380991",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.82848,
-      "lon": 4.48287,
-      "until": "2028-07-31",
-      "province": "vlaams-brabant",
-      "place": "Tervuren"
-    },
-    {
-      "id": "EVT22549078",
-      "label": "Verkeersmaatregel",
-      "severity": "info",
-      "lat": 50.77088,
-      "lon": 2.82655,
-      "until": "2027-01-04",
-      "province": "west-vlaanderen",
-      "place": "Ieper"
     }
   ]
 }
